@@ -1,0 +1,116 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import MatrixTable from "../../components/MatrixTable.astro";
+import { loadSiteData } from "../../lib/data";
+import { FORM_LABELS, FORM_ORDER } from "../../lib/format";
+
+const data = loadSiteData();
+
+// Order products by form so columns cluster cleanly by product morphology.
+const formRank = new Map<string, number>(FORM_ORDER.map((f, i) => [f, i]));
+const orderedProducts = [...data.products].sort((a, b) => {
+  const fa = formRank.get(a.form) ?? 99;
+  const fb = formRank.get(b.form) ?? 99;
+  return fa !== fb ? fa - fb : a.name.localeCompare(b.name);
+});
+
+const formCounts = new Map<string, number>();
+for (const p of orderedProducts) {
+  formCounts.set(p.form, (formCounts.get(p.form) ?? 0) + 1);
+}
+
+const confirmedCount = [...data.matrixFirstsByKey.values()].filter((f) => f.status === "confirmed").length;
+const preCount = [...data.matrixFirstsByKey.values()].filter((f) => f.status === "pre_coverage").length;
+---
+
+<BaseLayout
+  title="能力矩阵"
+  description="60 项 AI 产品能力 × 22 个追踪产品的首次官方公告月份对照矩阵。"
+  activeNav="capabilities"
+  runningLeft={`能力 × 产品矩阵　${data.capabilities.length} 项能力 × ${data.products.length} 个产品`}
+  runningRight={`已确认 ${confirmedCount} 格 · 覆盖前 ${preCount} 格`}
+  canonicalPath="/capabilities"
+  wide
+>
+  <div class="opening full">
+    <h1>能力 × 产品矩阵</h1>
+    <p class="lede">
+      每个格子展示该产品官方公告中首次出现该能力的月份，点击直达对应发布页的逐字原文锚点。核心层 30 项默认展开，扩展层 30 项可在下方展开。
+    </p>
+    <p class="scope">
+      口径说明：日期为官方公告日期，不代表实际上线日期，也不代表产品之间存在因果关系；空白表示该能力不适用于对应产品形态，“—”表示适用但暂未见官方公告，“覆盖前”表示早于该产品的归档起点或首发未收录于追踪来源。
+    </p>
+  </div>
+
+  <div class="filter-bar" role="group" aria-label="按产品形态筛选列">
+    <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">
+      全部形态（{orderedProducts.length}）
+    </button>
+    {FORM_ORDER.map((form) => (
+      <button type="button" class="filter-btn" data-filter={form} aria-pressed="false">
+        {FORM_LABELS[form]}（{formCounts.get(form) ?? 0}）
+      </button>
+    ))}
+  </div>
+
+  <section id="core" aria-labelledby="core-h" style="margin-top:16px">
+    <h2 class="sec" id="core-h">核心层能力（{data.coreCapabilities.length} 项）</h2>
+    <p class="sec-sub">按 9 个能力分组排列，行内最早公告月份以对应产品线路色标出</p>
+    <MatrixTable
+      capabilities={data.coreCapabilities}
+      products={orderedProducts}
+      firstsByKey={data.matrixFirstsByKey}
+      changesById={data.changesById}
+      groupsById={data.groupsById}
+      groupRows
+      stickyFirstCol
+    />
+    <div class="legend">
+      <span>
+        <span class="c-first" style="background:#2d2d2d;color:#ffffff">2025-09</span>　本行最早公告，填入产品线路色
+      </span>
+      <span><span class="c-pre">覆盖前</span>　早于归档起点或未见首发</span>
+      <span><span class="c-none">—</span>　适用形态，暂未见公告</span>
+      <span>空白　该能力不适用于该产品形态</span>
+    </div>
+  </section>
+
+  <details class="tier-toggle" id="extended">
+    <summary>
+      扩展层能力（{data.extendedCapabilities.length} 项）
+      <span>点击展开完整对照</span>
+    </summary>
+    <div style="margin-top:14px">
+      <MatrixTable
+        capabilities={data.extendedCapabilities}
+        products={orderedProducts}
+        firstsByKey={data.matrixFirstsByKey}
+        changesById={data.changesById}
+        groupsById={data.groupsById}
+        groupRows
+        stickyFirstCol
+      />
+    </div>
+  </details>
+
+  <script>
+    (() => {
+      const buttons = Array.from(document.querySelectorAll<HTMLButtonElement>(".filter-btn"));
+      const applyFilter = (form: string) => {
+        buttons.forEach((btn) => {
+          btn.setAttribute("aria-pressed", btn.dataset.filter === form ? "true" : "false");
+        });
+        document.querySelectorAll<HTMLElement>("table.matrix-full [data-form]").forEach((cell) => {
+          cell.style.display = form === "all" || cell.dataset.form === form ? "" : "none";
+        });
+        document.querySelectorAll<HTMLTableRowElement>("table.matrix-full tbody tr[data-cap-forms]").forEach((row) => {
+          const forms = (row.dataset.capForms || "").split(",");
+          row.style.display = form === "all" || forms.includes(form) ? "" : "none";
+        });
+      };
+      buttons.forEach((btn) => {
+        btn.addEventListener("click", () => applyFilter(btn.dataset.filter || "all"));
+      });
+    })();
+  </script>
+</BaseLayout>

@@ -1,0 +1,75 @@
+---
+import { absUrl, href } from "../lib/format";
+
+interface Props {
+  target: string; // site-relative path starting with "/"
+  legacyPath: string;
+  label?: string;
+}
+
+const { target, legacyPath, label } = Astro.props;
+const destination = href(target);
+const canonical = absUrl(target);
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>页面已迁移 · ChronoLog</title>
+    <meta name="robots" content="noindex" />
+    <link rel="canonical" href={canonical} />
+    <meta http-equiv="refresh" content={`0; url=${destination}`} />
+    <style>
+      body {
+        margin: 0;
+        background: #fafaf7;
+        color: #17171b;
+        font-family: "PingFang SC", "Noto Sans SC", -apple-system, sans-serif;
+        display: grid;
+        place-items: center;
+        min-height: 100vh;
+        padding: 24px;
+      }
+      main {
+        max-width: 520px;
+        border-top: 2px solid #17171b;
+        border-bottom: 1px solid #d4d4cc;
+        padding: 24px 0;
+      }
+      p {
+        margin: 0 0 10px;
+        font-size: 14px;
+        line-height: 1.75;
+        color: #4a4a52;
+      }
+      .kicker {
+        font-family: ui-monospace, "SF Mono", Menlo, monospace;
+        font-size: 11px;
+        color: #62626a;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+      a {
+        color: #2a3d9a;
+        text-decoration: none;
+        border-bottom: 1px solid rgba(42, 61, 154, 0.35);
+      }
+      a:hover {
+        border-bottom-color: #2a3d9a;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="kicker">CHRONOLOG V1 → V2 REDIRECT</p>
+      <p>
+        旧版路径 <code>{legacyPath}</code> 已迁移至 ChronoLog v2{label ? `（${label}）` : ""}。
+      </p>
+      <p>
+        若浏览器未自动跳转，请点击 <a href={destination}>{canonical}</a>。
+      </p>
+    </main>
+  </body>
+</html>

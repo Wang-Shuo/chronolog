@@ -1,0 +1,75 @@
+---
+import type { Capability, Change, Product, Release } from "../lib/data";
+import { KIND_LABELS, LEVEL_LABELS, href, shortQuote } from "../lib/format";
+
+interface Props {
+  change: Change;
+  product: Product;
+  release: Release;
+  capabilitiesById: Map<string, Capability>;
+  index?: number;
+  note?: string;
+  anchorId?: string;
+  showProduct?: boolean;
+  maxQuoteLen?: number;
+}
+
+const {
+  change,
+  product,
+  release,
+  capabilitiesById,
+  index,
+  note,
+  anchorId,
+  showProduct = true,
+  maxQuoteLen = 220,
+} = Astro.props;
+
+const releaseAnchor = href(`/releases/${release.id}#${change.id}`);
+const quoteText = shortQuote(change.quote, maxQuoteLen);
+const srcLabel = release.version ? `${product.name} ${release.version}` : `${product.name} 官方公告`;
+---
+
+<article class="item" id={anchorId}>
+  <div>
+    <h3>
+      <a href={releaseAnchor}>{change.title}</a>
+      {index !== undefined && <sup>{index}</sup>}
+    </h3>
+    <div class="meta">
+      {showProduct && (
+        <span class="prod">
+          <b class="prod-bar" style={`background:${product.color}`}></b>
+          <a href={href(`/products/${product.id}`)}>{product.name}</a>
+        </span>
+      )}
+      <span>{change.date}</span>
+      {change.capabilities.map((cid) => {
+        const cap = capabilitiesById.get(cid);
+        return cap ? (
+          <a class="cap-link" href={href(`/capabilities/${cap.id}`)}>
+            {cap.name}
+          </a>
+        ) : null;
+      })}
+      <span class={`lvl-${change.level}`}>{LEVEL_LABELS[change.level] ?? change.level}</span>
+      <span>{KIND_LABELS[change.kind] ?? change.kind}</span>
+    </div>
+    {note && <p class="note">{note}</p>}
+  </div>
+  <div class="sidenote">
+    {index !== undefined && <span class="n">{index}</span>}
+    <q>{quoteText}</q>
+    <br />
+    <span class="src">
+      <a href={release.url} target="_blank" rel="noopener noreferrer">
+        {srcLabel}
+        <svg class="ext-ico" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <path d="M4.5 2.5h5v5M9.5 2.5 3 9" />
+        </svg>
+      </a>
+      <a href={releaseAnchor}>归档锚点</a>
+    </span>
+  </div>
+</article>

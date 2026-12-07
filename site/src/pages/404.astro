@@ -1,0 +1,107 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { href } from "../lib/format";
+import { V1_ACTIVE_PRODUCT_MAP, V1_THEME_MAP } from "../lib/v1-redirects";
+
+const base = (import.meta.env.BASE_URL ?? "/chronolog").replace(/\/+$/, "");
+
+// Lowercased lookup tables for client-side fallback on deep v1 card/release URLs
+const productLookup: Record<string, string> = {};
+for (const [slug, id] of Object.entries(V1_ACTIVE_PRODUCT_MAP)) {
+  productLookup[slug.toLowerCase()] = `/products/${id}`;
+  productLookup[slug.toLowerCase().replace(/-/g, " ")] = `/products/${id}`;
+  productLookup[id.toLowerCase()] = `/products/${id}`;
+}
+const themeLookup: Record<string, string> = {};
+for (const [slug, target] of Object.entries(V1_THEME_MAP)) {
+  themeLookup[slug.toLowerCase()] = target;
+}
+---
+
+<BaseLayout
+  title="页面未找到 · ChronoLog"
+  description="未找到请求的路径；如果是 ChronoLog v1 旧链接，将尝试自动跳转到对应的新页面。"
+>
+  <article class="article">
+    <div class="col-main">
+      <div class="issue-label">HTTP 404 · CHRONOLOG</div>
+      <h1 class="issue-title">未找到该页面</h1>
+      <p class="issue-deck" id="fallback-note">
+        请求的路径不存在，或来自 ChronoLog v1 归档结构。你可以从下方进入 v2 站点的主要栏目。
+      </p>
+
+      <div class="sec-hd">
+        <span class="sec-num">01</span>
+        <span class="sec-name">前往 v2 主要栏目</span>
+      </div>
+
+      <ul class="archive-list">
+        <li>
+          <span class="mono">01</span>
+          <a href={href("/")}>首页 / 最新一期周报</a>
+          <span class="note">每周精选、扩散图与核心矩阵预览</span>
+        </li>
+        <li>
+          <span class="mono">02</span>
+          <a href={href("/capabilities")}>能力矩阵</a>
+          <span class="note">60 项能力 × 22 款产品 × 759 条经审阅记录</span>
+        </li>
+        <li>
+          <span class="mono">03</span>
+          <a href={href("/products")}>产品目录</a>
+          <span class="note">22 款核心产品的完整版本时间线</span>
+        </li>
+        <li>
+          <span class="mono">04</span>
+          <a href={href("/weekly")}>周报归档</a>
+          <span class="note">按自然周查看所有已发布期次</span>
+        </li>
+        <li>
+          <span class="mono">05</span>
+          <a href={href("/about")}>方法与说明</a>
+          <span class="note">覆盖边界、口径与 v1 归档说明</span>
+        </li>
+      </ul>
+    </div>
+  </article>
+
+  <script is:inline define:vars={{ base, productLookup, themeLookup }}>
+    (function () {
+      try {
+        var rawPath = decodeURIComponent(window.location.pathname || "");
+        var rel = rawPath;
+        if (base && rel.indexOf(base) === 0) {
+          rel = rel.slice(base.length);
+        }
+        rel = rel.replace(/^\/+/, "").replace(/\/+$/, "").replace(/\.html$/i, "");
+        if (!rel) return;
+
+        var parts = rel.split("/");
+        var head = (parts[0] || "").toLowerCase();
+        var slug = (parts[1] || "").toLowerCase().replace(/\s+/g, "-");
+        var target = null;
+
+        if (head === "products" || head === "changes" || head === "releases") {
+          target = (slug && productLookup[slug]) || "/products";
+        } else if (head === "themes") {
+          target = (slug && themeLookup[slug]) || "/capabilities";
+        } else if (head === "about") {
+          target = "/about";
+        } else if (head === "archive") {
+          target = "/weekly";
+        }
+
+        if (target) {
+          var dest = (base ? base : "") + target;
+          var note = document.getElementById("fallback-note");
+          if (note) {
+            note.textContent = "检测到 ChronoLog v1 旧路径，正在跳转至对应的新页面……";
+          }
+          window.location.replace(dest);
+        }
+      } catch (_err) {
+        // Leave static 404 page intact on any parse error
+      }
+    })();
+  </script>
+</BaseLayout>

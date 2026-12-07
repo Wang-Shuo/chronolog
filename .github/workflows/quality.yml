@@ -29,3 +29,44 @@ jobs:
       - run: python -m pip install -e '.[dev]'
       - run: python -m pytest -q
       - run: python -m pipeline.validate
+
+  build-site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - run: npm --prefix site ci
+      - run: npm --prefix site run build
+      - name: Verify artifact size gate and RSS/redirects
+        run: |
+          python3 - <<'EOF'
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+
+          dist = Path("site/dist")
+          over = [p for p in dist.rglob("*") if p.is_file() and p.stat().st_size > 1024 * 1024]
+          assert not over, f"Build artifacts exceeding 1 MB: {over}"
+
+          rss = ET.parse(dist / "rss.xml").getroot()
+          assert rss.tag == "rss"
+
+          for rel in [
+              "Products/Claude-Code/index.html",
+              "Releases/Cursor/index.html",
+              "Themes/agent-mode/index.html",
+              "Changes/Claude-Code/index.html",
+              "About/index.html",
+              "Archive/index.html",
+              "404.html",
+          ]:
+              assert (dist / rel).is_file(), f"Missing expected output: {rel}"
+
+          print(f"OK: verified {sum(1 for p in dist.rglob('*') if p.is_file())} dist files, 0 > 1 MB.")
+          EOF

@@ -1,0 +1,228 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { firstKey, loadSiteData } from "../../lib/data";
+import type { Product } from "../../lib/data";
+import { FORM_LABELS, GROUP_LABELS, href } from "../../lib/format";
+
+export function getStaticPaths() {
+  const data = loadSiteData();
+  return data.products.map((product) => ({
+    params: { id: product.id },
+    props: { product },
+  }));
+}
+
+interface Props {
+  product: Product;
+}
+
+const { product } = Astro.props;
+const data = loadSiteData();
+
+const releases = [...(data.releasesByProduct.get(product.id) ?? [])].sort((a, b) =>
+  a.date === b.date ? b.id.localeCompare(a.id) : b.date.localeCompare(a.date)
+);
+const changes = data.changesByProduct.get(product.id) ?? [];
+
+const applicableCaps = data.capabilities.filter((c) => c.forms.includes(product.form));
+const confirmedCaps = applicableCaps
+  .map((cap) => {
+    const rec = data.matrixFirstsByKey.get(firstKey(cap.id, product.id));
+    return rec?.status === "confirmed" ? { cap, rec } : null;
+  })
+  .filter((x): x is NonNullable<typeof x> => x !== null)
+  .sort((a, b) => (a.rec.date ?? "").localeCompare(b.rec.date ?? ""));
+
+const preCaps = applicableCaps
+  .map((cap) => {
+    const rec = data.matrixFirstsByKey.get(firstKey(cap.id, product.id));
+    return rec?.status === "pre_coverage" ? { cap, rec } : null;
+  })
+  .filter((x): x is NonNullable<typeof x> => x !== null);
+
+const relatedProducts = (product.related ?? [])
+  .map((rid) => data.productsById.get(rid))
+  .filter((p): p is NonNullable<typeof p> => p !== undefined);
+---
+
+<BaseLayout
+  title={product.name}
+  description={`${product.name}（${product.vendor} · ${FORM_LABELS[product.form]}）的能力获得时间线与官方发布归档。`}
+  activeNav="products"
+  runningLeft={`产品档案 · ${GROUP_LABELS[product.group]} · ${FORM_LABELS[product.form]}`}
+  runningRight={`覆盖自 ${product.coverage.start} · ${releases.length} 发布 · ${changes.length} 变化`}
+  canonicalPath={`/products/${product.id}`}
+>
+  <aside slot="rail" class="rail" aria-label="产品页目录">
+    <div class="rail-inner">
+      <h2>本页</h2>
+      <ol>
+        <li><a href="#overview">覆盖说明</a></li>
+        <li><a href="#timeline">能力获得时间线（{confirmedCaps.length}）</a></li>
+        {preCaps.length > 0 && <li><a href="#precoverage">覆盖前已有（{preCaps.length}）</a></li>}
+        <li><a href="#releases">发布记录（{releases.length}）</a></li>
+      </ol>
+      {relatedProducts.length > 0 && (
+        <>
+          <h2>同厂商其他条目</h2>
+          <ul>
+            {relatedProducts.map((rp) => (
+              <li>
+                <a href={href(`/products/${rp.id}`)}>
+                  <b class="prod-bar" style={`background:${rp.color}`}></b>
+                  {rp.name}（{FORM_LABELS[rp.form]}）
+                </a>
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+    </div>
+  </aside>
+
+  <div class="opening" id="overview">
+    <h1>
+      <b class="prod-bar" style={`background:${product.color};width:22px;height:7px;vertical-align:4px;margin-right:10px`}></b>
+      {product.name}
+    </h1>
+    <dl class="kv-list">
+      <dt>厂商与形态</dt>
+      <dd>
+        {product.vendor} · {FORM_LABELS[product.form]}
+        {product.homepage && (
+          <>
+            {" · "}
+            <a href={product.homepage} target="_blank" rel="noopener noreferrer">
+              官方网站
+            </a>
+          </>
+        )}
+      </dd>
+      <dt>覆盖起点</dt>
+      <dd>
+        {product.coverage.start}（归档 {releases.length} 条发布、{changes.length} 条变化）
+      </dd>
+      <dt>追踪范围</dt>
+      <dd>{product.coverage.scope}</dd>
+      <dt>已知缺口</dt>
+      <dd>{product.coverage.known_gaps}</dd>
+      {relatedProducts.length > 0 && (
+        <>
+          <dt>同厂商条目</dt>
+          <dd>
+            {relatedProducts.map((rp, i) => (
+              <>
+                {i > 0 && "、"}
+                <a href={href(`/products/${rp.id}`)}>{rp.name}</a>
+              </>
+            ))}
+          </dd>
+        </>
+      )}
+    </dl>
+  </div>
+
+  <section id="timeline" aria-labelledby="tl-h">
+    <h2 class="sec" id="tl-h">能力获得时间线</h2>
+    <p class="sec-sub">
+      在覆盖期内由官方公告确认首次推出的能力（共 {confirmedCaps.length} 项，按公告日期升序；日期为官方公告日，不代表上线日）
+    </p>
+    {confirmedCaps.length === 0 ? (
+      <p class="source-line">暂无覆盖期内的首次推出确认记录。</p>
+    ) : (
+      <div class="table-wrap">
+        <table class="three">
+          <thead>
+            <tr>
+              <th>公告日期</th>
+              <th style="text-align:left">能力</th>
+              <th style="text-align:left">官方证据</th>
+            </tr>
+          </thead>
+          <tbody>
+            {confirmedCaps.map(({ cap, rec }) => {
+              const ch = rec.change_id ? data.changesById.get(rec.change_id) : undefined;
+              const anchor = ch ? href(`/releases/${ch.release_id}#${ch.id}`) : href(`/capabilities/${cap.id}`);
+              return (
+                <tr>
+                  <td style="white-space:nowrap;font-weight:600">{rec.date}</td>
+                  <td class="cap-cell">
+                    <a href={href(`/capabilities/${cap.id}`)}>
+                      <b>{cap.name}</b>
+                      <span>{cap.name_zh}</span>
+                    </a>
+                  </td>
+                  <td style="text-align:left">
+                    <a href={anchor}>{ch?.title ?? rec.note}</a>
+                    {rec.note && <div style="font-size:13px;color:var(--ink-3);margin-top:2px">{rec.note}</div>}
+                  </td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    )}
+  </section>
+
+  {preCaps.length > 0 && (
+    <section id="precoverage" aria-labelledby="pre-h">
+      <h2 class="sec" id="pre-h">覆盖前已有或未见首发记录（{preCaps.length} 项）</h2>
+      <p class="sec-sub">
+        以下能力在归档中首次提及即属既有功能修复/扩展，或首发落于归档起点之前/缺口期内，不猜测上线日期。
+      </p>
+      <div class="table-wrap">
+        <table class="three">
+          <thead>
+            <tr>
+              <th style="text-align:left">能力</th>
+              <th>最早归档证据</th>
+              <th style="text-align:left">审校说明</th>
+            </tr>
+          </thead>
+          <tbody>
+            {preCaps.map(({ cap, rec }) => {
+              const ch = rec.change_id ? data.changesById.get(rec.change_id) : undefined;
+              const anchor = ch ? href(`/releases/${ch.release_id}#${ch.id}`) : href(`/capabilities/${cap.id}`);
+              return (
+                <tr>
+                  <td class="cap-cell">
+                    <a href={href(`/capabilities/${cap.id}`)}>
+                      <b>{cap.name}</b>
+                      <span>{cap.name_zh}</span>
+                    </a>
+                  </td>
+                  <td style="white-space:nowrap">
+                    <a class="c-pre" href={anchor}>
+                      {rec.date ?? "覆盖前"}
+                    </a>
+                  </td>
+                  <td style="text-align:left;font-size:13.5px;color:var(--ink-2)">{rec.note}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  )}
+
+  <section id="releases" aria-labelledby="rel-h">
+    <h2 class="sec" id="rel-h">官方发布归档（{releases.length} 条）</h2>
+    <p class="sec-sub">点击任一发布进入该版本的全部拆分变化与原文锚点</p>
+    <ul class="release-list">
+      {releases.map((rel) => {
+        const count = (data.changesByRelease.get(rel.id) ?? []).length;
+        return (
+          <li>
+            <span class="r-date">{rel.date}</span>
+            <a href={href(`/releases/${rel.id}`)} style="color:var(--ink)">
+              {rel.title || rel.version}
+            </a>
+            <span class="r-count">{count} 条变化</span>
+          </li>
+        );
+      })}
+    </ul>
+  </section>
+</BaseLayout>

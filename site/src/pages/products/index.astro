@@ -1,0 +1,65 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { firstKey, loadSiteData } from "../../lib/data";
+import { FORM_LABELS, GROUP_LABELS, href } from "../../lib/format";
+
+const data = loadSiteData();
+const groupOrder = ["coding", "orchestrator", "assistant"] as const;
+---
+
+<BaseLayout
+  title="产品目录"
+  description="ChronoLog 追踪的 22 个 AI 编程工具、Agent 编排层与通用 AI 助手档案。"
+  activeNav="products"
+  runningLeft={`追踪产品目录　共 ${data.products.length} 个官方来源`}
+  runningRight={`归档 ${data.releases.length.toLocaleString("en-US")} 条发布 · ${data.changes.length.toLocaleString("en-US")} 条变化`}
+  canonicalPath="/products"
+  wide
+>
+  <div class="opening full">
+    <h1>追踪产品目录</h1>
+    <p class="lede">
+      一份独立的官方 changelog 对应一个产品条目，同厂商的不同形态分开记录并互相链接。每个产品均标明归档覆盖起点与已知缺口。
+    </p>
+  </div>
+
+  {groupOrder.map((grp) => {
+    const prods = data.products.filter((p) => p.group === grp);
+    return (
+      <section aria-labelledby={`grp-${grp}`}>
+        <h2 class="sec" id={`grp-${grp}`}>
+          {GROUP_LABELS[grp]}（{prods.length}）
+        </h2>
+        <ul class="product-list">
+          {prods.map((p) => {
+            const rels = data.releasesByProduct.get(p.id) ?? [];
+            const chgs = data.changesByProduct.get(p.id) ?? [];
+            const capCount = data.capabilities.filter(
+              (c) => c.forms.includes(p.form) && data.matrixFirstsByKey.has(firstKey(c.id, p.id))
+            ).length;
+            const appCaps = data.capabilities.filter((c) => c.forms.includes(p.form)).length;
+            return (
+              <li>
+                <div>
+                  <a class="p-name" href={href(`/products/${p.id}`)}>
+                    <b class="prod-bar" style={`background:${p.color}`}></b>
+                    {p.name}
+                  </a>
+                  <span class="p-meta" style="margin-left:10px">
+                    {p.vendor} · {FORM_LABELS[p.form]}
+                  </span>
+                </div>
+                <div class="p-meta">
+                  覆盖自 {p.coverage.start} · 能力 {capCount}/{appCaps}
+                </div>
+                <div class="p-meta">
+                  {rels.length} 发布 · {chgs.length} 变化
+                </div>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+    );
+  })}
+</BaseLayout>
