@@ -6,6 +6,7 @@ import argparse
 import os
 import re
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -256,6 +257,7 @@ def process_products(
     dry_run: bool = False,
     use_cache: bool = True,
     reasoning_effort: str | None = None,
+    progress: bool = False,
     provider: LLMProvider | None = None,
     cache: DiskCache | None = None,
     catalog_path: Path = catalog.CATALOG_PATH,
@@ -286,8 +288,11 @@ def process_products(
     errors_all: list[dict[str, Any]] = []
     warnings_all: list[str] = []
     per_product: list[dict[str, Any]] = []
+    warmed_prompt_cache = False
+    t_run_start = time.monotonic()
 
     for product in chosen:
+        t_prod_start = time.monotonic()
         releases = release_store.read_releases(product.id, releases_dir)
         if limit is not None:
             releases = releases[-limit:]
@@ -305,21 +310,35 @@ def process_products(
                 reasoning_effort=resolved_effort,
             )
 
-        if workers > 1 and len(releases) > 1:
+        results: list[ExtractionResult] = []
+        pending = list(releases)
+        if not warmed_prompt_cache and pending:
+            first_res = _run_one(pending[0])
+            results.append(first_res)
+            pending = pending[1:]
+            warmed_prompt_cache = True
+
+        if workers > 1 and len(pending) > 1:
             with ThreadPoolExecutor(max_workers=workers) as pool:
-                results = list(pool.map(_run_one, releases))
+                results.extend(pool.map(_run_one, pending))
         else:
-            results = [_run_one(rel) for rel in releases]
+            results.extend(_run_one(rel) for rel in pending)
 
         prod_changes: list[dict[str, Any]] = []
         processed_ids: set[str] = set()
         prod_dropped = 0
         prod_errors = 0
+        prod_cost = 0.0
+        prod_calls = 0
+        prod_cache_hits = 0
         for res in results:
             total_usage = _sum_usage(total_usage, res.usage)
             total_cost += res.cost_usd
+            prod_cost += res.cost_usd
             total_calls += res.calls
+            prod_calls += res.calls
             total_cache_hits += res.cache_hits
+            prod_cache_hits += res.cache_hits
             warnings_all.extend(res.warnings)
             for d in res.dropped:
                 prod_dropped += 1
@@ -346,17 +365,29 @@ def process_products(
                 "preserved_human": merge_res.preserved_human,
             }
 
-        per_product.append(
-            {
-                "product": product.id,
-                "releases": len(releases),
-                "processed": len(processed_ids),
-                "changes": len(prod_changes),
-                "dropped": prod_dropped,
-                "errors": prod_errors,
-                "merged": merged_info,
-            }
-        )
+        row_summary = {
+            "product": product.id,
+            "releases": len(releases),
+            "processed": len(processed_ids),
+            "changes": len(prod_changes),
+            "dropped": prod_dropped,
+            "errors": prod_errors,
+            "calls": prod_calls,
+            "cache_hits": prod_cache_hits,
+            "cost_usd": round(prod_cost, 6),
+            "elapsed_sec": round(time.monotonic() - t_prod_start, 1),
+            "merged": merged_info,
+        }
+        per_product.append(row_summary)
+        if progress:
+            print(
+                f"[{len(per_product):2d}/{len(chosen):2d}] {product.id:22} "
+                f"rel={len(processed_ids):4d}/{len(releases):<4d} chg={len(prod_changes):5d} "
+                f"drop={prod_dropped:3d} err={prod_errors:2d} cache={prod_cache_hits}/{prod_calls} "
+                f"cost=${prod_cost:.4f} (cum=${total_cost:.4f}) "
+                f"t={row_summary['elapsed_sec']:.1f}s (total={time.monotonic() - t_run_start:.0f}s)",
+                flush=True,
+            )
 
     return {
         "finished_at": utc_timestamp(),
@@ -397,18 +428,16 @@ def main(argv: list[str] | None = None) -> int:
         dry_run=args.dry_run,
         use_cache=not args.no_cache,
         reasoning_effort=args.reasoning_effort,
+        progress=True,
     )
     stamp = report["finished_at"].replace(":", "").replace("-", "")
     write_json(RUNS_DIR / f"process-{stamp}.json", report)
-    for row in report["products"]:
-        print(
-            f"{row['product']:22} releases={row['processed']}/{row['releases']} "
-            f"changes={row['changes']:4d} dropped={row['dropped']:2d} errors={row['errors']:2d}"
-        )
     print(
-        f"model={report['model']} calls={report['calls']} (cache={report['cache_hits']}) "
+        f"DONE model={report['model']}@{report['reasoning_effort']} "
+        f"calls={report['calls']} (cache={report['cache_hits']}) "
         f"tokens_in={report['usage']['input_tokens']} (cached={report['usage']['cached_input_tokens']}) "
-        f"tokens_out={report['usage']['output_tokens']} est_cost=${report['estimated_cost_usd']:.4f}"
+        f"tokens_out={report['usage']['output_tokens']} est_cost=${report['estimated_cost_usd']:.4f} "
+        f"errors={len(report['errors'])}"
     )
     return 1 if report["errors"] else 0
 

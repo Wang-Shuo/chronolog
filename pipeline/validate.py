@@ -211,29 +211,84 @@ def validate_firsts(
     products: list[catalog.Product],
     cap_data: dict[str, Any],
     path: Path = FIRSTS_PATH,
+    changes_dir: Path = CHANGES_DIR,
 ) -> int:
     data = read_yaml(path) or {}
     rows = data.get("firsts")
     if not isinstance(rows, list):
         raise DataError("firsts.yaml must define a firsts list")
-    product_ids = {p.id for p in products}
-    cap_ids = {c["id"] for c in cap_data["capabilities"]}
+    products_by_id = {p.id: p for p in products}
+    caps_by_id = {c["id"]: c for c in cap_data["capabilities"]}
+
+    # Lazy-load existing change stores per product for cross-reference checks.
+    changes_by_product: dict[str, dict[str, dict[str, Any]]] = {}
+
+    def _changes_for(pid: str) -> dict[str, dict[str, Any]] | None:
+        if pid not in changes_by_product:
+            cpath = change_store.path_for(pid, changes_dir)
+            if not cpath.exists():
+                return None
+            changes_by_product[pid] = {
+                ch["id"]: ch for ch in change_store.read_changes(pid, changes_dir)
+            }
+        return changes_by_product[pid]
+
     seen: set[tuple[str, str]] = set()
+    prev_key: tuple[str, str] | None = None
     for index, row in enumerate(rows):
         cid, pid = row.get("capability"), row.get("product")
-        if cid not in cap_ids:
+        cap = caps_by_id.get(cid)
+        if cap is None:
             raise DataError(f"firsts[{index}]: unknown capability {cid!r}")
-        if pid not in product_ids:
+        prod = products_by_id.get(pid)
+        if prod is None:
             raise DataError(f"firsts[{index}]: unknown product {pid!r}")
-        if (cid, pid) in seen:
-            raise DataError(f"firsts[{index}]: duplicate pair ({cid}, {pid})")
-        seen.add((cid, pid))
+        if prod.form not in cap["forms"]:
+            raise DataError(
+                f"firsts[{index}]: capability {cid!r} does not apply to {pid!r} (form={prod.form})"
+            )
+        pair = (cid, pid)
+        if pair in seen:
+            raise DataError(f"firsts[{index}]: duplicate pair {pair}")
+        if prev_key is not None and pair < prev_key:
+            raise DataError(f"firsts[{index}]: rows not sorted by (capability, product) at {pair}")
+        seen.add(pair)
+        prev_key = pair
+
         status = row.get("status")
         if status not in FIRST_STATUSES:
             raise DataError(f"firsts[{index}]: invalid status {status!r}")
+        if status == "candidate" and "proposed_status" in row:
+            if row["proposed_status"] not in ("confirmed", "pre_coverage"):
+                raise DataError(f"firsts[{index}]: invalid proposed_status {row['proposed_status']!r}")
+
+        change_id = row.get("change_id")
+        date_val = row.get("date")
         if status in {"confirmed", "candidate"}:
-            if not row.get("change_id") or not ISO_DATE_RE.fullmatch(str(row.get("date", ""))):
+            if not change_id or not ISO_DATE_RE.fullmatch(str(date_val or "")):
                 raise DataError(f"firsts[{index}]: {status} requires change_id and YYYY-MM-DD date")
+            parse_date(str(date_val))
+        elif date_val:
+            if not ISO_DATE_RE.fullmatch(str(date_val)):
+                raise DataError(f"firsts[{index}]: invalid date {date_val!r}")
+            parse_date(str(date_val))
+
+        if change_id:
+            prod_changes = _changes_for(pid)
+            if prod_changes is not None:
+                ch = prod_changes.get(change_id)
+                if ch is None:
+                    raise DataError(
+                        f"firsts[{index}]: change_id {change_id!r} not found in data/changes/{pid}.jsonl"
+                    )
+                if date_val and ch["date"] != date_val:
+                    raise DataError(
+                        f"firsts[{index}]: date {date_val!r} disagrees with change {change_id!r} ({ch['date']!r})"
+                    )
+                if cid not in (ch.get("capabilities") or []):
+                    raise DataError(
+                        f"firsts[{index}]: change {change_id!r} is not tagged with capability {cid!r}"
+                    )
     return len(rows)
 
 
@@ -258,7 +313,7 @@ def validate_all(
     cap_data = validate_capabilities(capabilities_path)
     release_stats = validate_releases(products, releases_dir)
     changes_count = validate_changes(products, cap_data, releases_dir, changes_dir)
-    firsts_count = validate_firsts(products, cap_data, firsts_path)
+    firsts_count = validate_firsts(products, cap_data, firsts_path, changes_dir)
     overrides_count = validate_overrides(overrides_path)
     return {
         "products": len(products),

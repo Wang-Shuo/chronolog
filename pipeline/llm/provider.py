@@ -109,7 +109,7 @@ class LLMProvider(Protocol):
         user: str,
         schema_name: str,
         schema: dict[str, Any],
-        max_output_tokens: int = 8192,
+        max_output_tokens: int = 16384,
         reasoning_effort: str | None = None,
     ) -> LLMResponse: ...
 
@@ -126,8 +126,8 @@ class OpenAIProvider:
         *,
         api_key: str | None = None,
         base_url: str | None = None,
-        timeout: float = 120.0,
-        max_retries: int = 3,
+        timeout: float = 180.0,
+        max_retries: int = 5,
     ) -> None:
         load_dotenv()
         self._api_key = (api_key or os.environ.get("OPENAI_API_KEY") or "").strip()
@@ -188,7 +188,7 @@ class OpenAIProvider:
         user: str,
         schema_name: str,
         schema: dict[str, Any],
-        max_output_tokens: int = 8192,
+        max_output_tokens: int = 16384,
         reasoning_effort: str | None = None,
     ) -> LLMResponse:
         payload: dict[str, Any] = {
