@@ -1,0 +1,99 @@
+name: Weekly Draft & Capability Proposals
+
+on:
+  workflow_dispatch:
+    inputs:
+      week:
+        description: Target ISO week (e.g. 2026-w50; empty for default completed week)
+        type: string
+        required: false
+        default: ""
+      apply_candidates:
+        description: Append validated Stage 3 candidate capabilities to data/capabilities.yaml
+        type: boolean
+        required: false
+        default: false
+      force:
+        description: Overwrite existing content/weekly/<week>.md if present
+        type: boolean
+        required: false
+        default: false
+  schedule:
+    # Every Sunday at 20:00 Asia/Shanghai (12:00 UTC).
+    - cron: "0 12 * * 0"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: weekly-draft
+  cancel-in-progress: false
+
+jobs:
+  weekly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: python -m pip install -e '.[dev]'
+
+      - name: Resolve target ISO week
+        id: target
+        run: |
+          week="${{ inputs.week }}"
+          if [ -z "$week" ]; then
+            week=$(python -c "from datetime import datetime; from zoneinfo import ZoneInfo; from pipeline.weekly import default_target_week; print(default_target_week(datetime.now(ZoneInfo('Asia/Shanghai')).date()))")
+          fi
+          echo "week=${week}" >> "$GITHUB_OUTPUT"
+          echo "Target week: ${week}"
+
+      - name: Run Stage 3 (proposals) & Stage 4 (weekly draft)
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
+          CHRONOLOG_MODEL_STRONG: ${{ vars.CHRONOLOG_MODEL_STRONG || 'gpt-6.2-sol' }}
+          CHRONOLOG_STRONG_REASONING_EFFORT: ${{ vars.CHRONOLOG_STRONG_REASONING_EFFORT || 'low' }}
+        run: |
+          args=(run --week "${{ steps.target.outputs.week }}" --pr-body /tmp/weekly-pr.md)
+          if [ "${{ inputs.apply_candidates }}" = "true" ]; then
+            args+=(--apply-candidates)
+          fi
+          if [ "${{ inputs.force }}" = "true" ]; then
+            args+=(--force)
+          fi
+          python -m pipeline.weekly "${args[@]}"
+
+      - name: Validate data and weekly frontmatter
+        run: python -m pipeline.validate
+
+      - name: Open or update weekly PR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          week="${{ steps.target.outputs.week }}"
+          if git diff --quiet -- content/weekly/ data/capabilities.yaml && [ -z "$(git ls-files --others --exclude-standard content/weekly/)" ]; then
+            echo "No weekly draft changes."
+            exit 0
+          fi
+          branch="weekly/${week}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$branch"
+          git add content/weekly/ data/capabilities.yaml
+          git commit -m "weekly: draft ${week}"
+          git push --force-with-lease origin "$branch"
+
+          base="${{ github.ref_name }}"
+          existing_pr=$(gh pr list --head "$branch" --base "$base" --json number --jq '.[0].number // empty')
+          if [ -n "$existing_pr" ]; then
+            gh pr edit "$existing_pr" --body-file /tmp/weekly-pr.md
+          else
+            gh pr create --base "$base" --head "$branch" \
+              --title "weekly: ChronoLog ${week}" \
+              --body-file /tmp/weekly-pr.md
+          fi

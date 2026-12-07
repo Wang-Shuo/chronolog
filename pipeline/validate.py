@@ -22,11 +22,14 @@ CAPABILITIES_PATH = ROOT / "data" / "capabilities.yaml"
 CHANGES_DIR = change_store.CHANGES_DIR
 FIRSTS_PATH = ROOT / "data" / "firsts.yaml"
 OVERRIDES_PATH = ROOT / "data" / "overrides.yaml"
+WEEKLY_DIR = ROOT / "content" / "weekly"
 
 TIERS = ("core", "extended")
 CAP_STATUSES = ("candidate", "active", "retired")
 FIRST_STATUSES = ("confirmed", "candidate", "pre_coverage")
 ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+WEEK_ID_RE = re.compile(r"^\d{4}-w\d{2}$")
+MAX_WEEKLY_PER_PRODUCT = 2
 
 
 class DataError(ValueError):
@@ -300,6 +303,97 @@ def validate_overrides(path: Path = OVERRIDES_PATH) -> int:
     return len(overrides)
 
 
+def validate_weekly(
+    products: list[catalog.Product],
+    cap_data: dict[str, Any],
+    weekly_dir: Path = WEEKLY_DIR,
+    changes_dir: Path = CHANGES_DIR,
+) -> int:
+    """Validate ``content/weekly/*.md`` frontmatter, change_id refs, and per-product caps."""
+    if not weekly_dir.exists():
+        return 0
+    files = sorted(weekly_dir.glob("*.md"))
+    if not files:
+        return 0
+
+    import yaml
+
+    active_caps = {c["id"] for c in cap_data["capabilities"] if c.get("status") == "active"}
+    changes_by_id: dict[str, dict[str, Any]] = {}
+    for prod in products:
+        if change_store.path_for(prod.id, changes_dir).exists():
+            for ch in change_store.read_changes(prod.id, changes_dir):
+                changes_by_id[ch["id"]] = ch
+
+    seen_issues: set[int] = set()
+    for path in files:
+        raw = path.read_text(encoding="utf-8")
+        m = re.match(r"^---\r?\n(.*?)\r?\n---\r?\n?(.*)$", raw, re.DOTALL)
+        if not m:
+            raise DataError(f"weekly {path.name}: missing YAML frontmatter")
+        meta = yaml.safe_load(m.group(1)) or {}
+        if not isinstance(meta, dict):
+            raise DataError(f"weekly {path.name}: frontmatter must be a mapping")
+
+        week = str(meta.get("week") or "")
+        if not WEEK_ID_RE.fullmatch(week) or week != path.stem:
+            raise DataError(f"weekly {path.name}: week {week!r} must match filename stem and YYYY-wNN")
+
+        issue_num = meta.get("issue_number")
+        if not isinstance(issue_num, int) or issue_num <= 0:
+            raise DataError(f"weekly {path.name}: issue_number must be a positive integer")
+        if issue_num in seen_issues:
+            raise DataError(f"weekly {path.name}: duplicate issue_number {issue_num}")
+        seen_issues.add(issue_num)
+
+        published = str(meta.get("published") or "")
+        if not ISO_DATE_RE.fullmatch(published):
+            raise DataError(f"weekly {path.name}: invalid published date {published!r}")
+        parse_date(published)
+
+        rng = meta.get("range")
+        if not isinstance(rng, list) or len(rng) != 2:
+            raise DataError(f"weekly {path.name}: range must be a 2-element [start, end] list")
+        start_s, end_s = str(rng[0]), str(rng[1])
+        if not ISO_DATE_RE.fullmatch(start_s) or not ISO_DATE_RE.fullmatch(end_s):
+            raise DataError(f"weekly {path.name}: invalid range dates {rng!r}")
+        if parse_date(start_s) > parse_date(end_s):
+            raise DataError(f"weekly {path.name}: range start {start_s} > end {end_s}")
+
+        for req in ("headline", "lede"):
+            if not str(meta.get(req) or "").strip():
+                raise DataError(f"weekly {path.name}: missing {req}")
+
+        featured = meta.get("featured_capability")
+        if featured and str(featured) not in active_caps:
+            raise DataError(f"weekly {path.name}: featured_capability {featured!r} is not an active capability")
+
+        items = meta.get("items")
+        if not isinstance(items, list) or not items:
+            raise DataError(f"weekly {path.name}: items must be a non-empty list")
+
+        seen_cids: set[str] = set()
+        per_prod: dict[str, int] = {}
+        for idx, item in enumerate(items):
+            if not isinstance(item, dict) or not item.get("change_id"):
+                raise DataError(f"weekly {path.name}: items[{idx}] missing change_id")
+            cid = str(item["change_id"])
+            if cid in seen_cids:
+                raise DataError(f"weekly {path.name}: duplicate change_id {cid!r}")
+            seen_cids.add(cid)
+            if changes_by_id:
+                ch = changes_by_id.get(cid)
+                if ch is None:
+                    raise DataError(f"weekly {path.name}: unknown change_id {cid!r}")
+                pid = ch["product"]
+                per_prod[pid] = per_prod.get(pid, 0) + 1
+                if per_prod[pid] > MAX_WEEKLY_PER_PRODUCT:
+                    raise DataError(
+                        f"weekly {path.name}: product {pid!r} exceeds max {MAX_WEEKLY_PER_PRODUCT} items"
+                    )
+    return len(files)
+
+
 def validate_all(
     *,
     catalog_path: Path = catalog.CATALOG_PATH,
@@ -308,6 +402,7 @@ def validate_all(
     changes_dir: Path = CHANGES_DIR,
     firsts_path: Path = FIRSTS_PATH,
     overrides_path: Path = OVERRIDES_PATH,
+    weekly_dir: Path = WEEKLY_DIR,
 ) -> dict[str, Any]:
     products = catalog.load_catalog(catalog_path)
     cap_data = validate_capabilities(capabilities_path)
@@ -315,6 +410,7 @@ def validate_all(
     changes_count = validate_changes(products, cap_data, releases_dir, changes_dir)
     firsts_count = validate_firsts(products, cap_data, firsts_path, changes_dir)
     overrides_count = validate_overrides(overrides_path)
+    weekly_count = validate_weekly(products, cap_data, weekly_dir, changes_dir)
     return {
         "products": len(products),
         "capabilities": len(cap_data["capabilities"]),
@@ -322,6 +418,7 @@ def validate_all(
         "changes": changes_count,
         "firsts": firsts_count,
         "overrides": overrides_count,
+        "weekly": weekly_count,
         "by_product": release_stats,
     }
 
@@ -335,7 +432,7 @@ def main() -> int:
     print(
         f"OK: {summary['products']} products, {summary['capabilities']} capabilities, "
         f"{summary['releases']} releases, {summary['changes']} changes, "
-        f"{summary['firsts']} firsts, {summary['overrides']} overrides"
+        f"{summary['firsts']} firsts, {summary['overrides']} overrides, {summary['weekly']} weekly"
     )
     return 0
 
