@@ -6,6 +6,7 @@ ChronoLog 追踪 AI 编程工具、Agent 编排层与通用 AI 助手的官方�
 - 重构决策日志：[docs/redesign-2026-12/decisions.md](docs/redesign-2026-12/decisions.md)
 - v2.0 实施计划：[docs/redesign-2026-12/implementation-plan.md](docs/redesign-2026-12/implementation-plan.md)
 - 优化版种子能力清单：[docs/redesign-2026-12/capabilities.md](docs/redesign-2026-12/capabilities.md)（注册表：[data/capabilities.yaml](data/capabilities.yaml)）
+- M2 模型评测与成本报告：[docs/redesign-2026-12/m2-eval-report.md](docs/redesign-2026-12/m2-eval-report.md)
 - 视觉样张：[docs/redesign-2026-12/samples/a2-journal-lines.html](docs/redesign-2026-12/samples/a2-journal-lines.html)
 
 > v1（Quartz / Obsidian、45 个产品、按主题组织）完整冻结在 git tag `v1-quartz-final`。
@@ -13,8 +14,9 @@ ChronoLog 追踪 AI 编程工具、Agent 编排层与通用 AI 助手的官方�
 ## 当前进度
 
 - **M0 清理与骨架**：完成。v1 产物与旧管道已移除，采集器迁至 `pipeline/collect/`，测试与 CI 已切换至 v2。
-- **M1 数据层**：完成。22 个产品的目录与覆盖说明见 [data/products.yaml](data/products.yaml)，原始发布记录存于 `data/releases/*.jsonl`。
-- **M2–M6**：待推进（LLM 处理与评测 → 回填与首次出现审核 → Astro 站点 → 周报内测 → 公开）。
+- **M1 数据层**：完成。22 个产品的目录与覆盖说明见 [data/products.yaml](data/products.yaml)，原始发布记录存于 `data/releases/*.jsonl`（3,919 条），60 条能力全部审定为 `active`。
+- **M2 处理层与评测**：完成。实现 OpenAI 封装、磁盘缓存、Stage 1 抽取与硬约束守卫，在 50 条分层金标准上评测 5 组模型配置并定型为 `gpt-6-luna@medium`（能力精确率 98.9%、召回率 97.7%、语义陷阱 16/16、硬约束 100%、3,919 条全量回填预估 $4.62）。详见 [m2-eval-report.md](docs/redesign-2026-12/m2-eval-report.md)。
+- **M3–M6**：待推进（全量回填与首次出现审核 → Astro 站点 → 周报内测 → 公开）。
 
 ## 本地开发
 
@@ -48,6 +50,18 @@ python -m pipeline.collect --products chatgpt --snapshot chatgpt=/abs/path/chatg
 export CHRONOLOG_GITHUB_READ_TOKEN=...
 ```
 
+## LLM 处理与评测命令
+
+复制 `.env.example` 为 `.env` 并填入 `OPENAI_API_KEY` 后即可运行：
+
+```bash
+# 对指定产品最近 N 条发布试跑 Stage 1 抽取（不写盘）
+python -m pipeline.process --products claude-code,cursor --limit 3 --dry-run
+
+# 运行 50 条分层金标准评测并打印误差诊断
+python -m pipeline.eval.benchmark --models gpt-6-luna@medium gpt-6-luna@low --workers 8 --show-errors
+```
+
 ## 目录结构
 
 ```
@@ -55,7 +69,8 @@ data/
   products.yaml         22 个产品的元数据、形态、线路色、覆盖说明与来源配置
   capabilities.yaml     能力注册表（60 条已审定能力：30 核心 + 30 扩展）
   releases/*.jsonl      各产品的原始发布记录（按 date, id 排序，幂等合并）
-  changes/              LLM 拆分后的变化记录（M2 起填充）
+  changes/              LLM 拆分后的变化记录（M3 全量回填）
+  eval/                 M2 50 条分层评测样本与人工审定金标准（sample_50.yaml / gold_50.yaml）
   firsts.yaml           能力 × 产品首次出现记录（M3 起填充）
   overrides.yaml        人工更正（LLM 重跑不覆盖）
 content/
@@ -64,7 +79,10 @@ content/
   products/             可选的产品简介
 pipeline/
   collect/              官方来源采集器、目录校验、JSONL 存储与 CLI
+  llm/                  OpenAI Provider、结构化输出、磁盘缓存与价格估算
+  process/              Stage 1 提示词与 Schema、硬约束守卫、分块抽取与合并存储
+  eval/                 分层抽样脚本与多模型基准评测框架
   migrate/              v1 原始归档导入脚本
-  validate.py           数据层结构与一致性校验
+  validate.py           数据层结构与一致性校验（含 changes 逐字引文与能力守卫）
 tests/                  单元测试与仓库数据校验测试
 ```

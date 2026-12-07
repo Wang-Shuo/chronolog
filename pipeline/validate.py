@@ -14,8 +14,12 @@ from typing import Any
 
 from pipeline.collect import catalog, store
 from pipeline.collect.common import ROOT, parse_date, read_yaml
+from pipeline.process import guards as change_guards
+from pipeline.process import store as change_store
+from pipeline.process.schema import KINDS, LEVELS, ROLES
 
 CAPABILITIES_PATH = ROOT / "data" / "capabilities.yaml"
+CHANGES_DIR = change_store.CHANGES_DIR
 FIRSTS_PATH = ROOT / "data" / "firsts.yaml"
 OVERRIDES_PATH = ROOT / "data" / "overrides.yaml"
 
@@ -135,6 +139,74 @@ def validate_releases(
     return stats
 
 
+def validate_changes(
+    products: list[catalog.Product],
+    cap_data: dict[str, Any],
+    releases_dir: Path = store.RELEASES_DIR,
+    changes_dir: Path = CHANGES_DIR,
+) -> int:
+    """Validate every present ``data/changes/<product>.jsonl`` against hard invariants."""
+    active_caps = {c["id"]: c for c in cap_data["capabilities"] if c.get("status") == "active"}
+    total = 0
+    for product in products:
+        path = change_store.path_for(product.id, changes_dir)
+        if not path.exists():
+            continue
+        releases = {r["id"]: r for r in store.read_releases(product.id, releases_dir)}
+        rows = change_store.read_changes(product.id, changes_dir)
+        seen_ids: set[str] = set()
+        prev_sort: tuple[str, str] | None = None
+        for row in rows:
+            unknown = set(row) - set(change_store.KEY_ORDER)
+            if unknown:
+                raise DataError(f"changes/{product.id}: unknown keys {sorted(unknown)}")
+            cid = row.get("id", "")
+            if not cid or cid in seen_ids:
+                raise DataError(f"changes/{product.id}: missing or duplicate id {cid!r}")
+            seen_ids.add(cid)
+            if row.get("product") != product.id:
+                raise DataError(f"changes/{product.id}/{cid}: product mismatch")
+            rel = releases.get(row.get("release_id", ""))
+            if rel is None:
+                raise DataError(f"changes/{product.id}/{cid}: unknown release_id {row.get('release_id')!r}")
+            if row.get("date") != rel["date"]:
+                raise DataError(f"changes/{product.id}/{cid}: date disagrees with release")
+            span = row.get("quote_span")
+            quote = row.get("quote", "")
+            if (
+                not isinstance(span, list)
+                or len(span) != 2
+                or not all(isinstance(x, int) for x in span)
+                or span[0] < 0
+                or span[1] <= span[0]
+                or rel["body"][span[0]:span[1]] != quote
+            ):
+                raise DataError(f"changes/{product.id}/{cid}: quote is not verbatim release.body[span]")
+            title_err = change_guards.validate_title(str(row.get("title", "")))
+            if title_err:
+                raise DataError(f"changes/{product.id}/{cid}: {title_err}")
+            if row.get("level") not in LEVELS or row.get("kind") not in KINDS or row.get("role") not in ROLES:
+                raise DataError(f"changes/{product.id}/{cid}: invalid level/kind/role")
+            caps = row.get("capabilities")
+            if not isinstance(caps, list) or len(caps) != len(set(caps)):
+                raise DataError(f"changes/{product.id}/{cid}: invalid capabilities")
+            for cap_id in caps:
+                cap = active_caps.get(cap_id)
+                if cap is None or product.form not in cap["forms"]:
+                    raise DataError(f"changes/{product.id}/{cid}: invalid or out-of-form capability {cap_id!r}")
+            if not caps and row["role"] != "none":
+                raise DataError(f"changes/{product.id}/{cid}: role must be 'none' when capabilities is empty")
+            llm = row.get("llm") or {}
+            if not all(llm.get(k) for k in ("model", "prompt_version", "input_hash")):
+                raise DataError(f"changes/{product.id}/{cid}: missing llm provenance fields")
+            sort_key = (row["date"], cid)
+            if prev_sort is not None and sort_key < prev_sort:
+                raise DataError(f"changes/{product.id}: rows not sorted by (date, id) at {cid}")
+            prev_sort = sort_key
+        total += len(rows)
+    return total
+
+
 def validate_firsts(
     products: list[catalog.Product],
     cap_data: dict[str, Any],
@@ -178,18 +250,21 @@ def validate_all(
     catalog_path: Path = catalog.CATALOG_PATH,
     capabilities_path: Path = CAPABILITIES_PATH,
     releases_dir: Path = store.RELEASES_DIR,
+    changes_dir: Path = CHANGES_DIR,
     firsts_path: Path = FIRSTS_PATH,
     overrides_path: Path = OVERRIDES_PATH,
 ) -> dict[str, Any]:
     products = catalog.load_catalog(catalog_path)
     cap_data = validate_capabilities(capabilities_path)
     release_stats = validate_releases(products, releases_dir)
+    changes_count = validate_changes(products, cap_data, releases_dir, changes_dir)
     firsts_count = validate_firsts(products, cap_data, firsts_path)
     overrides_count = validate_overrides(overrides_path)
     return {
         "products": len(products),
         "capabilities": len(cap_data["capabilities"]),
         "releases": sum(s["count"] for s in release_stats.values()),
+        "changes": changes_count,
         "firsts": firsts_count,
         "overrides": overrides_count,
         "by_product": release_stats,
@@ -204,7 +279,8 @@ def main() -> int:
         return 1
     print(
         f"OK: {summary['products']} products, {summary['capabilities']} capabilities, "
-        f"{summary['releases']} releases, {summary['firsts']} firsts, {summary['overrides']} overrides"
+        f"{summary['releases']} releases, {summary['changes']} changes, "
+        f"{summary['firsts']} firsts, {summary['overrides']} overrides"
     )
     return 0
 
