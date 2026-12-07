@@ -1,0 +1,11 @@
+# 能力 × 产品的首次出现记录（由 M3 回填与人工确认生成）
+#
+# 每条记录结构：
+#   - capability: <capability_id>
+#     product: <product_id>
+#     status: confirmed | candidate | pre_coverage
+#     change_id: <change_id>        # confirmed / candidate 时必填
+#     date: YYYY-MM-DD              # confirmed / candidate 时必填
+#     note: ""                      # 覆盖前说明或人工备注
+
+firsts: []
