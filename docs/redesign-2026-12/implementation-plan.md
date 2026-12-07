@@ -144,26 +144,24 @@ chronolog/
 
 M0、M1 可以马上开始。M2 需要你参与评测集的标注，大约 1 小时。M3 需要你审定能力清单，并完成冷启动审核。
 
-## 9. 种子能力清单（已优化，待审定）
+## 9. 种子能力清单（已审定）
 
-基于 v1 归档中 17 个产品的 38,585 条引文统计、22 个产品的真实发布记录复核以及官方文档结构调研，原 23 条草案已重整为 **9 个分组、61 条能力**（30 条核心层 + 31 条扩展层），每条都补充了判定口径（`include` / `exclude`）、各厂商别名与适用形态：
+基于 v1 归档中 17 个产品的 38,585 条引文统计、22 个产品全部 3,919 条真实发布记录复核以及官方文档结构调研，原 23 条草案已重整并审定为 **9 个分组、60 条能力**（30 条核心层 + 30 条扩展层），全部启用为 `status: active`，每条均包含判定标准（`include` / `exclude`）、中英文别名与适用形态：
 
-- 机器可读注册表：[data/capabilities.yaml](file:///Users/wangshuo/SideProjects/chronolog/data/capabilities.yaml)（当前全部为 `status: candidate`，待人工审定为 `active`）
-- 整理方法、与旧 23 条的差异及完整速览：[docs/redesign-2026-12/capabilities.md](file:///Users/wangshuo/SideProjects/chronolog/docs/redesign-2026-12/capabilities.md)
+- 机器可读注册表：[data/capabilities.yaml](file:///Users/wangshuo/SideProjects/chronolog/data/capabilities.yaml)
+- 审阅修订记录与完整速览：[docs/redesign-2026-12/capabilities.md](file:///Users/wangshuo/SideProjects/chronolog/docs/redesign-2026-12/capabilities.md)
 
-| 分组 | 核心层（30，默认展示 & 冷启动必审） | 扩展层（31，默认折叠 & 逐步补全） |
+| 分组 | 核心层（30，默认展示 & 冷启动必审） | 扩展层（30，默认折叠 & 逐步补全） |
 |---|---|---|
 | 规划与执行 | Plan mode、Autonomy modes、Goal mode | Todo list、Mid-turn steering、Side questions |
-| 多 Agent 与委派 | Subagents、Custom agents、Parallel sessions、Background agents、Multi-harness、Worktree isolation | Agent teams、Session handoff |
-| 上下文与记忆 | Project instructions、Memory、Checkpoints、Projects | Custom instructions、Context compaction、Resume & fork、Codebase index、Multi-directory |
+| 多 Agent 与委派 | Subagents、Agent teams、Background agents、Worktree isolation、Multi-harness | Custom agents、Parallel sessions、Session handoff |
+| 上下文与记忆 | Project instructions、Memory、Context compaction、Checkpoints | Custom instructions、Resume & fork、Codebase index、Multi-directory、Projects |
 | 扩展与集成 | MCP、Skills、Hooks、Plugins、Apps & connectors、Headless & SDK | Custom commands、CI integration、IDE integration、Chat integration、Issue tracker |
 | 权限与治理 | Permission rules、Sandbox | Managed settings、OpenTelemetry、Usage visibility |
-| 模型与推理 | Bring your own model (BYOK) | Auto model selection、Reasoning effort、Fast mode |
-| 工具与多模态 | Web search、Browser & computer use、Deep research、Canvas & artifacts | Image input、Voice、Image generation、Design mode |
+| 模型与推理 | Bring your own model (BYOK)、Reasoning effort | Auto model selection、Fast mode |
+| 工具与多模态 | Browser & computer use、Voice、Deep research、Canvas & artifacts | Web search、Image input、Image generation、Design mode |
 | 协作与交付 | Code review、Scheduled & triggered tasks、Remote control | PR automation、Remote hosts、Interactive diff review、Share sessions |
-| 编辑器内 | Next-edit prediction | Inline edit、Language server tools (LSP) |
-
-审阅重点见 [capabilities.md 第 5 节](file:///Users/wangshuo/SideProjects/chronolog/docs/redesign-2026-12/capabilities.md)。
+| 编辑器内 | Next-edit prediction | Language server tools (LSP) |
 
 ## 10. 风险与应对
 

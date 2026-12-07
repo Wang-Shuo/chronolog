@@ -14,7 +14,7 @@ ChronoLog 追踪 AI 编程工具、Agent 编排层与通用 AI 助手的官方�
 
 - **M0 清理与骨架**：完成。v1 产物与旧管道已移除，采集器迁至 `pipeline/collect/`，测试与 CI 已切换至 v2。
 - **M1 数据层**：完成。22 个产品的目录与覆盖说明见 [data/products.yaml](data/products.yaml)，原始发布记录存于 `data/releases/*.jsonl`。
-- **M2–M6**：待确认能力清单后继续推进（LLM 处理与评测 → 回填与首次出现审核 → Astro 站点 → 周报内测 → 公开）。
+- **M2–M6**：待推进（LLM 处理与评测 → 回填与首次出现审核 → Astro 站点 → 周报内测 → 公开）。
 
 ## 本地开发
 
@@ -53,7 +53,7 @@ export CHRONOLOG_GITHUB_READ_TOKEN=...
 ```
 data/
   products.yaml         22 个产品的元数据、形态、线路色、覆盖说明与来源配置
-  capabilities.yaml     能力注册表（61 条候选能力，待人工审定为 active）
+  capabilities.yaml     能力注册表（60 条已审定能力：30 核心 + 30 扩展）
   releases/*.jsonl      各产品的原始发布记录（按 date, id 排序，幂等合并）
   changes/              LLM 拆分后的变化记录（M2 起填充）
   firsts.yaml           能力 × 产品首次出现记录（M3 起填充）

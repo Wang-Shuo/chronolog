@@ -72,6 +72,10 @@ def validate_capabilities(path: Path = CAPABILITIES_PATH) -> dict[str, Any]:
             raise DataError(f"capability {cid}: invalid forms {forms!r}")
         if len(forms) != len(set(forms)):
             raise DataError(f"capability {cid}: duplicate forms")
+        aliases = cap.get("aliases") or []
+        norm_aliases = [str(a).strip().casefold() for a in aliases]
+        if len(norm_aliases) != len(set(norm_aliases)):
+            raise DataError(f"capability {cid}: duplicate aliases")
     return data
 
 

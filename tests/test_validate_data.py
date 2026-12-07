@@ -10,18 +10,21 @@ from pipeline.collect import catalog, store
 def test_real_repository_data_is_valid():
     summary = validate.validate_all()
     assert summary["products"] == 22
-    assert summary["capabilities"] >= 40
+    assert summary["capabilities"] == 60
     assert summary["releases"] > 3000
     assert set(summary["by_product"]) == {p.id for p in catalog.load_catalog()}
+    caps = validate.validate_capabilities()["capabilities"]
+    assert sum(1 for c in caps if c["tier"] == "core") == 30
+    assert all(c["status"] == "active" for c in caps)
 
 
-def test_capabilities_rejects_bad_group_or_form(tmp_path):
+def test_capabilities_rejects_bad_group_form_or_duplicate_aliases(tmp_path):
     bad = {
         "groups": [{"id": "g1", "name": "Group 1"}],
         "capabilities": [{
             "id": "cap-a", "name": "Cap A", "name_zh": "能力 A", "group": "missing",
             "tier": "core", "forms": ["cli"], "definition": "d", "include": "i", "exclude": "e",
-            "status": "candidate",
+            "aliases": ["Foo", "foo"], "status": "candidate",
         }],
     }
     path = tmp_path / "capabilities.yaml"
@@ -33,6 +36,11 @@ def test_capabilities_rejects_bad_group_or_form(tmp_path):
     bad["capabilities"][0]["forms"] = ["invalid-form"]
     path.write_text(yaml.safe_dump(bad, allow_unicode=True), encoding="utf-8")
     with pytest.raises(validate.DataError, match="invalid forms"):
+        validate.validate_capabilities(path)
+
+    bad["capabilities"][0]["forms"] = ["cli"]
+    path.write_text(yaml.safe_dump(bad, allow_unicode=True), encoding="utf-8")
+    with pytest.raises(validate.DataError, match="duplicate aliases"):
         validate.validate_capabilities(path)
 
 
