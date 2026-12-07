@@ -1,9 +1,0 @@
-{
-  "complete": true,
-  "rows": 477,
-  "chunks": 478,
-  "max_full_input_tokens": 488,
-  "full_source_token_coverage": true,
-  "vectors_sha256": "bc54333da2da603a8fbcf80c3fe24861fef8a92bb321ea92c293363643a76583",
-  "elapsed_s": 8.98
-}

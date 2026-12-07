@@ -1,141 +1,16 @@
-import argparse
-import shutil
-import subprocess
-import sys
-from pathlib import Path
 from types import SimpleNamespace
-from uuid import uuid4
 
 import pytest
 
-from _scripts import collect
-from _scripts.collect import (
-    collect_fixture,
+from pipeline.collect import core as collect
+from pipeline.collect.core import (
     collect_live,
     fetch_github_releases,
     fetch_rss_releases,
-    load_sources,
     parse_chatgpt_changelog,
     parse_cursor_changelog_page,
     parse_windsurf_changelog,
-    positive_int,
 )
-
-
-def test_load_sources_returns_enabled_products():
-    products = load_sources(Path("_scripts/sources.yaml"))
-    assert {product["name"] for product in products} == {
-        "chatgpt",
-        "claude-code",
-        "cursor",
-        "codex-cli",
-        "gemini-cli",
-        "github-copilot-cli",
-        "windsurf",
-        "cline",
-        "aider",
-        "openhands",
-        "claude", "gemini", "deepseek-api", "elevenlabs", "lovable",
-        "v0", "replit", "ollama", "dify", "open-webui",
-        "suno", "runway", "midjourney", "gamma", "granola", "google-antigravity",
-        "manus", "openclaw", "opencode",
-        "descript", "heygen", "synthesia", "qoder", "kimi-code",
-        "microsoft-365-copilot", "notion", "zai-api",
-        "krea", "recraft", "raycast", "devin", "lm-studio", "anythingllm", "superwhisper", "wispr-flow",
-    }
-    assert {product["feed_type"] for product in products} == {
-        "chatgpt_changelog",
-        "github_releases",
-        "cursor_changelog",
-        "windsurf_changelog",
-        "claude_changelog", "gemini_changelog", "deepseek_changelog", "v0_changelog",
-        "lovable_changelog", "elevenlabs_changelog", "replit_changelog",
-        "suno_changelog", "runway_changelog", "midjourney_changelog", "gamma_changelog",
-        "granola_changelog", "antigravity_changelog", "manus_changelog",
-        "openclaw_changelog", "opencode_changelog",
-        "canny_changelog", "heygen_changelog", "synthesia_changelog", "notion_changelog",
-        "qoder_changelog", "kimi_code_changelog", "m365_copilot_changelog", "zai_changelog",
-        "krea_changelog", "raycast_changelog", "devin_changelog", "lmstudio_changelog",
-        "superwhisper_changelog", "wispr_flow_changelog",
-    }
-
-
-def test_collect_fixture_writes_normalized_releases(tmp_path: Path):
-    output = tmp_path / "releases.json"
-    releases = collect_fixture(Path("tests/fixtures/releases.json"), output)
-
-    assert output.exists()
-    assert len(releases["releases"]) >= 10
-    assert {"product", "product_name", "date", "title", "body", "source_url"} <= set(
-        releases["releases"][0]
-    )
-
-
-def test_direct_cli_fixture_invocation_writes_output():
-    run_id = f"pytest-direct-collect-fixture-{uuid4().hex}"
-    run_dir = Path("_pipeline") / run_id
-    output = run_dir / "01-collected" / "releases.json"
-    shutil.rmtree(run_dir, ignore_errors=True)
-
-    try:
-        result = subprocess.run(
-            [sys.executable, "_scripts/collect.py", "--fixture", "--run-id", run_id],
-            cwd=Path.cwd(),
-            capture_output=True,
-            text=True,
-            check=False,
-        )
-
-        assert result.returncode == 0, result.stderr
-        assert output.exists()
-    finally:
-        shutil.rmtree(run_dir, ignore_errors=True)
-
-
-def test_absolute_cli_fixture_invocation_from_other_cwd_writes_repo_output(tmp_path: Path):
-    run_id = f"pytest-absolute-collect-fixture-{uuid4().hex}"
-    repo_root = Path.cwd()
-    run_dir = repo_root / "_pipeline" / run_id
-    output = run_dir / "01-collected" / "releases.json"
-    shutil.rmtree(run_dir, ignore_errors=True)
-
-    try:
-        result = subprocess.run(
-            [
-                sys.executable,
-                str(repo_root / "_scripts" / "collect.py"),
-                "--fixture",
-                "--run-id",
-                run_id,
-            ],
-            cwd=tmp_path,
-            capture_output=True,
-            text=True,
-            check=False,
-        )
-
-        assert result.returncode == 0, result.stderr
-        assert output.exists()
-    finally:
-        shutil.rmtree(run_dir, ignore_errors=True)
-
-
-def test_positive_int_accepts_positive_numbers():
-    assert positive_int("7") == 7
-
-
-def test_positive_int_rejects_zero_and_negative_numbers():
-    with pytest.raises(argparse.ArgumentTypeError, match="positive"):
-        positive_int("0")
-    with pytest.raises(argparse.ArgumentTypeError, match="positive"):
-        positive_int("-1")
-
-
-def test_main_rejects_non_positive_limit(monkeypatch):
-    monkeypatch.setattr(sys, "argv", ["collect.py", "--limit", "0"])
-
-    with pytest.raises(SystemExit):
-        collect.main()
 
 
 def test_fetch_github_releases_normalizes_api_items(monkeypatch):
@@ -460,41 +335,28 @@ def test_fetch_rss_releases_raises_for_missing_entry_date(monkeypatch):
         )
 
 
-def test_collect_live_writes_sorted_releases_and_errors(tmp_path: Path, monkeypatch):
-    sources = tmp_path / "sources.yaml"
-    sources.write_text(
-        """
-products:
-  - name: later
-    display_name: Later
-    feed_type: github_releases
-    repo: acme/later
-  - name: blog
-    display_name: Blog
-    feed_type: blog_rss
-    url: https://example.com/feed.xml
-  - name: earlier
-    display_name: Earlier
-    feed_type: github_releases
-    repo: acme/earlier
-""",
-        encoding="utf-8",
-    )
-    output = tmp_path / "releases.json"
+def _fake_release(product, date="2026-01-01"):
+    return {
+        "release_id": f"{product['name']}-release",
+        "product": product["name"],
+        "product_name": product["display_name"],
+        "date": date,
+        "title": product["display_name"],
+        "body": "",
+        "source_url": "https://example.com",
+        "source_type": "github_releases",
+    }
+
+
+def test_collect_live_sorts_releases_and_isolates_failures(monkeypatch):
+    products = [
+        {"name": "later", "display_name": "Later", "feed_type": "github_releases", "repo": "acme/later"},
+        {"name": "blog", "display_name": "Blog", "feed_type": "blog_rss", "url": "https://example.com/feed.xml"},
+        {"name": "earlier", "display_name": "Earlier", "feed_type": "github_releases", "repo": "acme/earlier"},
+    ]
 
     def fake_github(product, limit):
-        return [
-                {
-                    "release_id": f"{product['name']}-release",
-                    "product": product["name"],
-                "product_name": product["display_name"],
-                "date": "2026-06-20" if product["name"] == "later" else "2026-01-01",
-                "title": product["display_name"],
-                "body": "",
-                "source_url": "https://example.com",
-                "source_type": "github_releases",
-            }
-        ]
+        return [_fake_release(product, "2026-06-20" if product["name"] == "later" else "2026-01-01")]
 
     def fake_rss(product, limit):
         raise RuntimeError("feed unavailable")
@@ -502,185 +364,35 @@ products:
     monkeypatch.setattr(collect, "fetch_github_releases", fake_github)
     monkeypatch.setattr(collect, "fetch_rss_releases", fake_rss)
 
-    payload = collect_live(sources, output, limit=5)
+    payload = collect_live(products, limit=5)
 
-    assert output.exists()
     assert [release["date"] for release in payload["releases"]] == ["2026-01-01", "2026-06-20"]
     assert payload["errors"] == [{"product": "blog", "error": "feed unavailable"}]
+    statuses = {s["product"]: s["status"] for s in payload["sources"]}
+    assert statuses == {"later": "success", "blog": "failed", "earlier": "success"}
+    assert payload["mode"] == "incremental"
 
 
-def test_collect_live_records_unsupported_feed_type_error(tmp_path: Path):
-    sources = tmp_path / "sources.yaml"
-    sources.write_text(
-        """
-products:
-  - name: docs
-    display_name: Docs
-    feed_type: webpage
-    url: https://example.com
-""",
-        encoding="utf-8",
-    )
-
-    payload = collect_live(sources, tmp_path / "releases.json", limit=5)
+def test_collect_live_records_unsupported_feed_type_error():
+    payload = collect_live([{"name": "docs", "display_name": "Docs", "feed_type": "webpage",
+                             "url": "https://example.com"}], limit=5)
 
     assert payload["releases"] == []
-    assert payload["errors"] == [
-        {"product": "docs", "error": "unsupported feed_type: webpage"}
-    ]
+    assert payload["errors"] == [{"product": "docs", "error": "unsupported feed_type: webpage"}]
 
 
-def test_collect_live_backfill_filters_to_product(tmp_path: Path, monkeypatch):
-    sources = tmp_path / "sources.yaml"
-    sources.write_text(
-        """
-products:
-  - name: cursor
-    display_name: Cursor
-    feed_type: github_releases
-    repo: acme/cursor
-  - name: aider
-    display_name: Aider
-    feed_type: github_releases
-    repo: acme/aider
-""",
-        encoding="utf-8",
-    )
-    called_products = []
+def test_collect_live_rejects_empty_source(monkeypatch):
+    monkeypatch.setattr(collect, "fetch_github_releases", lambda product, limit: [])
+    payload = collect_live([{"name": "x", "display_name": "X", "feed_type": "github_releases",
+                             "repo": "acme/x"}], limit=None, full=True)
 
-    def fake_github(product, limit):
-        called_products.append(product["name"])
-        return [
-                {
-                    "release_id": f"{product['name']}-release",
-                    "product": product["name"],
-                "product_name": product["display_name"],
-                "date": "2026-01-01",
-                "title": product["display_name"],
-                "body": "",
-                "source_url": "https://example.com",
-                "source_type": "github_releases",
-            }
-        ]
-
-    monkeypatch.setattr(collect, "fetch_github_releases", fake_github)
-
-    payload = collect_live(sources, tmp_path / "releases.json", limit=5, backfill="aider")
-
-    assert called_products == ["aider"]
-    assert [release["product"] for release in payload["releases"]] == ["aider"]
-    assert payload["errors"] == []
+    assert payload["errors"][0]["error"].startswith("unexpected empty source response")
 
 
-def test_collect_live_backfill_matches_name_and_display_name_case_insensitively(
-    tmp_path: Path, monkeypatch
-):
-    sources = tmp_path / "sources.yaml"
-    sources.write_text(
-        """
-products:
-  - name: cursor
-    display_name: Cursor
-    feed_type: github_releases
-    repo: acme/cursor
-  - name: openhands
-    display_name: OpenHands
-    feed_type: github_releases
-    repo: acme/openhands
-""",
-        encoding="utf-8",
-    )
-    called_products = []
+def test_collect_live_marks_full_traversals_complete(monkeypatch):
+    monkeypatch.setattr(collect, "fetch_github_releases", lambda product, limit: [_fake_release(product)])
+    product = {"name": "x", "display_name": "X", "feed_type": "github_releases", "repo": "acme/x"}
 
-    def fake_github(product, limit):
-        called_products.append(product["name"])
-        return [
-                {
-                    "release_id": f"{product['name']}-release",
-                    "product": product["name"],
-                "product_name": product["display_name"],
-                "date": "2026-01-01",
-                "title": product["display_name"],
-                "body": "",
-                "source_url": "https://example.com",
-                "source_type": "github_releases",
-            }
-        ]
-
-    monkeypatch.setattr(collect, "fetch_github_releases", fake_github)
-
-    cursor_payload = collect_live(
-        sources, tmp_path / "cursor-releases.json", limit=5, backfill="Cursor"
-    )
-    openhands_payload = collect_live(
-        sources, tmp_path / "openhands-releases.json", limit=5, backfill="OpenHands"
-    )
-
-    assert called_products == ["cursor", "openhands"]
-    assert [release["product"] for release in cursor_payload["releases"]] == ["cursor"]
-    assert [release["product"] for release in openhands_payload["releases"]] == ["openhands"]
-    assert cursor_payload["errors"] == []
-    assert openhands_payload["errors"] == []
-
-
-def test_collect_live_unknown_backfill_product_records_error(tmp_path: Path):
-    sources = tmp_path / "sources.yaml"
-    sources.write_text(
-        """
-products:
-  - name: cursor
-    display_name: Cursor
-    feed_type: github_releases
-    repo: acme/cursor
-""",
-        encoding="utf-8",
-    )
-
-    payload = collect_live(sources, tmp_path / "releases.json", limit=5, backfill="missing")
-
-    assert payload["releases"] == []
-    assert payload["errors"] == [{"product": "missing", "error": "unknown product: missing"}]
-
-
-def test_main_uses_backfill_default_limit(monkeypatch):
-    captured = {}
-
-    def fake_collect_live(sources_path, output_path, limit, backfill=None, snapshot_paths=None):
-        captured.update({"sources_path": sources_path, "limit": limit, "backfill": backfill})
-        return {"source": "live", "releases": [], "errors": []}
-
-    monkeypatch.setattr(sys, "argv", ["collect.py", "--backfill", "cursor"])
-    monkeypatch.setattr(collect, "collect_live", fake_collect_live)
-    monkeypatch.setattr(
-        collect,
-        "PipelinePaths",
-        lambda run_id: SimpleNamespace(collected=Path("unused.json")),
-    )
-
-    collect.main()
-
-    assert captured == {
-        "sources_path": collect.ROOT / "_scripts/sources.yaml",
-        "limit": None,
-        "backfill": "cursor",
-    }
-
-
-def test_main_keeps_explicit_limit_for_backfill(monkeypatch):
-    captured = {}
-
-    def fake_collect_live(sources_path, output_path, limit, backfill=None, snapshot_paths=None):
-        captured.update({"limit": limit, "backfill": backfill})
-        return {"source": "live", "releases": [], "errors": []}
-
-    monkeypatch.setattr(sys, "argv", ["collect.py", "--backfill", "cursor", "--limit", "7"])
-    monkeypatch.setattr(collect, "collect_live", fake_collect_live)
-    monkeypatch.setattr(
-        collect,
-        "PipelinePaths",
-        lambda run_id: SimpleNamespace(collected=Path("unused.json")),
-    )
-
-    collect.main()
-
-    assert captured == {"limit": 7, "backfill": "cursor"}
+    assert collect_live([product], limit=None, full=True)["sources"][0]["complete"] is True
+    assert collect_live([product], limit=30, full=True)["sources"][0]["complete"] is False
+    assert collect_live([product], limit=None)["sources"][0]["complete"] is False

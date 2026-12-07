@@ -1,6 +1,0 @@
-{
-  "exit_code": 1,
-  "stage": "verify existing archived inputs before creating target",
-  "error": "FileNotFoundError: final-mlp-adaptation-evidence/classifier-features-v3/features.npz",
-  "model_or_output_changed": false
-}

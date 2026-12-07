@@ -1,10 +1,0 @@
-W1111 00:38:41.307000 70712 _pipeline/semantic-lab/venv/lib/python3.11/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
-Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 11914.79it/s]
-{"device": "cpu", "rows": 477, "chunks": 478, "max_full_input_tokens": 488}
-{"chunks_completed": 8, "elapsed_s": 0.12}
-{"chunks_completed": 88, "elapsed_s": 0.91}
-{"chunks_completed": 168, "elapsed_s": 1.82}
-{"chunks_completed": 248, "elapsed_s": 2.88}
-{"chunks_completed": 328, "elapsed_s": 4.21}
-{"chunks_completed": 408, "elapsed_s": 5.91}
-{"complete": true, "elapsed_s": 8.98}

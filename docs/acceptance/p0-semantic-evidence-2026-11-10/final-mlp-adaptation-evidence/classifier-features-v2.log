@@ -1,6 +1,0 @@
-{"rows": 820, "shared_policy_tokens": 2888, "max_full_prompt": 3755}
-Traceback (most recent call last):
-  File "/Users/wangshuo/SideProjects/chronolog/_pipeline/semantic-lab/extract_expanded_features.py", line 69, in <module>
-    assert float(error.item())==0,'The cached token-local reconstruction must exactly match native inference.'
-           ^^^^^^^^^^^^^^^^^^^^^^
-AssertionError: The cached token-local reconstruction must exactly match native inference.

@@ -1,7 +1,0 @@
-{
-  "passed": true,
-  "valid_synthetic_cases": 3,
-  "invalid_synthetic_cases": 9,
-  "no_model_inference": true,
-  "runner_sha256": "a75163f7e7ec14ca98564bf91eaa70146973417f04ece7045cf1e5dc8b3e36f4"
-}

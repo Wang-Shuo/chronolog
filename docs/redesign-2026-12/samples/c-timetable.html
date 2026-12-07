@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>样张 C · 时刻表 — ChronoLog</title>
+<style>
+  :root {
+    --ground: #edece7;
+    --sheet: #f8f7f4;
+    --ink: #131313;
+    --ink-2: #4a4a47;
+    --ink-3: #87867f;
+    --rule: #d3d1c9;
+    --din: "DIN Alternate", "DIN Next", "Barlow", "Bahnschrift", system-ui, sans-serif;
+    --din-c: "DIN Condensed", "Barlow Condensed", "Bahnschrift Condensed", var(--din);
+    --sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--ground); color: var(--ink); scrollbar-color: #bdbbb2 var(--ground); }
+  body { margin: 0; font: 16px/1.8 var(--sans); -webkit-font-smoothing: antialiased; }
+  ::selection { background: #131313; color: #f8f7f4; }
+  a { color: inherit; text-decoration: underline; text-decoration-color: #bdbbb2; text-underline-offset: 3px; }
+  a:hover { text-decoration-color: currentColor; }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 3px; }
+  .din { font-family: var(--din); font-variant-numeric: tabular-nums; }
+
+  .top { max-width: 1200px; margin: 0 auto; padding: 18px 32px; display: flex; justify-content: space-between; align-items: center; }
+  .wordmark { font: 700 19px/1 var(--din); letter-spacing: 0.01em; display: flex; align-items: center; gap: 10px; }
+  .wordmark i { display: inline-flex; gap: 3px; }
+  .wordmark i b { width: 5px; height: 16px; border-radius: 3px; display: block; }
+  nav { display: flex; gap: 24px; font-size: 14.5px; }
+  nav a { text-decoration: none; color: var(--ink-2); }
+  nav a[aria-current] { color: var(--ink); font-weight: 600; box-shadow: inset 0 -2px 0 var(--ink); }
+  nav a:hover { color: var(--ink); }
+
+  .sheet { max-width: 1200px; margin: 0 auto 0; background: var(--sheet); border-radius: 14px; padding: 0 0 56px; box-shadow: 0 1px 2px rgba(0,0,0,.05), 0 8px 28px rgba(0,0,0,.05); }
+  .head { display: grid; grid-template-columns: auto 1fr auto; gap: 36px; align-items: end; padding: 36px 44px 28px; border-bottom: 3px solid var(--ink); }
+  .wk { font: 700 96px/0.82 var(--din-c); letter-spacing: -0.01em; }
+  .wk small { display: block; font: 600 13px/1 var(--sans); color: var(--ink-3); letter-spacing: 0.04em; margin-bottom: 12px; }
+  .head h1 { font: 600 28px/1.4 var(--sans); margin: 0; text-wrap: balance; max-width: 24em; }
+  .head .range { font: 400 22px/1.2 var(--din); text-align: right; color: var(--ink-2); white-space: nowrap; }
+  .head .range span { display: block; font: 13px var(--sans); color: var(--ink-3); margin-top: 6px; }
+  .lede { padding: 22px 44px 0; max-width: 820px; font-size: 17px; line-height: 1.9; color: var(--ink-2); margin: 0; }
+
+  .board { margin: 28px 44px 0; }
+  .board-head, .row { display: grid; grid-template-columns: 74px 168px minmax(0, 1fr) 104px; column-gap: 20px; }
+  .board-head { font-size: 12.5px; color: var(--ink-3); padding: 0 0 8px; border-bottom: 1px solid var(--ink); }
+  .row { padding: 16px 0 18px; border-bottom: 1px solid var(--rule); align-items: start; }
+  .row .d { font: 700 24px/1.15 var(--din); }
+  .line { display: flex; align-items: center; gap: 9px; font-weight: 600; font-size: 14.5px; line-height: 1.3; padding-top: 3px; }
+  .line b { flex: none; width: 26px; height: 8px; border-radius: 4px; }
+  .row h3 { font: 600 18px/1.55 var(--sans); margin: 0 0 4px; text-wrap: pretty; }
+  .row .capn { font-size: 13px; color: var(--ink-3); }
+  .row .q { font: 14px/1.65 var(--din); color: var(--ink-2); margin: 10px 0 0; max-width: 62ch; }
+  .row .q a { font-family: var(--sans); font-size: 12.5px; color: var(--ink-3); margin-left: 6px; white-space: nowrap; }
+  .lv { display: flex; align-items: center; gap: 7px; font-size: 13.5px; padding-top: 4px; justify-self: end; }
+  .lv i { width: 13px; height: 13px; border-radius: 50%; border: 2px solid var(--ink); display: block; }
+  .lv.重大 i { background: var(--ink); }
+  .lv.重大 { font-weight: 700; }
+  .lv.常规 i { width: 7px; height: 7px; border: 0; background: var(--ink-3); margin: 0 3px; }
+  .lv.常规 { color: var(--ink-3); }
+
+  .opinion { margin: 44px 44px 0; background: var(--ink); color: #f1f0eb; border-radius: 12px; padding: 30px 36px 28px; display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 36px; }
+  .opinion .lab { font: 600 13px/1.6 var(--sans); color: #a9a8a1; }
+  .opinion .lab b { display: block; font: 700 22px/1.3 var(--sans); color: #fff; margin-bottom: 8px; }
+  .opinion h2 { font: 600 22px/1.5 var(--sans); margin: 0 0 10px; color: #fff; }
+  .opinion p { margin: 0 0 10px; font-size: 16.5px; line-height: 1.95; color: #dddcd5; max-width: 40em; }
+
+  .block { margin: 56px 44px 0; }
+  .block h2 { font: 600 20px/1.4 var(--sans); margin: 0 0 4px; }
+  .block .sub { font-size: 13.5px; color: var(--ink-3); margin: 0 0 18px; }
+  .block .src { font-size: 12.5px; color: var(--ink-3); margin-top: 12px; }
+  svg.chart { display: block; width: 100%; height: auto; }
+  svg.chart text { font-family: var(--sans); }
+
+  table.tt { width: 100%; border-collapse: collapse; font-size: 14px; }
+  table.tt th { font-weight: 600; font-size: 12.5px; text-align: center; padding: 0 4px 8px; vertical-align: bottom; white-space: nowrap; }
+  table.tt th i { display: block; height: 6px; border-radius: 3px; margin: 0 auto 8px; width: 70%; }
+  table.tt th:first-child { text-align: left; }
+  table.tt td { text-align: center; padding: 6px 4px; border-top: 1px solid var(--rule); }
+  table.tt tbody tr:first-child td { border-top: 1px solid var(--ink); }
+  table.tt td.capc { text-align: left; padding: 12px 8px 12px 0; }
+  table.tt td.capc b { display: block; font: 700 16px/1.3 var(--din); }
+  table.tt td.capc span { font-size: 12px; color: var(--ink-3); line-height: 1.4; display: block; }
+  .t { display: inline-block; min-width: 56px; padding: 4px 6px; border-radius: 6px; font: 700 17px/1.2 var(--din); font-variant-numeric: tabular-nums; }
+  .t.first { color: #fff; }
+  .t.pre { font: 500 11.5px/1.5 var(--sans); color: var(--ink-3); border: 1px dashed #b5b3aa; }
+  .t.none { color: #c2c0b7; font-weight: 400; }
+  .legend { display: flex; gap: 22px; flex-wrap: wrap; font-size: 12.5px; color: var(--ink-3); margin-top: 12px; align-items: center; }
+
+  footer { max-width: 1200px; margin: 0 auto; padding: 20px 32px 40px; font-size: 12.5px; color: var(--ink-3); display: flex; justify-content: space-between; gap: 16px; }
+
+  @media (max-width: 960px) {
+    nav { display: none; }
+    .head { grid-template-columns: auto 1fr; }
+    .head .range { grid-column: 1 / -1; text-align: left; }
+    .board-head { display: none; }
+    .row { grid-template-columns: 64px minmax(0, 1fr); row-gap: 6px; }
+    .row .line { grid-column: 2; grid-row: 1; }
+    .row .d { grid-row: 1 / span 2; }
+    .row > div:nth-child(3) { grid-column: 2; }
+    .lv { grid-column: 2; justify-self: start; }
+    .opinion { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  }
+  @media (max-width: 640px) {
+    .top, footer { padding-left: 16px; padding-right: 16px; }
+    .sheet { border-radius: 0; }
+    .head, .lede { padding-left: 20px; padding-right: 20px; }
+    .board, .opinion, .block { margin-left: 20px; margin-right: 20px; }
+    .wk { font-size: 72px; }
+    .head { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+    .head h1 { font-size: 23px; }
+    .table-wrap { overflow-x: auto; }
+    table.tt { min-width: 720px; }
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wordmark"><i aria-hidden="true"><b style="background:#d9622b"></b><b style="background:#1f7a54"></b><b style="background:#2f6fdb"></b></i>ChronoLog</div>
+  <nav aria-label="主导航"><a href="#" aria-current="page">周报</a><a href="#">能力</a><a href="#">产品</a><a href="#">变化</a><a href="#">方法论</a><a href="#">订阅</a></nav>
+</header>
+
+<div class="sheet">
+  <div class="head">
+    <div class="wk"><small>2026 年第</small>W44</div>
+    <h1 id="headline"></h1>
+    <div class="range din">10.26 — 11.01<span>2026-11-02 发布 · 公告日期口径</span></div>
+  </div>
+  <p class="lede" id="lede"></p>
+
+  <section class="board" aria-label="本周要点">
+    <div class="board-head"><span>日期</span><span>产品</span><span>变化</span><span style="text-align:right">重要性</span></div>
+    <div id="rows"></div>
+  </section>
+
+  <aside class="opinion" aria-labelledby="op-h">
+    <div class="lab"><b>编者点评</b>个人观点<br>不属于事实记录，<br>也不回流到能力数据</div>
+    <div><h2 id="op-h"></h2><div id="ed-body"></div></div>
+  </aside>
+
+  <section class="block" aria-labelledby="c1">
+    <h2 id="c1">Hooks 运行图</h2>
+    <p class="sub">每条线从该产品首次在官方公告中提到 Hooks 开始，一直延伸到本周。</p>
+    <div id="chart"></div>
+    <p class="src">资料来源：各产品官方 changelog，ChronoLog 整理。日期为公告日期，不代表上线日期，也不代表因果关系。虚线表示该能力早于归档覆盖起点。</p>
+  </section>
+
+  <section class="block" aria-labelledby="t1">
+    <h2 id="t1">能力时刻表</h2>
+    <p class="sub">首次公告的年月。每行最早的一格填入该产品的线路色。</p>
+    <div class="table-wrap"><table class="tt" id="matrix"></table></div>
+    <div class="legend"><span><span class="t first" style="background:#2d2d2d">25.09</span> 本行最早</span><span><span class="t pre">覆盖前</span> 早于归档起点</span><span><span class="t none">—</span> 未见公告</span></div>
+  </section>
+</div>
+
+<footer><span>样张 C · 时刻表。变化条目与引文摘自 ChronoLog 归档；矩阵与图表日期未经人工核实，点评为示意。</span><a href="index.html">返回样张目录</a></footer>
+
+<script src="data.js"></script>
+<script>
+(() => {
+  const { issue, products, matrix, diffusion } = CL, U = CLutil, e = U.esc;
+  const color = { "Claude Code": "#d9622b", "Codex CLI": "#1f7a54", "Cursor": "#2d2d2d", "Gemini CLI": "#2f6fdb", "Copilot CLI": "#7a4bd1", "Windsurf": "#0f8f9b", "Cline": "#c2185b", "Antigravity": "#c99200", "Kimi Code": "#6b7f2a", "ChatGPT": "#1d3c78", "Devin": "#55657a", "OpenCode": "#8a5a3c" };
+  document.getElementById("headline").textContent = issue.headline;
+  document.getElementById("lede").textContent = issue.lede;
+  document.getElementById("op-h").textContent = issue.opinion.title;
+  document.getElementById("ed-body").innerHTML = issue.opinion.body.map((p) => `<p>${e(p)}</p>`).join("") + `<p style="color:#a9a8a1;font-size:13px;margin:0">—— ${issue.opinion.author}</p>`;
+  document.getElementById("rows").innerHTML = issue.items.map((it) => `
+    <article class="row">
+      <div class="d">${it.date.slice(5).replace("-", ".")}</div>
+      <div class="line"><b style="background:${color[it.product] || "#555"}"></b>${e(it.product)}</div>
+      <div><h3>${e(it.title)}</h3><div class="capn">${e(it.cap)}${it.note ? "　·　" + e(it.note) : ""}</div>
+        <p class="q">“${e(it.quote)}”<a href="${it.url}">${e(it.src)}</a></p></div>
+      <div class="lv ${it.level}"><i></i>${it.level}</div>
+    </article>`).join("");
+
+  // 运行图
+  const W = 1112, rowH = 34, top = 6, left = 116, right = 20, n = diffusion.rows.length;
+  const H = top + n * rowH + 34, plotW = W - left - right;
+  const x = (d) => left + U.frac(d, diffusion.start, diffusion.end) * plotW;
+  const end = x("2026-11-01");
+  let s = `<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Hooks 运行图">`;
+  const months = []; for (let y = 2025, m = 7; y < 2026 || m <= 11; m++) { if (m > 12) { m = 1; y++; } months.push(`${y}-${String(m).padStart(2, "0")}-01`); if (y === 2026 && m === 11) break; }
+  months.forEach((m) => {
+    const q = m.slice(5, 7);
+    s += `<line x1="${x(m)}" x2="${x(m)}" y1="${top}" y2="${top + n * rowH}" stroke="${q === "01" ? "#9b998f" : "#e2e0d8"}"/>`;
+    if (["01","04","07","10"].includes(q)) s += `<text x="${x(m) + 4}" y="${top + n * rowH + 20}" font-size="12" fill="#87867f" font-family="DIN Alternate, sans-serif">${m.slice(2, 4)}.${q}</text>`;
+  });
+  diffusion.rows.forEach((r, i) => {
+    const y = top + i * rowH + rowH / 2, c = color[r.product] || "#555";
+    s += `<text x="0" y="${y + 4.5}" font-size="13.5" font-weight="600" fill="#131313">${e(r.product)}</text>`;
+    if (r.date === "pre") {
+      s += `<line x1="${left}" x2="${end}" y1="${y}" y2="${y}" stroke="${c}" stroke-width="7" stroke-linecap="round" stroke-dasharray="2 9" />`;
+    } else {
+      const bx = x(r.date);
+      s += `<line x1="${bx}" x2="${end}" y1="${y}" y2="${y}" stroke="${c}" stroke-width="7" stroke-linecap="round"/>`;
+      s += `<circle cx="${bx}" cy="${y}" r="7" fill="#f8f7f4" stroke="${c}" stroke-width="3"/>`;
+      s += `<text x="${bx - 13}" y="${y + 4.5}" font-size="12.5" fill="#4a4a47" text-anchor="end" font-family="DIN Alternate, sans-serif">${U.short(r.date)}</text>`;
+    }
+  });
+  document.getElementById("chart").innerHTML = s + "</svg>";
+
+  let t = `<thead><tr><th></th>${products.map((p) => `<th><i style="background:${color[p]}"></i>${e(p)}</th>`).join("")}</tr></thead><tbody>`;
+  matrix.forEach((row) => {
+    const f = U.earliest(row.cells);
+    t += `<tr><td class="capc"><b>${e(row.cap)}</b><span>${e(row.def)}</span></td>`;
+    row.cells.forEach((c, i) => {
+      if (c === "pre") t += `<td><span class="t pre">覆盖前</span></td>`;
+      else if (!c) t += `<td><span class="t none">—</span></td>`;
+      else t += `<td title="${c}"><span class="t ${i === f ? "first" : ""}" ${i === f ? `style="background:${color[products[i]]}"` : ""}>${U.short(c)}</span></td>`;
+    });
+    t += "</tr>";
+  });
+  document.getElementById("matrix").innerHTML = t + "</tbody>";
+})();
+</script>
+</body>
+</html>

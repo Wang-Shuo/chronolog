@@ -4,10 +4,19 @@ __pycache__/
 .pytest_cache/
 .venv/
 node_modules/
-public/
-content/
-.quartz-cache/
-quartz
+
+# Local run logs and caches
+_runs/
 _pipeline/
 .worktrees/
-output/playwright/
+output/
+site/dist/
+site/.astro/
+docs/redesign-2026-12/samples/shots/
+
+# v1 leftovers (safe to delete locally)
+public/
+quartz/
+.quartz-cache/
+.impeccable/live/
+.impeccable/hook.cache.json

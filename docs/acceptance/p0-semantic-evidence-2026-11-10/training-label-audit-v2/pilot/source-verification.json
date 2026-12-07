@@ -1,7 +1,0 @@
-{
-  "complete": true,
-  "checked_source_views": 88,
-  "original_four_field_inputs_and_source_fingerprints_match": true,
-  "new_holdout_selected": false,
-  "scope": "Source-view fidelity only, not label truth."
-}

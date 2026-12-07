@@ -1,8 +1,0 @@
-{
-  "stage": "pre-freeze syntax check",
-  "error": "SyntaxError at line117: duplicated comma after classifier_trial_gate",
-  "protocol_created": false,
-  "model_inference_started": false,
-  "dependent_prepare_rejected_by_same_syntax_error": true,
-  "run_not_started_because_output_directory_did_not_exist": true
-}

@@ -1,7 +1,0 @@
-{
-  "stage": "writing provenance after application assertions",
-  "error": "ValueError: relative prediction manifest path cannot be made relative to absolute ROOT without resolve()",
-  "output_report_written": false,
-  "bundle_preserved": "validation-v25-body2-runtime-application.bundle.json",
-  "production_archive_modified": false
-}

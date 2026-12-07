@@ -1,4 +1,0 @@
-{
-  "descriptor_script_sha256": "e5b172ed88dfcbde3813b0123e291257436849dede1039668cf8621c492e6673",
-  "prerequisite": "Entire fixed checkpoint download completes and all published file hashes match; no partial model permitted."
-}

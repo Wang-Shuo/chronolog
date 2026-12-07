@@ -1,7 +1,0 @@
-{
-  "runner_sha256": "d305cfde5b3af4fc3fa986abb9bd95ea9f931e47b605536e7ea21a34bec5faa2",
-  "protocol_sha256": "1734fb05b4e27d81f780bee3cdbf18e3769f6b0990182b8dcd9ec63aa5c89206",
-  "equivalence_sha256": "1f7996622cdfafc81d2255951f4c2e02cfcc9af7c77b53c698ae32394290f3b8",
-  "selected_head_probe_sha256": "7615c551ff25a997ef812dd867777fbd4347ddbecc31725fbf9450e719709116",
-  "pre_execution_correction": "BF16 buffers require uint16 zero-copy views for NumPy access. Probe verified shared storage. Runtime retains logical dtype in cache fingerprints and verifies native BF16 head equality. No model execution or labels observed before correction."
-}

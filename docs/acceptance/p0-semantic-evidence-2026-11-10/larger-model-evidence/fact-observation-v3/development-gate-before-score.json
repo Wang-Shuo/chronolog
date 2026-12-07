@@ -1,8 +1,0 @@
-{
-  "complete": true,
-  "missing_full133_score_rejected": true,
-  "no_old90_input_prepared": true,
-  "no_inference_started": true,
-  "extension_runner_sha256": "c284ac653365abedf5802704f9bbdcc1f629d6b676a2dcc4dfb4036bfd6a0544",
-  "base_protocol_sha256": "be371ea22521af4605e48a6ac5323735eb07ca06b1ebc61e15260d6e7da91390"
-}

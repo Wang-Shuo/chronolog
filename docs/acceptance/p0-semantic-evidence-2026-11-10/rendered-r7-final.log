@@ -1,5 +1,0 @@
-Traceback (most recent call last):
-  File "/Users/wangshuo/SideProjects/chronolog/docs/acceptance/p0-semantic-evidence-2026-11-10/verify_rendered.py", line 58, in <module>
-    assert len(headings)==1 and headings[0].get_text(' ',strip=True)==case['new_title'],path
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AssertionError: _pipeline/p0-verification-20261110-r7/site/Changes/Gemini-CLI/2026-05-12-5-model-support-changes-in-v0-42-0.html

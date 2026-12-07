@@ -1,17 +1,0 @@
-W1111 11:54:13.775000 50625 _pipeline/semantic-lab/venv/lib/python3.11/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
-Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 13970.02it/s]
-[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (691 > 512). Running this sequence through the model will result in indexing errors
-{"stage": "embedding", "rows": 820, "chunks": 823, "max_tokens": 860}
-{"stage": "embedding-progress", "chunks_completed": 8}
-{"stage": "embedding-progress", "chunks_completed": 88}
-{"stage": "embedding-progress", "chunks_completed": 168}
-{"stage": "embedding-progress", "chunks_completed": 248}
-{"stage": "embedding-progress", "chunks_completed": 328}
-{"stage": "embedding-progress", "chunks_completed": 408}
-{"stage": "embedding-progress", "chunks_completed": 488}
-{"stage": "embedding-progress", "chunks_completed": 568}
-{"stage": "embedding-progress", "chunks_completed": 648}
-{"stage": "embedding-progress", "chunks_completed": 728}
-{"stage": "embedding-progress", "chunks_completed": 808}
-{"complete": true, "queries": 223, "elapsed_s": 19.245}
-{"complete": true, "exit_code": 0, "watchdog_stop": null, "elapsed_s": 23.636, "free_disk_bytes": 8012689408}

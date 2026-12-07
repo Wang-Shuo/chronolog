@@ -1,6 +1,0 @@
-{
-  "runner_sha256": "b530493b45381090ea5832070d32df48606e1d6c14e8e216f6f23bbceceb63d5",
-  "protocol_sha256": "9b53664aac22889f977f1e0a6c15d04673139376d93cc6f3a81eee6c62f0933c",
-  "new_holdout_selected": false,
-  "declaration": "Frozen before selected-head full-model inference; same 6 runtime inputs and full 133 validation gates."
-}

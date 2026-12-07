@@ -1,5 +1,0 @@
-Traceback (most recent call last):
-  File "/Users/wangshuo/SideProjects/chronolog/docs/acceptance/p0-semantic-evidence-2026-11-10/verify_rendered.py", line 54, in <module>
-    assert soup.select_one('h1.article-title').get_text(' ',strip=True)==case['new_title'],path
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AttributeError: 'NoneType' object has no attribute 'get_text'

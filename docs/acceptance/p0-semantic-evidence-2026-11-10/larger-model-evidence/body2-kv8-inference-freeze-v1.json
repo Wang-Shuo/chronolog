@@ -1,6 +1,0 @@
-{
-  "runner_sha256": "0d6b6eeb1dc136d197a1a02f686d279f96faf44b8fc161f3d7e276c3f93f8dbc",
-  "protocol_sha256": "8115e858035e5c582d1a027efd8273d4cd4f9651cf8bf52d61043c86a8da3d23",
-  "new_holdout_selected": false,
-  "declaration": "Frozen before cache-quantized inference. Add length-based stress cases to resource test; unchanged full 133 labels and >87 development expansion gate."
-}

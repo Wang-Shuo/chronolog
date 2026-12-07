@@ -1,6 +1,0 @@
-{"time": "2026-11-11T02:29:54.968132+00:00", "stage": "checking-verified-local-checkpoint"}
-{"time": "2026-11-11T02:29:54.972092+00:00", "stage": "method-freeze-started"}
-{"time": "2026-11-11T02:30:09.017736+00:00", "stage": "method-freeze-finished", "exit_code": 0}
-{"time": "2026-11-11T02:30:09.026095+00:00", "stage": "probe-inference-started"}
-{"time": "2026-11-11T02:31:37.183417+00:00", "stage": "probe-inference-finished", "exit_code": 2}
-{"time": "2026-11-11T02:31:37.211183+00:00", "stage": "pipeline-finished", "experiment_finished": false, "pipeline_complete": false, "candidate_installed": false, "new_independent_samples_selected": false, "archive_content_uploaded": false, "old_labels_changed": false, "stop": "RuntimeError: probe-inference exited with 2"}

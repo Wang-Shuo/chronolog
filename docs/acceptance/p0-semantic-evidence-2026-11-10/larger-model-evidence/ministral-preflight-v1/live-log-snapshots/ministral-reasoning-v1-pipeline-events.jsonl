@@ -1,6 +1,0 @@
-{"time": "2026-11-11T01:14:20.869548+00:00", "stage": "waiting-for-existing-download"}
-{"time": "2026-11-11T01:14:50.911556+00:00", "stage": "waiting-for-existing-download", "elapsed_s": 30.0}
-{"time": "2026-11-11T01:15:20.966830+00:00", "stage": "waiting-for-existing-download", "elapsed_s": 60.1}
-{"time": "2026-11-11T01:15:51.018209+00:00", "stage": "waiting-for-existing-download", "elapsed_s": 90.1}
-{"time": "2026-11-11T01:16:21.053813+00:00", "stage": "waiting-for-existing-download", "elapsed_s": 120.2}
-{"time": "2026-11-11T01:16:51.094820+00:00", "stage": "waiting-for-existing-download", "elapsed_s": 150.2}

@@ -1,9 +1,0 @@
-{
-  "passed": true,
-  "valid_synthetic_cases": 2,
-  "invalid_synthetic_cases": 9,
-  "no_model_inference": true,
-  "runner_sha256": "581bb6598f1722c037ac1302b3685f6bfdf13b24cce54466b4fa8002c108e87f",
-  "full_prompt_token_ids_match_v3": true,
-  "opening_think_token_is_prompt_supplied": true
-}

@@ -1,8 +1,0 @@
-{"stage": "verifying_model_files", "split": "runtime-probe", "requested": 3}
-{"stage": "loaded", "elapsed_s": 9.824, "active_gib": 8.971099384129047, "memory_limit_bytes": 10737418240}
-{"stage": "shared-prefix", "tokens_done": 256, "tokens_total": 2889, "chunk_s": 15.362, "stage_s": 15.366, "peak_gib": 9.878726774826646}
-{"stage": "shared-prefix", "tokens_done": 512, "tokens_total": 2889, "chunk_s": 43.2, "stage_s": 58.573, "peak_gib": 9.909185191616416}
-{"stage": "shared-prefix", "tokens_done": 768, "tokens_total": 2889, "chunk_s": 47.233, "stage_s": 105.807, "peak_gib": 9.909185191616416}
-{"stage": "stopped", "reason": "RuntimeError: prefill chunk exceeds fixed time limit"}
-{"requested": 3, "valid_predictions": 0, "complete": false, "mean_inference_seconds": 0.0, "shared_prefix_seconds": null, "max_chunk_seconds": 47.232909541999106, "peak_gpu_gib": 9.909185191616416, "stop": "RuntimeError: prefill chunk exceeds fixed time limit", "runtime_probe_passed": false}
-{"exit_code": 2, "watchdog_stop": null, "elapsed_s": 125.068}

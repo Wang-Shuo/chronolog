@@ -1,8 +1,0 @@
-{
-  "complete": true,
-  "verification_passed": false,
-  "cause": "DecoderLayer initialized in training mode unlike native load_model(). No trained tensor values changed.",
-  "new_version": "layerwise-v2",
-  "expected_labels_used": false,
-  "prior_failure_preserved": true
-}

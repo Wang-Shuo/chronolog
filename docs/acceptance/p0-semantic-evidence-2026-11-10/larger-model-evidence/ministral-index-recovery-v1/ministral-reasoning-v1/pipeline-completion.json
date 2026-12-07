@@ -1,9 +1,0 @@
-{
-  "experiment_finished": false,
-  "pipeline_complete": false,
-  "candidate_installed": false,
-  "new_independent_samples_selected": false,
-  "archive_content_uploaded": false,
-  "old_labels_changed": false,
-  "stop": "AssertionError: "
-}

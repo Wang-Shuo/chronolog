@@ -1,6 +1,0 @@
-{"stage": "copy_plan", "retained_tokens": 3650, "tensor_gib": 9.941894769668579, "old_inputs": 223, "shards": 4}
-{"stage": "copied_shard", "file": "model-000.safetensors", "tensor_bytes": 2983110336, "elapsed_s": 12.558}
-{"stage": "copied_shard", "file": "model-001.safetensors", "tensor_bytes": 2995307680, "elapsed_s": 16.174}
-{"stage": "copied_shard", "file": "model-002.safetensors", "tensor_bytes": 2997406656, "elapsed_s": 20.987}
-{"stage": "copied_shard", "file": "model-003.safetensors", "tensor_bytes": 1699203552, "elapsed_s": 23.588}
-{"complete": true, "tensor_bytes": 10675028224, "retained_vocabulary": 3650, "unchanged_tensor_count": 1841, "elapsed_s": 36.029}

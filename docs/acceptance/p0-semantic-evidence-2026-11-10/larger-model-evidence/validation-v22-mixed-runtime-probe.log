@@ -1,4 +1,0 @@
-{"stage": "verifying_model_files", "split": "runtime-probe", "requested": 3}
-{"stage": "stopped", "reason": "FileNotFoundError: No safetensors found in /Users/wangshuo/SideProjects/chronolog/_pipeline/semantic-lab/models/qwen3.5-27b-mlp2-other3-v1"}
-{"requested": 3, "valid_predictions": 0, "complete": false, "mean_inference_seconds": 0.0, "shared_prefix_seconds": null, "max_chunk_seconds": 0.0, "peak_gpu_gib": 7.450580596923828e-09, "stop": "FileNotFoundError: No safetensors found in /Users/wangshuo/SideProjects/chronolog/_pipeline/semantic-lab/models/qwen3.5-27b-mlp2-other3-v1", "runtime_probe_passed": false}
-{"exit_code": 2, "watchdog_stop": null, "elapsed_s": 8.186}

@@ -1,26 +1,0 @@
-W1111 11:52:47.787000 50506 _pipeline/semantic-lab/venv/lib/python3.11/site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
-Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 13292.14it/s]
-[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (691 > 512). Running this sequence through the model will result in indexing errors
-{"stage": "embedding", "rows": 820, "chunks": 823, "max_tokens": 860}
-{"stage": "embedding-progress", "chunks_completed": 8}
-{"stage": "embedding-progress", "chunks_completed": 88}
-{"stage": "embedding-progress", "chunks_completed": 168}
-{"stage": "embedding-progress", "chunks_completed": 248}
-{"stage": "embedding-progress", "chunks_completed": 328}
-{"stage": "embedding-progress", "chunks_completed": 408}
-{"stage": "embedding-progress", "chunks_completed": 488}
-{"stage": "embedding-progress", "chunks_completed": 568}
-{"stage": "embedding-progress", "chunks_completed": 648}
-{"stage": "embedding-progress", "chunks_completed": 728}
-{"stage": "embedding-progress", "chunks_completed": 808}
-Traceback (most recent call last):
-  File "/Users/wangshuo/SideProjects/chronolog/_pipeline/semantic-lab/dense_retrieval_v1.py", line 261, in <module>
-    worker()
-  File "/Users/wangshuo/SideProjects/chronolog/_pipeline/semantic-lab/dense_retrieval_v1.py", line 184, in worker
-    retrieved.append({**query, 'examples': [
-                                           ^
-  File "/Users/wangshuo/SideProjects/chronolog/_pipeline/semantic-lab/dense_retrieval_v1.py", line 186, in <listcomp>
-    'source_sha256': examples[i]['source_sha256'], 'input': examples[i]['input'],
-                     ~~~~~~~~~~~^^^^^^^^^^^^^^^^^
-KeyError: 'source_sha256'
-{"complete": false, "exit_code": 1, "watchdog_stop": null, "elapsed_s": 22.661, "free_disk_bytes": 8026963968}

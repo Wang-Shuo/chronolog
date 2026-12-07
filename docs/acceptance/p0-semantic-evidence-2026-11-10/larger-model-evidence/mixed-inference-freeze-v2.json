@@ -1,6 +1,0 @@
-{
-  "runner_sha256": "e7039d92fb3d0d8c833f2dc8c6f2e978194fec69bdab34a2c0ecb59daa16a2cf",
-  "protocol_sha256": "a7673e4aee2f848dbc49b0bb06a7d187a3eff17da4a8491d2f7c4b36ecd637e3",
-  "new_holdout_selected": false,
-  "change": "Packaging and artifact filenames only; preserve v22 zero-prediction load failure. Same weight bytes, input IDs, evidence, policy, decoding and runtime/quality gates."
-}

@@ -1,4 +1,0 @@
-{"verified_tensor_file": "model-00001-of-00003.safetensors"}
-{"verified_tensor_file": "model-00002-of-00003.safetensors"}
-{"verified_tensor_file": "model-00003-of-00003.safetensors"}
-{"complete": true, "tensors": 1847, "tensor_bytes": 16054266848}
