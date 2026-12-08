@@ -56,7 +56,7 @@ jobs:
           python -m pipeline.collect "${args[@]}" || true
 
       - name: Stage 1 extraction & Stage 2 first-appearance candidates
-        if: ${{ inputs.skip_llm != true && secrets.OPENAI_API_KEY != '' }}
+        if: ${{ inputs.skip_llm != true }}
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
@@ -65,6 +65,10 @@ jobs:
           CHRONOLOG_MODEL_STRONG: ${{ vars.CHRONOLOG_MODEL_STRONG || 'gpt-6.2-sol' }}
           CHRONOLOG_STRONG_REASONING_EFFORT: ${{ vars.CHRONOLOG_STRONG_REASONING_EFFORT || 'low' }}
         run: |
+          if [ -z "$OPENAI_API_KEY" ]; then
+            echo "OPENAI_API_KEY not set; skipping Stage 1 & Stage 2."
+            exit 0
+          fi
           args=(--workers 8)
           if [ -n "${{ inputs.products }}" ]; then
             args+=(--products "${{ inputs.products }}")

@@ -92,7 +92,7 @@ jobs:
 
   newsletter:
     needs: [build, deploy]
-    if: ${{ needs.build.outputs.changed_week != '' && secrets.BUTTONDOWN_API_KEY != '' }}
+    if: ${{ needs.build.outputs.changed_week != '' }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -101,13 +101,17 @@ jobs:
         with:
           python-version: "3.11"
           cache: pip
-      - run: python -m pip install -e '.[dev]'
       - name: Deliver weekly issue via Buttondown
         env:
           BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
           BUTTONDOWN_TEST_EMAIL: ${{ secrets.BUTTONDOWN_TEST_EMAIL }}
           CHRONOLOG_ALLOW_PUBLIC_SEND: ${{ vars.CHRONOLOG_ALLOW_PUBLIC_SEND || '0' }}
         run: |
+          if [ -z "$BUTTONDOWN_API_KEY" ]; then
+            echo "BUTTONDOWN_API_KEY not set; skipping newsletter delivery."
+            exit 0
+          fi
+          python -m pip install -e '.[dev]'
           mode="${{ inputs.email_mode || vars.CHRONOLOG_EMAIL_MODE || 'test' }}"
           python -m pipeline.weekly buttondown \
             --week "${{ needs.build.outputs.changed_week }}" \
