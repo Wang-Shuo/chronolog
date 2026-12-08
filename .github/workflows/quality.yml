@@ -70,3 +70,10 @@ jobs:
 
           print(f"OK: verified {sum(1 for p in dist.rglob('*') if p.is_file())} dist files, 0 > 1 MB.")
           EOF
+
+  quality:
+    name: quality
+    needs: [test-and-validate, build-site]
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "All quality checks passed."
