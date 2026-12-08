@@ -66,6 +66,7 @@ def run(
     for release in payload["releases"]:
         by_product[release["product"]].append(release)
     merges = []
+    changed_release_ids: dict[str, list[str]] = {}
     complete_ids = {s["product"] for s in payload["sources"] if s.get("complete")}
     for product in chosen:
         source = next(s for s in payload["sources"] if s["product"] == product.id)
@@ -74,10 +75,14 @@ def run(
         result = store.merge(product.id, by_product[product.id], today=today,
                              complete=reconcile and product.id in complete_ids, root=releases_dir)
         merges.append(result.summary())
+        changed = sorted(set(result.added) | set(result.updated))
+        if changed:
+            changed_release_ids[product.id] = changed
     report = {
         "started": today, "finished_at": utc_timestamp(), "mode": payload["mode"],
         "limit": effective_limit, "dry_run": dry_run, "reconcile": reconcile,
         "sources": payload["sources"], "errors": payload["errors"], "merges": merges,
+        "changed_release_ids": changed_release_ids,
     }
     return report
 
@@ -95,6 +100,10 @@ def main(argv: list[str] | None = None) -> int:
                         help="with --full, mark stored releases missing upstream (never deletes)")
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--today", help="override the first_seen date (YYYY-MM-DD)")
+    parser.add_argument(
+        "--changed-ids-out",
+        help="optional JSON path to write {product_id: [added_or_updated_release_ids]} for incremental Stage 1",
+    )
     args = parser.parse_args(argv)
     if args.reconcile and not args.full:
         parser.error("--reconcile requires --full")
@@ -106,6 +115,8 @@ def main(argv: list[str] | None = None) -> int:
         parser.error(str(exc))
     stamp = report["finished_at"].replace(":", "").replace("-", "")
     write_json(RUNS_DIR / f"collect-{stamp}.json", report)
+    if args.changed_ids_out:
+        write_json(Path(args.changed_ids_out), report.get("changed_release_ids", {}))
     for source in report["sources"]:
         merge = next((m for m in report["merges"] if m["product"] == source["product"]), None)
         status = "FAIL" if source["status"] != "success" else "ok"

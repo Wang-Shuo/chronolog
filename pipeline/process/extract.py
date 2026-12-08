@@ -3,10 +3,12 @@
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import re
 import sys
 import time
+from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -248,6 +250,41 @@ def extract_release(
     return out
 
 
+def compute_release_input_hash(
+    release: dict[str, Any],
+    *,
+    product: catalog.Product,
+    applicable_ids: list[str],
+    system_prompt: str,
+    max_chunk_chars: int = MAX_CHUNK_CHARS,
+) -> str | None:
+    """Compute the deterministic Stage 1 ``llm.input_hash`` for a release without calling the LLM."""
+    chunks = prepare_chunks(release.get("body") or "", max_chars=max_chunk_chars)
+    if not chunks:
+        return None
+    chunk_hashes = [
+        content_hash(
+            system_prompt,
+            build_user_prompt(product, release, applicable_ids, chunk, idx, len(chunks)),
+        )
+        for idx, chunk in enumerate(chunks, 1)
+    ]
+    return chunk_hashes[0] if len(chunk_hashes) == 1 else content_hash(*chunk_hashes)
+
+
+def _load_release_id_filter(path: Path) -> set[str]:
+    raw = json.loads(path.read_text(encoding="utf-8"))
+    if isinstance(raw, list):
+        return {str(x) for x in raw if x}
+    if isinstance(raw, dict):
+        ids: set[str] = set()
+        for vals in raw.values():
+            if isinstance(vals, list):
+                ids.update(str(x) for x in vals if x)
+        return ids
+    raise ValueError(f"Unsupported release-ids-file JSON structure in {path}")
+
+
 def process_products(
     *,
     products_arg: str | None = None,
@@ -255,6 +292,8 @@ def process_products(
     limit: int | None = None,
     workers: int = 4,
     dry_run: bool = False,
+    force: bool = False,
+    release_ids_filter: set[str] | None = None,
     use_cache: bool = True,
     reasoning_effort: str | None = None,
     progress: bool = False,
@@ -275,8 +314,11 @@ def process_products(
     )
     chosen = catalog.select(catalog.load_catalog(catalog_path), products_arg)
     cap_data = read_yaml(capabilities_path) or {}
+    active_caps = {
+        c["id"]: c for c in cap_data.get("capabilities", []) if c.get("status") == "active"
+    }
     sys_prompt = build_system_prompt(cap_data)
-    llm_provider = provider or OpenAIProvider()
+    llm_provider = provider
     disk_cache = cache if cache is not None else DiskCache(DEFAULT_CACHE_DIR)
     overrides = change_store.load_overrides(overrides_path)
 
@@ -284,6 +326,7 @@ def process_products(
     total_cost = 0.0
     total_calls = 0
     total_cache_hits = 0
+    total_skipped_existing = 0
     dropped_all: list[dict[str, Any]] = []
     errors_all: list[dict[str, Any]] = []
     warnings_all: list[str] = []
@@ -294,10 +337,42 @@ def process_products(
     for product in chosen:
         t_prod_start = time.monotonic()
         releases = release_store.read_releases(product.id, releases_dir)
+        if release_ids_filter is not None:
+            releases = [r for r in releases if r["id"] in release_ids_filter]
         if limit is not None:
             releases = releases[-limit:]
 
+        # Skip releases already extracted into git-tracked data/changes/<product>.jsonl
+        # with the exact same prompt+body input_hash unless --force is passed.
+        applicable_ids = [cid for cid, cap in active_caps.items() if product.form in cap["forms"]]
+        existing_hashes_by_rid: dict[str, set[str]] = defaultdict(set)
+        if not force and releases:
+            for ch in change_store.read_changes(product.id, changes_dir):
+                llm_info = ch.get("llm") or {}
+                if llm_info.get("prompt_version") == PROMPT_VERSION and llm_info.get("input_hash"):
+                    existing_hashes_by_rid[ch["release_id"]].add(str(llm_info["input_hash"]))
+
+        pending: list[dict[str, Any]] = []
+        skipped_existing = 0
+        for rel in releases:
+            if not force and rel["id"] in existing_hashes_by_rid:
+                expected_hash = compute_release_input_hash(
+                    rel,
+                    product=product,
+                    applicable_ids=applicable_ids,
+                    system_prompt=sys_prompt,
+                )
+                if expected_hash is None or expected_hash in existing_hashes_by_rid[rel["id"]]:
+                    skipped_existing += 1
+                    continue
+            pending.append(rel)
+        total_skipped_existing += skipped_existing
+
+        if pending and llm_provider is None:
+            llm_provider = OpenAIProvider()
+
         def _run_one(rel: dict[str, Any]) -> ExtractionResult:
+            assert llm_provider is not None
             return extract_release(
                 rel,
                 product=product,
@@ -311,7 +386,6 @@ def process_products(
             )
 
         results: list[ExtractionResult] = []
-        pending = list(releases)
         if not warmed_prompt_cache and pending:
             first_res = _run_one(pending[0])
             results.append(first_res)
@@ -368,6 +442,7 @@ def process_products(
         row_summary = {
             "product": product.id,
             "releases": len(releases),
+            "skipped_existing": skipped_existing,
             "processed": len(processed_ids),
             "changes": len(prod_changes),
             "dropped": prod_dropped,
@@ -379,10 +454,10 @@ def process_products(
             "merged": merged_info,
         }
         per_product.append(row_summary)
-        if progress:
+        if progress and (releases or skipped_existing):
             print(
                 f"[{len(per_product):2d}/{len(chosen):2d}] {product.id:22} "
-                f"rel={len(processed_ids):4d}/{len(releases):<4d} chg={len(prod_changes):5d} "
+                f"rel={len(processed_ids):4d}/{len(releases):<4d} skip={skipped_existing:<4d} chg={len(prod_changes):5d} "
                 f"drop={prod_dropped:3d} err={prod_errors:2d} cache={prod_cache_hits}/{prod_calls} "
                 f"cost=${prod_cost:.4f} (cum=${total_cost:.4f}) "
                 f"t={row_summary['elapsed_sec']:.1f}s (total={time.monotonic() - t_run_start:.0f}s)",
@@ -397,6 +472,7 @@ def process_products(
         "dry_run": dry_run,
         "calls": total_calls,
         "cache_hits": total_cache_hits,
+        "skipped_existing": total_skipped_existing,
         "usage": total_usage.to_dict(),
         "estimated_cost_usd": round(total_cost, 6),
         "products": per_product,
@@ -416,16 +492,26 @@ def main(argv: list[str] | None = None) -> int:
         "--reasoning-effort",
         help=f"reasoning_effort parameter (default: $CHRONOLOG_REASONING_EFFORT or {DEFAULT_REASONING_EFFORT})",
     )
+    parser.add_argument(
+        "--release-ids-file",
+        help="JSON file from `pipeline.collect --changed-ids-out` restricting Stage 1 to newly added/updated releases",
+    )
+    parser.add_argument("--force", action="store_true", help="re-extract even if already stored in data/changes/")
     parser.add_argument("--dry-run", action="store_true", help="extract and report without writing data/changes/")
     parser.add_argument("--no-cache", action="store_true", help="bypass disk cache")
     args = parser.parse_args(argv)
 
+    release_ids_filter = (
+        _load_release_id_filter(Path(args.release_ids_file)) if args.release_ids_file else None
+    )
     report = process_products(
         products_arg=args.products,
         model=args.model,
         limit=args.limit,
         workers=args.workers,
         dry_run=args.dry_run,
+        force=args.force,
+        release_ids_filter=release_ids_filter,
         use_cache=not args.no_cache,
         reasoning_effort=args.reasoning_effort,
         progress=True,
@@ -434,7 +520,7 @@ def main(argv: list[str] | None = None) -> int:
     write_json(RUNS_DIR / f"process-{stamp}.json", report)
     print(
         f"DONE model={report['model']}@{report['reasoning_effort']} "
-        f"calls={report['calls']} (cache={report['cache_hits']}) "
+        f"calls={report['calls']} (cache={report['cache_hits']}, skip_existing={report['skipped_existing']}) "
         f"tokens_in={report['usage']['input_tokens']} (cached={report['usage']['cached_input_tokens']}) "
         f"tokens_out={report['usage']['output_tokens']} est_cost=${report['estimated_cost_usd']:.4f} "
         f"errors={len(report['errors'])}"
