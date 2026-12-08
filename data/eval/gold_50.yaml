@@ -1,0 +1,1242 @@
+# ChronoLog M2 50 条发布评测金标准（人工独立审定，早于任何模型评测运行）
+#
+# 字段说明：
+# - required_capabilities: 该发布中显著（major/notable）且应当被召回的能力 ID（用于 Recall）
+# - allowed_capabilities: 该发布正文确实提及的其余有效能力 ID（次要改进/修复，不计为 FP）
+# - forbidden_capabilities: 语义陷阱/同形词反例（只要误判即记为 Trap Fail 且为 FP）
+# - expect_no_major: 若为 true，该发布不应出现 level=major 的条目
+# - expect_empty_or_minimal: 若为 true，该发布仅为单行/补丁/cherry-pick，应输出 0–2 条且不得夸大
+# - key_changes: 0–4 条关键变化锚点（按 quote 子串匹配），用于校验条目级能力归类精度与 level/kind 一致性
+
+version: 1
+annotations:
+  # 01: codex-cli rust-v0.123.0 (cli) [trap:ram-memory]
+  - release_id: codex-cli-2026-04-23-rust-v0-123-0-github-312509536-cebe4f18
+    required_capabilities: [byok, mcp, plugins, sandbox]
+    allowed_capabilities:
+      - session-handoff
+      - background-agents
+      - managed-settings
+      - checkpoints
+      - mid-turn-steering
+      - headless-sdk
+      - skills
+      - code-review
+      - side-questions
+      - session-resume
+      - permission-rules
+      - subagents
+      - agent-teams
+      - telemetry
+    forbidden_capabilities: [memory]
+    key_changes:
+      - id: bedrock-provider
+        match_any: ["amazon-bedrock", "Amazon Bedrock"]
+        expected_caps: [byok]
+        expected_levels: [major, notable]
+        expected_kinds: [launch, expansion]
+      - id: mcp-verbose
+        match_any: ["/mcp verbose", "verbose diagnostics for /mcp"]
+        expected_caps: [mcp]
+        expected_levels: [notable, routine]
+        expected_kinds: [launch, expansion]
+      - id: remote-sandbox-config
+        match_any: ["remote_sandbox_config"]
+        expected_caps: [sandbox]
+        allowed_extra_caps: [managed-settings]
+        expected_levels: [notable, routine]
+        expected_kinds: [launch, expansion, policy]
+
+  # 02: claude-code v2.1.293 (cli) [trap:ram-memory]
+  - release_id: claude-code-2026-10-07-v2-1-293-github-405988533-66d1bb8d
+    required_capabilities: [subagents]
+    allowed_capabilities:
+      - custom-agents
+      - plugins
+      - context-compaction
+      - mcp
+      - mid-turn-steering
+      - background-agents
+      - reasoning-effort
+      - browser-use
+      - permission-rules
+      - skills
+      - headless-sdk
+      - code-review
+      - sandbox
+      - remote-control
+      - hooks
+      - autonomy-modes
+      - project-instructions
+      - scheduled-tasks
+      - managed-settings
+      - telemetry
+      - chat-integration
+      - session-resume
+      - parallel-sessions
+    forbidden_capabilities: [memory]
+    key_changes:
+      - id: haiku-5-5
+        match_any: ["Haiku 5.5", "claude-haiku-5-5"]
+        expected_caps: []
+        expected_levels: [major, notable]
+        expected_kinds: [launch]
+      - id: subagent-status-line
+        match_any: ["subagentStatusLine"]
+        expected_caps: [subagents]
+        allowed_extra_caps: [custom-agents]
+        expected_levels: [notable, routine]
+        expected_kinds: [expansion, launch]
+
+  # 03: cursor Cursor Router (ide) [trap:auto-model-vs-autonomy]
+  - release_id: cursor-2026-07-22-cursor-router-https-cursor-com-changelog-router-af8c2ac4
+    required_capabilities: [auto-model, managed-settings]
+    allowed_capabilities: []
+    forbidden_capabilities: [autonomy-modes]
+    key_changes:
+      - id: cursor-router
+        match_any: ["Cursor Router", "intelligent model router", "Optimization modes"]
+        expected_caps: [auto-model]
+        expected_levels: [major, notable]
+        expected_kinds: [launch, expansion]
+      - id: router-admin-controls
+        match_any: ["Admins can enable", "Admin controls"]
+        expected_caps: [managed-settings]
+        allowed_extra_caps: [auto-model]
+        expected_levels: [notable, routine]
+        expected_kinds: [launch, expansion, policy]
+
+  # 04: claude 2026-02-05 (assistant) [trap:coding-skills-homonym]
+  - release_id: claude-2026-02-05-2026-02-05-46bfa67d
+    required_capabilities: []
+    allowed_capabilities: [apps-connectors]
+    forbidden_capabilities: [skills]
+    key_changes:
+      - id: opus-4-6
+        match_any: ["Opus 4.6", "coding skills"]
+        expected_caps: []
+        expected_levels: [major]
+        expected_kinds: [launch]
+      - id: claude-for-powerpoint
+        match_any: ["PowerPoint"]
+        expected_caps: []
+        allowed_extra_caps: [apps-connectors]
+        expected_levels: [major, notable]
+        expected_kinds: [launch]
+
+  # 05: github-copilot-cli v0.0.421 (cli) [trap:git-hooks]
+  - release_id: github-copilot-cli-2026-03-03-v0-0-421-github-292666876-368c942d
+    required_capabilities: [mcp, plugins, reasoning-effort]
+    allowed_capabilities:
+      - autonomy-modes
+      - session-resume
+      - project-instructions
+    forbidden_capabilities: [hooks]
+    key_changes:
+      - id: mcp-elicitations
+        match_any: ["MCP Elicitations"]
+        expected_caps: [mcp]
+        expected_levels: [notable, major]
+        expected_kinds: [launch, expansion]
+      - id: plugin-dir
+        match_any: ["--plugin-dir"]
+        expected_caps: [plugins]
+        expected_levels: [notable, routine]
+        expected_kinds: [launch, expansion]
+      - id: acp-reasoning-effort
+        match_any: ["configure reasoning effort"]
+        expected_caps: [reasoning-effort]
+        expected_levels: [notable, routine]
+        expected_kinds: [expansion, launch]
+
+  # 06: qoder-cn 2.5.15 (ide) [trap:pure-bugfix-zh]
+  - release_id: qoder-cn-2025-07-19-2-5-15-12669b14
+    required_capabilities: []
+    allowed_capabilities: [next-edit]
+    forbidden_capabilities: [checkpoints]
+    expect_no_major: true
+    expect_empty_or_minimal: true
+
+  # 07: cursor Agent SDK (ide) [flagship:agent-sdk]
+  - release_id: cursor-2026-10-20-agent-sdk-https-cursor-com-changelog-agent-sdk-00fcb04c
+    required_capabilities: [headless-sdk]
+    allowed_capabilities:
+      - custom-agents
+      - background-agents
+      - skills
+      - mcp
+      - scheduled-tasks
+      - chat-integration
+      - pr-automation
+      - issue-tracker
+      - code-review
+      - session-resume
+      - project-instructions
+    forbidden_capabilities: []
+    key_changes:
+      - id: agent-sdk-ga
+        match_any: ["Agent SDK is available", "Agent SDK is generally available", "define an agent as a folder"]
+        expected_caps: [headless-sdk]
+        allowed_extra_caps: [custom-agents, background-agents]
+        expected_levels: [major]
+        expected_kinds: [launch]
+
+  # 08: chatgpt GPT-6.1 Terra (assistant) [flagship:model-launch]
+  - release_id: chatgpt-2026-10-26-gpt-6-1-terra-d321b573
+    required_capabilities: []
+    allowed_capabilities: [fast-mode, reasoning-effort, browser-use]
+    forbidden_capabilities: []
+    key_changes:
+      - id: gpt-6-1-terra
+        match_any: ["GPT-6.1 Terra is rolling out", "GPT-6.1 Terra"]
+        expected_caps: []
+        allowed_extra_caps: [fast-mode, reasoning-effort, browser-use]
+        expected_levels: [major]
+        expected_kinds: [launch]
+
+  # 09: claude plugins-page (assistant) [flagship:plugins-page]
+  - release_id: claude-2026-11-20-plugins-page-ab0b0e24
+    required_capabilities: [plugins]
+    allowed_capabilities: [skills, apps-connectors]
+    forbidden_capabilities: [mcp]
+    key_changes:
+      - id: unified-plugins-page
+        match_any: ["One Plugins page"]
+        expected_caps: [plugins]
+        allowed_extra_caps: [skills, apps-connectors]
+        expected_levels: [major, notable]
+        expected_kinds: [expansion, launch]
+
+  # 10: opencode v2.2.3 (cli) [flagship:permission-rules]
+  - release_id: opencode-2026-10-30-v2-2-3-0c0c59eb
+    required_capabilities: [managed-settings, permission-rules, plugins, scheduled-tasks, headless-sdk]
+    allowed_capabilities:
+      - mcp
+      - skills
+      - byok
+      - image-input
+      - checkpoints
+      - session-resume
+      - worktree-isolation
+      - hooks
+      - remote-control
+      - reasoning-effort
+      - share-sessions
+      - auto-model
+      - image-generation
+    forbidden_capabilities: []
+    key_changes:
+      - id: managed-policy-split
+        match_any: ["integration.use", "mcp.use", "managed-policy actions"]
+        expected_caps: [managed-settings, permission-rules]
+        allowed_extra_caps: [mcp, skills, plugins]
+        expected_levels: [major, notable]
+        expected_kinds: [deprecation, policy, expansion]
+      - id: schedule-js-checks
+        match_any: ["Code Mode JavaScript checks", "experimental schedules"]
+        expected_caps: [scheduled-tasks]
+        expected_levels: [notable]
+        expected_kinds: [expansion, launch]
+
+  # 11: devin 2026-12-04 (cloud) [flagship:design-mode-plugins]
+  - release_id: devin-2026-12-04-2026-12-04-c5ed685b
+    required_capabilities: [design-mode, plugins, managed-settings, pr-automation, issue-tracker, mcp, scheduled-tasks]
+    allowed_capabilities:
+      - code-review
+      - chat-integration
+      - codebase-index
+      - skills
+      - hooks
+      - project-instructions
+      - custom-agents
+    forbidden_capabilities: []
+    key_changes:
+      - id: design-mode-send
+        match_any: ["design-mode selections", "browser preview design mode"]
+        expected_caps: [design-mode]
+        expected_levels: [notable, routine]
+        expected_kinds: [expansion]
+      - id: enterprise-plugin-orgs
+        match_any: ["enterprise plugin", "which organizations receive"]
+        expected_caps: [plugins, managed-settings]
+        allowed_extra_caps: [skills, hooks, project-instructions, custom-agents, mcp]
+        expected_levels: [major, notable]
+        expected_kinds: [launch, expansion, policy]
+      - id: linear-comment-resume
+        match_any: ["Linear comment replies"]
+        expected_caps: [issue-tracker]
+        expected_levels: [notable]
+        expected_kinds: [expansion, launch]
+      - id: automation-templates
+        match_any: ["automation template catalog", "ticket-to-PR"]
+        expected_caps: [scheduled-tasks]
+        allowed_extra_caps: [code-review, pr-automation, issue-tracker]
+        expected_levels: [notable]
+        expected_kinds: [expansion, launch]
+
+  # 12: claude-code v2.1.337 (cli) [size:mega]
+  - release_id: claude-code-2026-12-04-v2-1-337-github-469465747-0e8f2497
+    required_capabilities: [plugins, hooks, mcp, skills]
+    allowed_capabilities:
+      - background-agents
+      - remote-control
+      - context-compaction
+      - worktree-isolation
+      - subagents
+      - scheduled-tasks
+      - session-resume
+      - agent-teams
+      - reasoning-effort
+      - diff-review-ui
+      - voice
+      - permission-rules
+      - usage-visibility
+      - byok
+      - managed-settings
+      - browser-use
+      - share-sessions
+      - telemetry
+      - code-review
+      - session-handoff
+      - side-questions
+      - project-instructions
+      - headless-sdk
+      - ide-integration
+      - autonomy-modes
+      - plan-mode
+      - parallel-sessions
+    forbidden_capabilities: [memory]
+    key_changes:
+      - id: plugin-install-git
+        match_any: ["/plugin install <git address>", "/plugin install"]
+        expected_caps: [plugins]
+        expected_levels: [notable, major]
+        expected_kinds: [launch, expansion]
+      - id: skill-run-background
+        match_any: ["Run in background", "running skill"]
+        expected_caps: [skills]
+        allowed_extra_caps: [background-agents, remote-control]
+        expected_levels: [notable]
+        expected_kinds: [launch, expansion]
+
+  # 13: orca v1.4.293 (orchestrator) [size:mega]
+  - release_id: orca-2026-12-06-v1-4-293-github-471534288-1f651bd9
+    required_capabilities: [worktree-isolation, remote-hosts, remote-control]
+    allowed_capabilities:
+      - multi-directory
+      - image-input
+      - multi-harness
+      - mid-turn-steering
+      - permission-rules
+      - session-handoff
+      - diff-review-ui
+      - pr-automation
+      - hooks
+      - mcp
+      - skills
+      - agent-teams
+      - subagents
+      - autonomy-modes
+      - browser-use
+      - plugins
+      - scheduled-tasks
+      - share-sessions
+      - chat-integration
+      - custom-agents
+    forbidden_capabilities: []
+    key_changes:
+      - id: faster-worktree-removal
+        match_any: ["Faster worktree removal", "Deleting a worktree"]
+        expected_caps: [worktree-isolation]
+        expected_levels: [notable, routine]
+        expected_kinds: [expansion, fix]
+      - id: wsl-host-status
+        match_any: ["Clearer WSL host status", "Distro stopped"]
+        expected_caps: [remote-hosts]
+        expected_levels: [notable, routine]
+        expected_kinds: [expansion, fix]
+
+  # 14: t3-code v0.1.9 (orchestrator) [size:mega]
+  - release_id: t3-code-2026-11-11-v0-1-9-github-441607705-00b541bc
+    required_capabilities: [remote-control, mcp, permission-rules, pr-automation]
+    allowed_capabilities:
+      - multi-harness
+      - diff-review-ui
+      - image-input
+      - custom-instructions
+      - usage-visibility
+      - reasoning-effort
+      - mid-turn-steering
+      - remote-hosts
+      - subagents
+      - checkpoints
+      - skills
+      - todo-list
+      - voice
+      - session-resume
+      - worktree-isolation
+      - hooks
+      - scheduled-tasks
+      - browser-use
+      - byok
+      - session-handoff
+      - parallel-sessions
+      - ide-integration
+      - autonomy-modes
+    forbidden_capabilities: []
+    key_changes:
+      - id: t3-connect-signin
+        match_any: ["T3 Connect agent sign-in", "approve agent sign-ins with T3 Connect"]
+        expected_caps: [remote-control]
+        expected_levels: [notable, major]
+        expected_kinds: [launch, expansion]
+      - id: claude-mcp-session-approval
+        match_any: ["Claude session approvals", "allow an MCP app for a Claude session", "allow an MCP app for the session"]
+        expected_caps: [mcp, permission-rules]
+        expected_levels: [notable]
+        expected_kinds: [launch, expansion]
+      - id: gitlab-revert
+        match_any: ["GitLab revert", "Revert a merged GitLab"]
+        expected_caps: [pr-automation]
+        expected_levels: [notable]
+        expected_kinds: [launch, expansion]
+
+  # 15: codex-cli rust-v0.173.0 (cli) [recent:cli]
+  - release_id: codex-cli-2026-12-02-rust-v0-173-0-github-465721177-8dac7655
+    required_capabilities: [mcp, hooks, managed-settings]
+    allowed_capabilities:
+      - image-input
+      - background-agents
+      - parallel-sessions
+      - permission-rules
+      - telemetry
+      - subagents
+      - sandbox
+      - plugins
+      - usage-visibility
+      - plan-mode
+      - headless-sdk
+      - agent-teams
+      - session-resume
+      - mid-turn-steering
+    forbidden_capabilities: [memory]
+    key_changes:
+      - id: mcp-connection-sharing
+        match_any: ["shares MCP connections by default", "MCP connection sharing"]
+        expected_caps: [mcp]
+        expected_levels: [notable]
+        expected_kinds: [expansion]
+      - id: pretooluse-block
+        match_any: ["onFailure", "PreToolUse"]
+        expected_caps: [hooks]
+        allowed_extra_caps: [mcp]
+        expected_levels: [notable, major]
+        expected_kinds: [expansion, launch]
+      - id: admin-block-daemon-updates
+        match_any: ["daemon_updates", "requirements.toml"]
+        expected_caps: [managed-settings]
+        expected_levels: [notable]
+        expected_kinds: [policy, expansion, launch]
+
+  # 16: gemini-cli v0.71.1 (cli) [recent:cli — cherry-pick only]
+  - release_id: gemini-cli-2026-11-24-v0-71-1-github-456283358-b6653284
+    required_capabilities: []
+    allowed_capabilities: []
+    forbidden_capabilities: []
+    expect_no_major: true
+    expect_empty_or_minimal: true
+
+  # 17: gemini-cli v0.25.0 (cli) [mid:cli — mega PR list]
+  - release_id: gemini-cli-2026-01-21-v0-25-0-github-278507155-65088397
+    required_capabilities: [skills, hooks, subagents, checkpoints, managed-settings]
+    allowed_capabilities:
+      - custom-agents
+      - plugins
+      - permission-rules
+      - telemetry
+      - auto-model
+      - autonomy-modes
+      - mcp
+      - ide-integration
+      - headless-sdk
+      - memory
+      - ci-integration
+      - pr-automation
+    forbidden_capabilities: []
+    key_changes:
+      - id: skills-install-builtin
+        match_any: ["install and uninstall commands for skills", "Built-in Agent Skills", "shipping built-in skills"]
+        expected_caps: [skills]
+        expected_levels: [major, notable]
+        expected_kinds: [launch, expansion]
+      - id: model-hooks-control
+        match_any: ["explicit stop and block execution control", "mcp_context to BeforeTool"]
+        expected_caps: [hooks]
+        allowed_extra_caps: [mcp]
+        expected_levels: [notable]
+        expected_kinds: [expansion, launch]
+      - id: admin-skills-settings
+        match_any: ["admin-enforced settings for Agent Skills"]
+        expected_caps: [managed-settings, skills]
+        expected_levels: [notable]
+        expected_kinds: [policy, launch, expansion]
+
+  # 18: github-copilot-cli v1.0.120 (cli) [recent:cli]
+  - release_id: github-copilot-cli-2026-12-03-v1-0-120-github-468132730-f017a9a1
+    required_capabilities: [plugins, mcp, remote-control, mid-turn-steering]
+    allowed_capabilities:
+      - permission-rules
+      - headless-sdk
+      - memory
+      - autonomy-modes
+      - project-instructions
+      - custom-instructions
+      - subagents
+      - background-agents
+      - session-resume
+      - sandbox
+      - managed-settings
+      - auto-model
+      - hooks
+      - usage-visibility
+      - lsp
+    forbidden_capabilities: []
+    key_changes:
+      - id: extension-preload
+        match_any: ["--extension-preload"]
+        expected_caps: [plugins]
+        expected_levels: [notable, routine]
+        expected_kinds: [launch, expansion]
+      - id: steer-queue-order
+        match_any: ["Enter steers", "Ctrl+Q queues"]
+        expected_caps: [mid-turn-steering]
+        expected_levels: [notable, routine]
+        expected_kinds: [expansion, fix]
+
+  # 19: windsurf v3.16.11 (ide) [recent:ide]
+  - release_id: windsurf-2026-12-02-v3-16-11-4d01229b
+    required_capabilities: [managed-settings, multi-directory]
+    allowed_capabilities:
+      - browser-use
+      - worktree-isolation
+      - permission-rules
+      - skills
+      - project-instructions
+      - hooks
+      - plan-mode
+      - voice
+      - diff-review-ui
+      - pr-automation
+      - code-review
+      - background-agents
+      - mcp
+      - image-input
+      - parallel-sessions
+      - subagents
+      - session-resume
+    forbidden_capabilities: []
+    key_changes:
+      - id: browser-tab-admin-policy
+        match_any: ["Browser tab", "approved sites"]
+        expected_caps: [managed-settings]
+        allowed_extra_caps: [browser-use]
+        expected_levels: [notable]
+        expected_kinds: [policy, launch, expansion]
+      - id: add-another-folder
+        match_any: ["add another folder to your session"]
+        expected_caps: [multi-directory]
+        allowed_extra_caps: [worktree-isolation, permission-rules]
+        expected_levels: [notable]
+        expected_kinds: [launch, expansion]
+
+  # 20: windsurf v1.9544.28 (ide) [mid:ide — 1-line bugfix]
+  - release_id: windsurf-2026-02-03-v1-9544-28-14b0501c
+    required_capabilities: []
+    allowed_capabilities: []
+    forbidden_capabilities: []
+    expect_no_major: true
+    expect_empty_or_minimal: true
+
+  # 21: devin 2026-12-02 (cloud) [recent:cloud]
+  - release_id: devin-2026-12-02-2026-12-02-f16cd513
+    required_capabilities: [code-review, plugins, mcp, chat-integration]
+    allowed_capabilities:
+      - browser-use
+      - pr-automation
+      - managed-settings
+      - ci-integration
+      - scheduled-tasks
+      - skills
+    forbidden_capabilities: []
+    key_changes:
+      - id: shadow-mode-autoapprover
+        match_any: ["Shadow mode for Autoapprover", "per-rule Shadow mode"]
+        expected_caps: [code-review]
+        allowed_extra_caps: [pr-automation]
+        expected_levels: [notable]
+        expected_kinds: [launch, expansion]
+      - id: plugin-upload-api
+        match_any: ["Plugin upload API", "uploads or replaces an organization or enterprise plugin"]
+        expected_caps: [plugins]
+        allowed_extra_caps: [managed-settings, ci-integration]
+        expected_levels: [notable]
+        expected_kinds: [launch, expansion]
+      - id: slack-thread-replies
+        match_any: ["Replies to a Slack thread", "Replies posted in a Slack thread"]
+        expected_caps: [chat-integration]
+        expected_levels: [notable]
+        expected_kinds: [expansion, launch]
+
+  # 22: cline v4.1.27 (ide) [recent:ide]
+  - release_id: cline-2026-11-21-v4-1-27-github-453479600-9cdff932
+    required_capabilities: [byok, mcp, reasoning-effort]
+    allowed_capabilities: [context-compaction]
+    forbidden_capabilities: []
+    key_changes:
+      - id: lm-studio-api-key
+        match_any: ["LM Studio settings"]
+        expected_caps: [byok]
+        expected_levels: [notable, routine]
+        expected_kinds: [expansion, launch]
+      - id: mcp-read-only-badge
+        match_any: ["read-only\" badge", "read-only"]
+        expected_caps: [mcp]
+        expected_levels: [notable, routine]
+        expected_kinds: [expansion, launch]
+      - id: reasoning-effort-none
+        match_any: ["reasoning effort dropdown", "Picking \"None\" for reasoning effort"]
+        expected_caps: [reasoning-effort]
+        expected_levels: [notable, routine]
+        expected_kinds: [expansion, fix]
+
+  # 23: cline v3.28.5 (ide) [mid:ide — 1-line telemetry fix]
+  - release_id: cline-2025-09-15-v3-28-5-github-247462772-1ef0247e
+    required_capabilities: []
+    allowed_capabilities: [telemetry]
+    forbidden_capabilities: []
+    expect_no_major: true
+    expect_empty_or_minimal: true
+
+  # 24: opencode v2.4.4 (cli) [recent:cli]
+  - release_id: opencode-2026-12-03-v2-4-4-7863cef7
+    required_capabilities: [plugins, hooks, managed-settings, permission-rules, mcp, skills, sandbox, usage-visibility]
+    allowed_capabilities:
+      - session-resume
+      - byok
+      - scheduled-tasks
+      - browser-use
+      - pr-automation
+      - context-compaction
+      - subagents
+      - side-questions
+      - mid-turn-steering
+      - ide-integration
+      - auto-model
+      - headless-sdk
+      - autonomy-modes
+    forbidden_capabilities: []
+    key_changes:
+      - id: session-http-request-hook
+        match_any: ["session.http.request"]
+        expected_caps: [plugins, hooks]
+        expected_levels: [major, notable]
+        expected_kinds: [expansion, launch]
+      - id: managed-policy-tool-auto
+        match_any: ["experimental.tool.auto", "experimental.permission.save"]
+        expected_caps: [managed-settings, permission-rules]
+        allowed_extra_caps: [autonomy-modes]
+        expected_levels: [notable]
+        expected_kinds: [policy, launch, expansion]
+      - id: go-usage-meter
+        match_any: ["usage badges", "Go usage meter"]
+        expected_caps: [usage-visibility]
+        expected_levels: [notable, routine]
+        expected_kinds: [launch, expansion]
+
+  # 25: openhands v1.48.0 (cloud) [recent:cloud]
+  - release_id: openhands-2026-12-02-v1-48-0-github-466861923-ee03d0fe
+    required_capabilities: [scheduled-tasks, apps-connectors, managed-settings, mcp, sandbox]
+    allowed_capabilities: [byok]
+    forbidden_capabilities: []
+    key_changes:
+      - id: org-approved-apps
+        match_any: ["organization-approved Apps"]
+        expected_caps: [apps-connectors, managed-settings]
+        expected_levels: [major, notable]
+        expected_kinds: [launch, expansion, policy]
+      - id: add-mcps-mid-conversation
+        match_any: ["add secrets, MCPs, and models"]
+        expected_caps: [mcp]
+        allowed_extra_caps: [byok]
+        expected_levels: [notable]
+        expected_kinds: [launch, expansion]
+      - id: warm-vs-new-sandbox
+        match_any: ["warm or a new sandbox"]
+        expected_caps: [sandbox]
+        expected_levels: [notable, routine]
+        expected_kinds: [expansion, launch]
+
+  # 26: openhands 0.53.0 (cloud) [mid:cloud]
+  - release_id: openhands-2025-08-14-0-53-0-github-240087343-13971890
+    required_capabilities: [sandbox]
+    allowed_capabilities: [pr-automation]
+    forbidden_capabilities: []
+    expect_no_major: true
+    key_changes:
+      - id: docker-volumes
+        match_any: ["named Docker volumes"]
+        expected_caps: [sandbox]
+        expected_levels: [notable, routine]
+        expected_kinds: [launch, expansion]
+
+  # 27: kimi-code 2.8.1 (cli) [recent:cli — 2-line fix]
+  - release_id: kimi-code-2026-11-26-2-8-1-93dc5b04
+    required_capabilities: []
+    allowed_capabilities: [byok, session-resume]
+    forbidden_capabilities: []
+    expect_no_major: true
+    expect_empty_or_minimal: true
+
+  # 28: kimi-code 0.28.1 (cli) [mid:cli]
+  - release_id: kimi-code-2026-07-20-0-28-1-3b3fd60f
+    required_capabilities: [byok]
+    allowed_capabilities: [headless-sdk, subagents, autonomy-modes, permission-rules]
+    forbidden_capabilities: []
+    expect_no_major: true
+    key_changes:
+      - id: acp-non-oauth
+        match_any: ["non-OAuth model credentials"]
+        expected_caps: [byok]
+        allowed_extra_caps: [headless-sdk]
+        expected_levels: [notable, routine]
+        expected_kinds: [expansion, launch]
+
+  # 29: qoder 0.6.1 (desktop) [recent:desktop]
+  - release_id: qoder-2026-12-01-0-6-1-bd0d96a3
+    required_capabilities: [background-agents, agent-teams, custom-instructions, memory]
+    allowed_capabilities:
+      - remote-hosts
+      - remote-control
+      - code-review
+      - multi-harness
+      - skills
+      - plugins
+      - mcp
+      - scheduled-tasks
+      - browser-use
+      - autonomy-modes
+      - permission-rules
+    forbidden_capabilities: []
+    key_changes:
+      - id: qbot-launch
+        match_any: ["QBot", "stays online around the clock"]
+        expected_caps: [background-agents]
+        allowed_extra_caps: [agent-teams, remote-control, remote-hosts]
+        expected_levels: [major, notable]
+        expected_kinds: [launch]
+      - id: forge-beta
+        match_any: ["Forge (Beta)", "development stages"]
+        expected_caps: [agent-teams]
+        allowed_extra_caps: [code-review, multi-harness]
+        expected_levels: [major, notable]
+        expected_kinds: [launch]
+      - id: memory-management
+        match_any: ["Memory management", "cloud memories"]
+        expected_caps: [memory]
+        expected_levels: [notable, routine]
+        expected_kinds: [expansion, policy]
+
+  # 30: qoder 0.4.8 (desktop) [mid:desktop — 1-line fix]
+  - release_id: qoder-2026-10-15-0-4-8-b3a33040
+    required_capabilities: []
+    allowed_capabilities: [mid-turn-steering]
+    forbidden_capabilities: []
+    expect_no_major: true
+    expect_empty_or_minimal: true
+
+  # 31: qoder-cn 2026.1113.89566708 (ide) [recent:ide — ZH]
+  - release_id: qoder-cn-2026-11-13-2026-1113-89566708-47c652f6
+    required_capabilities: [usage-visibility]
+    allowed_capabilities: [mid-turn-steering]
+    forbidden_capabilities: []
+    expect_no_major: true
+    key_changes:
+      - id: credits-usage-view
+        match_any: ["Credits 用量查看", "本轮执行详情"]
+        expected_caps: [usage-visibility]
+        expected_levels: [notable, routine]
+        expected_kinds: [launch, expansion]
+
+  # 32: codebuddy-code 2.188.1 (cli) [recent:cli — ZH]
+  - release_id: codebuddy-code-2026-12-01-2-188-1-f7c8a37e
+    required_capabilities: [mcp, headless-sdk, mid-turn-steering, byok, chat-integration]
+    allowed_capabilities:
+      - session-resume
+      - reasoning-effort
+      - image-input
+      - subagents
+      - sandbox
+      - permission-rules
+      - autonomy-modes
+      - context-compaction
+      - hooks
+      - image-generation
+      - plugins
+      - managed-settings
+      - custom-agents
+    forbidden_capabilities: []
+    key_changes:
+      - id: ptc-mcp-desc
+        match_any: ["PTC 直连 MCP"]
+        expected_caps: [mcp]
+        expected_levels: [notable, routine]
+        expected_kinds: [expansion]
+      - id: stream-json-steer
+        match_any: ["stream-json steer", "client_user_message_id"]
+        expected_caps: [headless-sdk, mid-turn-steering]
+        allowed_extra_caps: [session-resume]
+        expected_levels: [notable, routine]
+        expected_kinds: [expansion, launch]
+      - id: custom-model-protocol-preset
+        match_any: ["自定义模型可显式选择协议预设"]
+        expected_caps: [byok]
+        allowed_extra_caps: [reasoning-effort]
+        expected_levels: [notable, routine]
+        expected_kinds: [expansion, launch]
+      - id: wecom-at-wakeup
+        match_any: ["企微机器人"]
+        expected_caps: [chat-integration]
+        expected_levels: [notable, routine]
+        expected_kinds: [expansion]
+
+  # 33: codebuddy-code 2.81.1 (cli) [mid:cli — ZH]
+  - release_id: codebuddy-code-2026-04-08-2-81-1-5d0ee533
+    required_capabilities: []
+    allowed_capabilities: [context-compaction]
+    forbidden_capabilities: [memory]
+    expect_no_major: true
+
+  # 34: google-antigravity hub/v2.38.0 (desktop) [recent:desktop]
+  - release_id: google-antigravity-2026-12-03-rel-hub-2-38-0-c92f55b3
+    required_capabilities: [scheduled-tasks, usage-visibility, browser-use, managed-settings, permission-rules]
+    allowed_capabilities:
+      - plugins
+      - voice
+      - mcp
+      - subagents
+      - diff-review-ui
+      - image-input
+      - custom-commands
+      - sandbox
+      - mid-turn-steering
+      - hooks
+      - project-instructions
+      - remote-control
+    forbidden_capabilities: [memory]
+    key_changes:
+      - id: continuing-automations
+        match_any: ["Same conversation each run", "continue in the same conversation"]
+        expected_caps: [scheduled-tasks]
+        expected_levels: [major, notable]
+        expected_kinds: [expansion, launch]
+      - id: context-quota-indicator
+        match_any: ["context and quota indicator"]
+        expected_caps: [usage-visibility]
+        expected_levels: [notable]
+        expected_kinds: [expansion, launch]
+      - id: enterprise-permission-preset
+        match_any: ["administrator permission preset"]
+        expected_caps: [managed-settings, permission-rules]
+        expected_levels: [notable]
+        expected_kinds: [policy, expansion, launch]
+
+  # 35: google-antigravity hub/v2.9.1 (desktop) [mid:desktop]
+  - release_id: google-antigravity-2026-08-20-rel-hub-2-9-1-30fa0814
+    required_capabilities: [remote-control, custom-agents, image-input, mcp]
+    allowed_capabilities:
+      - plugins
+      - skills
+      - project-instructions
+      - subagents
+      - diff-review-ui
+      - checkpoints
+    forbidden_capabilities: []
+    key_changes:
+      - id: antigravity-remote-control
+        match_any: ["Antigravity Remote Control", "drive agent sessions on your local device from any browser"]
+        expected_caps: [remote-control]
+        expected_levels: [major]
+        expected_kinds: [launch]
+      - id: inherit-customizations
+        match_any: ["inheritCustomizations"]
+        expected_caps: [custom-agents]
+        allowed_extra_caps: [skills, project-instructions, subagents]
+        expected_levels: [notable]
+        expected_kinds: [expansion, launch]
+      - id: webp-attachments
+        match_any: ["WebP images"]
+        expected_caps: [image-input]
+        expected_levels: [notable, routine]
+        expected_kinds: [expansion, launch]
+
+  # 36: t3-code v0.1.13 (orchestrator) [recent:orchestrator — mega]
+  - release_id: t3-code-2026-11-26-v0-1-13-github-459827811-cb7a5f17
+    required_capabilities: [issue-tracker, worktree-isolation]
+    allowed_capabilities:
+      - pr-automation
+      - scheduled-tasks
+      - parallel-sessions
+      - browser-use
+      - diff-review-ui
+      - checkpoints
+      - multi-harness
+      - image-input
+      - skills
+      - usage-visibility
+      - voice
+      - remote-hosts
+      - remote-control
+      - reasoning-effort
+      - autonomy-modes
+      - mcp
+      - subagents
+      - permission-rules
+      - session-resume
+      - mid-turn-steering
+    forbidden_capabilities: [memory, hooks]
+    key_changes:
+      - id: workflow-subjects
+        match_any: ["Workflow subjects", "declare its subject"]
+        expected_caps: [issue-tracker]
+        allowed_extra_caps: [pr-automation, scheduled-tasks]
+        expected_levels: [notable]
+        expected_kinds: [launch, expansion]
+      - id: shared-checkout-protection
+        match_any: ["Shared checkout protection", "worktree setup"]
+        expected_caps: [worktree-isolation]
+        expected_levels: [notable, routine]
+        expected_kinds: [fix, expansion]
+
+  # 37: cindy v0.1.155 (orchestrator) [recent:orchestrator — ZH]
+  - release_id: cindy-2026-12-02-v0-1-155-github-465760200-3a23f3cc
+    required_capabilities: [plugins, remote-control, reasoning-effort, scheduled-tasks]
+    allowed_capabilities:
+      - managed-settings
+      - pr-automation
+      - remote-hosts
+      - byok
+      - agent-teams
+      - custom-agents
+      - voice
+      - multi-harness
+    forbidden_capabilities: []
+    key_changes:
+      - id: plugin-cross-device
+        match_any: ["插件市场", "远程安装"]
+        expected_caps: [plugins]
+        allowed_extra_caps: [managed-settings, remote-control, pr-automation]
+        expected_levels: [notable, major]
+        expected_kinds: [expansion, launch]
+      - id: scheduled-tasks-binding
+        match_any: ["定时任务可以绑定独立任务"]
+        expected_caps: [scheduled-tasks]
+        expected_levels: [notable, routine]
+        expected_kinds: [expansion]
+
+  # 38: cindy v0.1.86 (orchestrator) [mid:orchestrator — ZH]
+  - release_id: cindy-2026-09-18-v0-1-86-github-391286126-c7931dcb
+    required_capabilities: [memory, remote-control, byok, permission-rules]
+    allowed_capabilities:
+      - agent-teams
+      - custom-agents
+      - mid-turn-steering
+      - usage-visibility
+      - reasoning-effort
+      - browser-use
+      - remote-hosts
+    forbidden_capabilities: []
+    key_changes:
+      - id: mobile-remote-desktop
+        match_any: ["手机远程桌面"]
+        expected_caps: [remote-control]
+        expected_levels: [notable, routine]
+        expected_kinds: [expansion]
+      - id: vertex-azure-endpoints
+        match_any: ["Vertex 与 Azure"]
+        expected_caps: [byok]
+        allowed_extra_caps: [usage-visibility]
+        expected_levels: [notable, routine]
+        expected_kinds: [expansion, fix]
+      - id: agent-path-auth
+        match_any: ["读写工作目录之外的文件"]
+        expected_caps: [permission-rules]
+        expected_levels: [notable, routine]
+        expected_kinds: [expansion, policy]
+
+  # 39: orca v1.4.291 (orchestrator) [recent:orchestrator — mega]
+  - release_id: orca-2026-12-05-v1-4-291-github-470083722-79667ce5
+    required_capabilities: [worktree-isolation, reasoning-effort, mid-turn-steering, remote-control, headless-sdk]
+    allowed_capabilities:
+      - multi-harness
+      - agent-teams
+      - subagents
+      - pr-automation
+      - custom-agents
+      - session-handoff
+      - browser-use
+      - usage-visibility
+      - remote-hosts
+      - chat-integration
+      - issue-tracker
+      - skills
+      - plugins
+      - scheduled-tasks
+      - mcp
+      - hooks
+      - byok
+      - permission-rules
+      - autonomy-modes
+      - diff-review-ui
+      - context-compaction
+      - session-resume
+      - parallel-sessions
+    forbidden_capabilities: [memory]
+    key_changes:
+      - id: smarter-agent-pickers
+        match_any: ["Smarter agent pickers", "effort is a slider", "slider for effort"]
+        expected_caps: [reasoning-effort]
+        allowed_extra_caps: [mid-turn-steering, multi-harness]
+        expected_levels: [notable]
+        expected_kinds: [expansion, launch]
+      - id: headless-chats-survive-restarts
+        match_any: ["Headless chats that outlive restarts", "orcad and orca serve"]
+        expected_caps: [headless-sdk]
+        allowed_extra_caps: [remote-hosts]
+        expected_levels: [notable]
+        expected_kinds: [expansion, fix]
+      - id: phone-improvements
+        match_any: ["Phone improvements", "Needs You on the app icon badge"]
+        expected_caps: [remote-control]
+        allowed_extra_caps: [browser-use]
+        expected_levels: [notable]
+        expected_kinds: [expansion]
+
+  # 40: chatgpt Tax Checkup (assistant) [recent:assistant]
+  - release_id: chatgpt-2026-12-03-tax-checkup-in-chatgpt-48a13f73
+    required_capabilities: []
+    allowed_capabilities: []
+    forbidden_capabilities: []
+    key_changes:
+      - id: tax-checkup
+        match_any: ["Tax Checkup"]
+        expected_caps: []
+        expected_levels: [major, notable]
+        expected_kinds: [launch]
+
+  # 41: gemini 2026-11-17 (assistant) [recent:assistant]
+  - release_id: gemini-2026-11-17-2026-11-17-077b1acb
+    required_capabilities: [scheduled-tasks, chat-integration]
+    allowed_capabilities: [browser-use, apps-connectors, voice]
+    forbidden_capabilities: []
+    key_changes:
+      - id: tasks-free
+        match_any: ["Tasks in Gemini is rolling out free", "Tasks in Gemini, now available free"]
+        expected_caps: [scheduled-tasks]
+        expected_levels: [major]
+        expected_kinds: [launch, pricing, expansion]
+      - id: text-gemini-sms
+        match_any: ["Google Messages or iMessage", "texting Gemini"]
+        expected_caps: [chat-integration]
+        allowed_extra_caps: [scheduled-tasks]
+        expected_levels: [major, notable]
+        expected_kinds: [launch, expansion]
+
+  # 42: gemini 2024-12-05 (assistant) [mid:assistant]
+  - release_id: gemini-2024-12-05-2024-12-05-c07ea28c
+    required_capabilities: [custom-agents]
+    allowed_capabilities: []
+    forbidden_capabilities: []
+    key_changes:
+      - id: chess-gem
+        match_any: ["Chess Gem", "Chess champ Gem"]
+        expected_caps: [custom-agents]
+        expected_levels: [notable, routine]
+        expected_kinds: [launch]
+
+  # 43: microsoft-365-copilot 2026-11-17 (assistant) [recent:assistant]
+  - release_id: microsoft-365-copilot-2026-11-17-2026-11-17-077b1acb
+    required_capabilities: [apps-connectors, custom-agents]
+    allowed_capabilities: [managed-settings, scheduled-tasks, voice]
+    forbidden_capabilities: []
+    key_changes:
+      - id: tableau-connector
+        match_any: ["Tableau"]
+        expected_caps: [apps-connectors]
+        expected_levels: [notable]
+        expected_kinds: [launch, expansion]
+      - id: confluence-cql
+        match_any: ["Confluence Cloud", "Confluence Query Language"]
+        expected_caps: [apps-connectors]
+        allowed_extra_caps: [managed-settings]
+        expected_levels: [notable]
+        expected_kinds: [expansion]
+      - id: custom-engine-agents-outlook
+        match_any: ["custom engine agents"]
+        expected_caps: [custom-agents]
+        allowed_extra_caps: [apps-connectors]
+        expected_levels: [notable]
+        expected_kinds: [expansion, launch]
+
+  # 44: microsoft-365-copilot 2026-06-16 (assistant) [mid:assistant]
+  - release_id: microsoft-365-copilot-2026-06-16-2026-06-16-4dd14eb5
+    required_capabilities: [apps-connectors, image-generation]
+    allowed_capabilities: []
+    forbidden_capabilities: []
+    key_changes:
+      - id: claude-in-m365
+        match_any: ["Anthropic's Claude"]
+        expected_caps: []
+        expected_levels: [major, notable]
+        expected_kinds: [launch, expansion]
+      - id: connect-15five
+        match_any: ["15Five"]
+        expected_caps: [apps-connectors]
+        expected_levels: [notable, routine]
+        expected_kinds: [launch, expansion]
+      - id: flux2-powerpoint
+        match_any: ["FLUX.2 Flex"]
+        expected_caps: [image-generation]
+        expected_levels: [notable]
+        expected_kinds: [launch, expansion]
+
+  # 45: codebuddy-code 2.145.0 (cli) [diverse:cli — ZH]
+  - release_id: codebuddy-code-2026-09-05-2-145-0-f9cac240
+    required_capabilities: [headless-sdk]
+    allowed_capabilities: [agent-teams, subagents, telemetry]
+    forbidden_capabilities: []
+    key_changes:
+      - id: a2a-stream-json-hybrid
+        match_any: ["出站 A2A 与 stream-json 混合模式", "--input-format stream-json"]
+        expected_caps: [headless-sdk]
+        allowed_extra_caps: [agent-teams, subagents]
+        expected_levels: [major, notable]
+        expected_kinds: [launch, expansion]
+
+  # 46: cindy v0.1.119 (orchestrator) [diverse:orchestrator — ZH]
+  - release_id: cindy-2026-10-28-v0-1-119-github-426224471-e0c0f94b
+    required_capabilities: [plugins, context-compaction, scheduled-tasks, browser-use, chat-integration, voice]
+    allowed_capabilities:
+      - byok
+      - usage-visibility
+      - remote-hosts
+      - agent-teams
+      - custom-agents
+      - remote-control
+    forbidden_capabilities: []
+    key_changes:
+      - id: plugin-publish-share
+        match_any: ["插件可以发布与分享", "提交审核"]
+        expected_caps: [plugins]
+        expected_levels: [major, notable]
+        expected_kinds: [launch, expansion]
+      - id: browser-auto-learn
+        match_any: ["浏览器自动化可按需学习"]
+        expected_caps: [browser-use]
+        expected_levels: [notable, routine]
+        expected_kinds: [expansion]
+      - id: im-channels-images
+        match_any: ["飞书、Telegram、Discord 和微信", "消息渠道发图"]
+        expected_caps: [chat-integration]
+        expected_levels: [notable, routine]
+        expected_kinds: [expansion]
+      - id: voice-mic-release
+        match_any: ["语音输入不再一直占着麦克风", "不会再自动打开麦克风"]
+        expected_caps: [voice]
+        expected_levels: [notable, routine]
+        expected_kinds: [fix, expansion]
+
+  # 47: qoder-cn 2026.1014.79711813 (ide) [diverse:ide — ZH]
+  - release_id: qoder-cn-2026-10-14-2026-1014-79711813-cdb81eb6
+    required_capabilities: [fast-mode, mid-turn-steering]
+    allowed_capabilities: []
+    forbidden_capabilities: [pr-automation]
+    expect_no_major: true
+    key_changes:
+      - id: fast-mode-rename
+        match_any: ["快速模式"]
+        expected_caps: [fast-mode]
+        expected_levels: [notable, routine]
+        expected_kinds: [expansion, launch]
+      - id: mid-turn-context-tags
+        match_any: ["追加的引导消息"]
+        expected_caps: [mid-turn-steering]
+        expected_levels: [notable, routine]
+        expected_kinds: [expansion]
+
+  # 48: gemini-cli v0.51.0 (cli) [diverse:cli]
+  - release_id: gemini-cli-2026-07-16-v0-51-0-github-355246324-d4295a9c
+    required_capabilities: [sandbox]
+    allowed_capabilities: [byok, permission-rules, ide-integration, memory, project-instructions]
+    forbidden_capabilities: []
+    expect_no_major: true
+    key_changes:
+      - id: macos-sandbox-gitconfig
+        match_any: ["~/.gitconfig", "macOS sandbox"]
+        expected_caps: [sandbox]
+        expected_levels: [notable, routine]
+        expected_kinds: [fix, policy]
+
+  # 49: windsurf v3.10.23 (ide) [diverse:ide]
+  - release_id: windsurf-2026-09-10-v3-10-23-4196ed90
+    required_capabilities: [remote-hosts, mcp, sandbox]
+    allowed_capabilities:
+      - headless-sdk
+      - multi-harness
+      - custom-commands
+      - custom-agents
+      - permission-rules
+      - managed-settings
+      - background-agents
+      - pr-automation
+      - hooks
+      - mid-turn-steering
+      - image-input
+      - usage-visibility
+      - parallel-sessions
+    forbidden_capabilities: [memory]
+    key_changes:
+      - id: remote-agent-hosts-ssh
+        match_any: ["Remote agent hosts", "connect to agents over SSH"]
+        expected_caps: [remote-hosts]
+        expected_levels: [major, notable]
+        expected_kinds: [launch, expansion]
+      - id: allowlist-domains-card
+        match_any: ["Allowlist N domains", "Network access requests"]
+        expected_caps: [sandbox]
+        allowed_extra_caps: [permission-rules, managed-settings, background-agents]
+        expected_levels: [notable]
+        expected_kinds: [expansion, policy, launch]
+
+  # 50: cline v3.70.0 (ide) [diverse:ide]
+  - release_id: cline-2026-03-04-v3-70-0-github-293184978-91bc11b0
+    required_capabilities: [hooks, usage-visibility, subagents]
+    allowed_capabilities: [context-compaction, byok, headless-sdk]
+    forbidden_capabilities: []
+    expect_no_major: true
+    key_changes:
+      - id: hook-payload-model
+        match_any: ["Hook payloads"]
+        expected_caps: [hooks]
+        expected_levels: [notable, routine]
+        expected_kinds: [expansion]
+      - id: realtime-token-cost
+        match_any: ["Token/cost updates"]
+        expected_caps: [usage-visibility]
+        expected_levels: [notable, routine]
+        expected_kinds: [expansion]
+      - id: subagent-compaction
+        match_any: ["subagent context compaction"]
+        expected_caps: [subagents]
+        allowed_extra_caps: [context-compaction]
+        expected_levels: [routine, notable]
+        expected_kinds: [fix, expansion]

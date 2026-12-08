@@ -1,376 +1,306 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-03T03:49:20+00:00",
+  "generatedAt": "2026-12-07T07:18:00Z",
   "title": "Design System: ChronoLog",
   "extensions": {
     "colorMeta": {
-      "archive-ochre": {
+      "ultramarine-ink": {
         "role": "primary",
-        "displayName": "Archive Ochre",
-        "canonical": "oklch(51.3% 0.102 72.8)",
+        "displayName": "Ultramarine Ink",
+        "canonical": "oklch(39.4% 0.145 266.8)",
         "tonalRamp": [
-          "#170600",
-          "#331b00",
-          "#523300",
-          "#7d5414",
-          "#a37739",
-          "#c49d6b",
-          "#e5c59c",
-          "#ffeaca"
+          "oklch(18% 0.075 266.8)",
+          "oklch(26% 0.115 266.8)",
+          "oklch(35% 0.140 266.8)",
+          "oklch(45% 0.145 266.8)",
+          "oklch(57% 0.130 266.8)",
+          "oklch(70% 0.095 266.8)",
+          "oklch(83% 0.055 266.8)",
+          "oklch(94% 0.020 266.8)"
         ]
       },
-      "archive-ochre-lamp": {
+      "ultramarine-wash": {
         "role": "primary",
-        "displayName": "Archive Ochre, Lamp-Lit (dark mode)",
-        "canonical": "oklch(72.5% 0.132 77.0)",
+        "displayName": "Ultramarine Wash",
+        "canonical": "oklch(93.4% 0.018 272.5)",
         "tonalRamp": [
-          "#190500",
-          "#361a00",
-          "#563100",
-          "#835200",
-          "#a97509",
-          "#c99c56",
-          "#e9c48d",
-          "#ffeabe"
+          "oklch(22% 0.030 272.5)",
+          "oklch(34% 0.035 272.5)",
+          "oklch(48% 0.035 272.5)",
+          "oklch(62% 0.032 272.5)",
+          "oklch(75% 0.028 272.5)",
+          "oklch(85% 0.024 272.5)",
+          "oklch(92% 0.018 272.5)",
+          "oklch(97% 0.008 272.5)"
         ]
       },
-      "ochre-wash": {
-        "role": "primary",
-        "displayName": "Ochre Wash"
-      },
-      "ochre-wash-lamp": {
-        "role": "primary",
-        "displayName": "Ochre Wash, Lamp-Lit (dark mode)"
-      },
-      "patina-teal": {
-        "role": "secondary",
-        "displayName": "Patina Teal",
-        "canonical": "oklch(50.6% 0.053 188.8)",
-        "tonalRamp": [
-          "#000f0d",
-          "#0c2725",
-          "#20413f",
-          "#3c6763",
-          "#5d8a86",
-          "#87adaa",
-          "#b3d2cf",
-          "#dcf5f2"
-        ]
-      },
-      "patina-teal-lamp": {
-        "role": "secondary",
-        "displayName": "Patina Teal, Lamp-Lit (dark mode)",
-        "canonical": "oklch(69.9% 0.058 187.2)",
-        "tonalRamp": [
-          "#000f0d",
-          "#092724",
-          "#1d423e",
-          "#386763",
-          "#5a8b86",
-          "#85aea9",
-          "#b1d3ce",
-          "#daf5f2"
-        ]
-      },
-      "reading-room-paper": {
+      "paper-ground": {
         "role": "neutral",
-        "displayName": "Reading-Room Paper",
-        "canonical": "oklch(97.6% 0.007 97.4)",
+        "displayName": "Paper Ground",
+        "canonical": "oklch(98.4% 0.004 106.4)",
         "tonalRamp": [
-          "#0b0b0a",
-          "#22221f",
-          "#3b3b38",
-          "#5e5e5a",
-          "#81807c",
-          "#a5a5a1",
-          "#cbcac7",
-          "#efeeec"
+          "oklch(20% 0.005 106.4)",
+          "oklch(34% 0.006 106.4)",
+          "oklch(48% 0.007 106.4)",
+          "oklch(62% 0.007 106.4)",
+          "oklch(76% 0.006 106.4)",
+          "oklch(87% 0.005 106.4)",
+          "oklch(94% 0.004 106.4)",
+          "oklch(98.4% 0.004 106.4)"
         ]
       },
-      "paper-rule": {
+      "paper-surface": {
         "role": "neutral",
-        "displayName": "Paper Rule",
-        "canonical": "oklch(89.1% 0.013 91.5)",
+        "displayName": "Paper Surface",
+        "canonical": "oklch(96.0% 0.008 100.5)",
         "tonalRamp": [
-          "#0c0b08",
-          "#23221d",
-          "#3c3a35",
-          "#605d56",
-          "#838078",
-          "#a7a49e",
-          "#cccac5",
-          "#f0eeea"
+          "oklch(20% 0.008 100.5)",
+          "oklch(34% 0.009 100.5)",
+          "oklch(48% 0.010 100.5)",
+          "oklch(62% 0.010 100.5)",
+          "oklch(75% 0.010 100.5)",
+          "oklch(86% 0.009 100.5)",
+          "oklch(93% 0.008 100.5)",
+          "oklch(97% 0.005 100.5)"
         ]
       },
-      "graphite": {
+      "ink-primary": {
         "role": "neutral",
-        "displayName": "Graphite",
-        "canonical": "oklch(52.4% 0.011 93.7)",
+        "displayName": "Ink Primary",
+        "canonical": "oklch(20.6% 0.008 285.8)",
         "tonalRamp": [
-          "#0c0b09",
-          "#23221e",
-          "#3c3a36",
-          "#5f5e57",
-          "#828079",
-          "#a6a59f",
-          "#cccac5",
-          "#efeeea"
+          "oklch(16% 0.008 285.8)",
+          "oklch(26% 0.009 285.8)",
+          "oklch(38% 0.009 285.8)",
+          "oklch(50% 0.008 285.8)",
+          "oklch(63% 0.007 285.8)",
+          "oklch(76% 0.006 285.8)",
+          "oklch(88% 0.004 285.8)",
+          "oklch(96% 0.002 285.8)"
         ]
       },
-      "night-graphite": {
+      "ink-secondary": {
         "role": "neutral",
-        "displayName": "Night Graphite (dark mode)"
-      },
-      "carbon-ink": {
-        "role": "neutral",
-        "displayName": "Carbon Ink",
-        "canonical": "oklch(32.1% 0.007 95.3)",
+        "displayName": "Ink Secondary",
+        "canonical": "oklch(42.8% 0.012 285.8)",
         "tonalRamp": [
-          "#0c0b0a",
-          "#22221f",
-          "#3b3a37",
-          "#5f5e5a",
-          "#81807c",
-          "#a5a5a1",
-          "#cbcac7",
-          "#efeeec"
+          "oklch(18% 0.010 285.8)",
+          "oklch(29% 0.012 285.8)",
+          "oklch(42% 0.012 285.8)",
+          "oklch(54% 0.011 285.8)",
+          "oklch(66% 0.010 285.8)",
+          "oklch(78% 0.008 285.8)",
+          "oklch(89% 0.005 285.8)",
+          "oklch(96% 0.003 285.8)"
         ]
       },
-      "heading-ink": {
+      "ink-muted": {
         "role": "neutral",
-        "displayName": "Heading Ink",
-        "canonical": "oklch(20.3% 0.006 106.9)",
+        "displayName": "Ink Muted",
+        "canonical": "oklch(49.5% 0.012 285.8)",
         "tonalRamp": [
-          "#0b0b0a",
-          "#222220",
-          "#3b3b38",
-          "#5e5e5a",
-          "#80807d",
-          "#a5a5a2",
-          "#cbcbc8",
-          "#eeeeec"
+          "oklch(19% 0.010 285.8)",
+          "oklch(31% 0.012 285.8)",
+          "oklch(44% 0.012 285.8)",
+          "oklch(56% 0.011 285.8)",
+          "oklch(68% 0.009 285.8)",
+          "oklch(79% 0.007 285.8)",
+          "oklch(89% 0.005 285.8)",
+          "oklch(96% 0.003 285.8)"
         ]
       },
-      "marginal-note": {
+      "hairline-rule": {
         "role": "neutral",
-        "displayName": "Marginal Note",
-        "canonical": "oklch(95.5% 0.067 93.6)",
+        "displayName": "Hairline Rule",
+        "canonical": "oklch(87.6% 0.009 100.2)",
         "tonalRamp": [
-          "#100b00",
-          "#282107",
-          "#433a1a",
-          "#695d33",
-          "#8d8054",
-          "#afa47f",
-          "#d4cbac",
-          "#f6efd6"
+          "oklch(22% 0.008 100.2)",
+          "oklch(35% 0.009 100.2)",
+          "oklch(49% 0.010 100.2)",
+          "oklch(63% 0.010 100.2)",
+          "oklch(76% 0.010 100.2)",
+          "oklch(86% 0.009 100.2)",
+          "oklch(93% 0.006 100.2)",
+          "oklch(97% 0.003 100.2)"
         ]
       },
-      "marginal-note-lamp": {
+      "cell-muted": {
         "role": "neutral",
-        "displayName": "Marginal Note, Lamp-Lit (dark mode)"
-      },
-      "product-chatgpt": {
-        "role": "reserved",
-        "displayName": "ChatGPT Teal (reserved)"
-      },
-      "product-claude-code": {
-        "role": "reserved",
-        "displayName": "Claude Code Amber (reserved)"
-      },
-      "product-cursor": {
-        "role": "reserved",
-        "displayName": "Cursor Slate (reserved)"
+        "displayName": "Cell Muted",
+        "canonical": "oklch(77.4% 0.010 100.5)",
+        "tonalRamp": [
+          "oklch(22% 0.008 100.5)",
+          "oklch(35% 0.009 100.5)",
+          "oklch(49% 0.010 100.5)",
+          "oklch(63% 0.010 100.5)",
+          "oklch(76% 0.010 100.5)",
+          "oklch(86% 0.008 100.5)",
+          "oklch(93% 0.006 100.5)",
+          "oklch(97% 0.003 100.5)"
+        ]
       }
     },
     "typographyMeta": {
       "display": {
-        "displayName": "Display",
-        "purpose": "The page's own H1: theme, product or card title."
+        "displayName": "Display (Songti)",
+        "purpose": "Weekly issue headlines and primary page titles."
       },
       "headline": {
-        "displayName": "Headline",
-        "purpose": "Page sections such as Latest changes, Research summary, Key moments, Timeline."
+        "displayName": "Section Headline (Songti)",
+        "purpose": "Major section titles such as 本周要点 and 核心层能力."
       },
       "title": {
-        "displayName": "Title",
-        "purpose": "Sub-groups within a section, such as a product under Latest changes."
+        "displayName": "Item Title (Sans)",
+        "purpose": "Factual change item titles paired with citation superscripts."
+      },
+      "editorial": {
+        "displayName": "Editorial Commentary (Kaiti)",
+        "purpose": "Signed personal commentary strictly quarantined from facts."
       },
       "body": {
-        "displayName": "Body",
-        "purpose": "Cited paragraphs, dated lists and table cells."
+        "displayName": "Body Copy (Sans)",
+        "purpose": "Main reading column prose within a 620px measure."
+      },
+      "sidenote": {
+        "displayName": "Verbatim Sidenote (Latin Serif)",
+        "purpose": "Right-hand verbatim official changelog excerpts and source links."
       },
       "label": {
-        "displayName": "Label",
-        "purpose": "Site tagline and quiet metadata, in Graphite."
-      },
-      "wordmark": {
-        "displayName": "Wordmark",
-        "purpose": "\"ChronoLog\" in Archive Ochre at the top of the left rail; the home link."
-      },
-      "mono": {
-        "displayName": "Mono",
-        "purpose": "Code, flags and environment variables quoted from changelogs."
+        "displayName": "Tabular Label & Code (Mono)",
+        "purpose": "Dates, matrix month cells, running headers, and inline code."
       }
     },
-    "shadows": [],
+    "shadows": [
+      {
+        "name": "none",
+        "value": "none",
+        "purpose": "ChronoLog is flat by default; hierarchy relies on ink rules and paper tonal washes."
+      }
+    ],
     "motion": [
       {
-        "name": "link-color",
-        "value": "color 0.2s ease",
-        "purpose": "The only motion: link color shifts from Archive Ochre to Patina Teal on hover."
+        "name": "state-fast",
+        "value": "120ms ease",
+        "purpose": "Instantaneous hover/focus color and border feedback on links and filter buttons."
       }
     ],
     "breakpoints": [
       {
         "name": "mobile",
-        "value": "800px",
-        "purpose": "Below this, a single column; rails collapse."
+        "value": "640px"
       },
       {
-        "name": "desktop",
-        "value": "1200px",
-        "purpose": "At and above this, the three-column grid with both rails."
+        "name": "tablet",
+        "value": "1120px"
+      },
+      {
+        "name": "container-max",
+        "value": "1180px"
       }
     ]
   },
   "components": [
     {
-      "name": "Internal Link",
-      "kind": "custom",
-      "refersTo": "link-internal",
-      "description": "A filed reference to another vault page: ochre text on an ochre wash; teal on hover.",
-      "html": "<p class=\"ds-body\">2026-10-26 · Model Support: <a class=\"ds-link-internal\" href=\"#\">GPT-6.1 Terra</a></p>",
-      "css": ".ds-body { font-family: Inter, system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 1rem; line-height: 1.6; color: var(--darkgray, #34332f); margin: 0; } .ds-link-internal { color: var(--secondary, #8a5c12); font-weight: 600; text-decoration: none; background-color: var(--highlight, rgba(155, 106, 25, 0.15)); padding: 0 0.1rem; border-radius: 5px; transition: color 0.2s ease; } .ds-link-internal:hover { color: var(--tertiary, #3f6f6b); } .ds-link-internal:focus-visible { outline: 2px solid var(--tertiary, #3f6f6b); outline-offset: 2px; }"
-    },
-    {
-      "name": "External Source Link",
-      "kind": "custom",
-      "refersTo": "link-external",
-      "description": "A link to the official source: bare ochre text with an outbound glyph.",
-      "html": "<p class=\"ds-body\">Cursor's <a class=\"ds-link-external\" href=\"#\">2025-05-15 release<svg aria-hidden=\"true\" width=\"10\" height=\"10\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" style=\"margin-left:2px;vertical-align:baseline\"><path d=\"M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6\"/><path d=\"M15 3h6v6\"/><path d=\"M10 14 21 3\"/></svg></a> introduces Background Agent.</p>",
-      "css": ".ds-body { font-family: Inter, system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 1rem; line-height: 1.6; color: var(--darkgray, #34332f); margin: 0; } .ds-link-external { color: var(--secondary, #8a5c12); font-weight: 600; text-decoration: none; transition: color 0.2s ease; } .ds-link-external:hover { color: var(--tertiary, #3f6f6b); } .ds-link-external:focus-visible { outline: 2px solid var(--tertiary, #3f6f6b); outline-offset: 2px; border-radius: 2px; }"
-    },
-    {
-      "name": "Tag Pill",
-      "kind": "chip",
-      "refersTo": "tag-pill",
-      "description": "Taxonomy tag above the page title, as an internal-link pill with a leading #.",
-      "html": "<span class=\"ds-tags\"><a class=\"ds-tag\" href=\"#\">theme</a><a class=\"ds-tag\" href=\"#\">moc</a></span>",
-      "css": ".ds-tags { display: inline-flex; gap: 0.5rem; font-family: Inter, system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; } .ds-tag { color: var(--secondary, #8a5c12); font-weight: 600; text-decoration: none; background-color: var(--highlight, rgba(155, 106, 25, 0.15)); padding: 0 0.4rem; border-radius: 5px; transition: color 0.2s ease; } .ds-tag::before { content: '#'; } .ds-tag:hover { color: var(--tertiary, #3f6f6b); } .ds-tag:focus-visible { outline: 2px solid var(--tertiary, #3f6f6b); outline-offset: 2px; }"
-    },
-    {
-      "name": "Search Field",
-      "kind": "input",
-      "refersTo": "search-field",
-      "description": "The left-rail search trigger: paper field, hairline border, magnifier and placeholder.",
-      "html": "<button class=\"ds-search\" type=\"button\"><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"m20 20-3.5-3.5\"/></svg><span>Search</span></button>",
-      "css": ".ds-search { display: flex; align-items: center; gap: 0.5rem; width: 224px; height: 2rem; padding: 0 0.5rem; font-family: Inter, system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 1rem; color: var(--darkgray, #34332f); background: var(--light, #f8f7f2); border: 1px solid var(--lightgray, #dedbd2); border-radius: 4px; cursor: pointer; text-align: left; transition: border-color 0.2s ease; } .ds-search span { opacity: 0.8; } .ds-search:hover { border-color: var(--gray, #6c6a63); } .ds-search:focus-visible { outline: 2px solid var(--tertiary, #3f6f6b); outline-offset: 2px; }"
-    },
-    {
-      "name": "Evidence Quote",
-      "kind": "custom",
-      "refersTo": "evidence-quote",
-      "description": "The official source text on a Change Card, ruled in ochre and ending with its source link.",
-      "html": "<blockquote class=\"ds-quote\"><p>The Agent SDK is generally available today. Read the docs and get started.</p><p>Source: <a href=\"#\">https://cursor.com/changelog/agent-sdk</a></p></blockquote>",
-      "css": ".ds-quote { margin: 1rem 0; padding-left: 1rem; border-left: 3px solid var(--secondary, #8a5c12); font-family: Inter, system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 1rem; line-height: 1.6; color: var(--darkgray, #34332f); } .ds-quote p { margin: 0 0 1rem; } .ds-quote p:last-child { margin: 0; } .ds-quote a { color: var(--secondary, #8a5c12); font-weight: 600; text-decoration: none; transition: color 0.2s ease; } .ds-quote a:hover { color: var(--tertiary, #3f6f6b); }"
-    },
-    {
-      "name": "Key Moments Table",
-      "kind": "custom",
-      "refersTo": "table-cell",
-      "description": "Quarters × products, newest first, led by a First in archive row; an empty cell is · (no moment) or not archived (before the archive).",
-      "html": "<table class=\"ds-moments\"><thead><tr><th>Quarter</th><th>Claude Code</th><th>Cursor</th></tr></thead><tbody><tr><td><strong>First in archive</strong></td><td><time>2026-01-09</time> <a href=\"#\">Added agent_type to SessionStart</a></td><td><time>2023-07-06</time> <a href=\"#\">Agents, new docs</a></td></tr><tr><td>2026 Q1</td><td class=\"ds-empty\">·</td><td><time>2026-01-22</time> <a href=\"#\">Subagents</a></td></tr><tr><td>2025 Q4</td><td>archive begins <time>2025-12-19</time></td><td><time>2025-10-29</time> <a href=\"#\">Multi-Agents</a></td></tr><tr><td>2023 Q4 → 2024 Q4</td><td><span class=\"ds-not-archived\">not archived</span></td><td class=\"ds-empty\">·</td></tr></tbody></table>",
-      "css": ".ds-moments { border-collapse: collapse; font-family: Inter, system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 1rem; color: var(--darkgray, #34332f); } .ds-moments th { text-align: left; font-weight: 700; padding: 0.4rem 0.7rem; border-bottom: 2px solid var(--gray, #6c6a63); color: var(--dark, #171714); } .ds-moments td { padding: 0.2rem 0.7rem; line-height: 1.5; vertical-align: top; padding-top: 0.45rem; padding-bottom: 0.45rem; border-bottom: 1px solid var(--lightgray, #dedbd2); vertical-align: middle; } .ds-moments tr:last-child td { border-bottom: none; } .ds-moments time { white-space: nowrap; } .ds-moments td:first-child { white-space: nowrap; } .ds-moments .ds-not-archived { color: var(--gray, #6c6a63); } .ds-moments a { color: var(--secondary, #8a5c12); font-weight: 600; text-decoration: none; background: var(--highlight, rgba(155, 106, 25, 0.15)); padding: 0 0.1rem; border-radius: 5px; transition: color 0.2s ease; } .ds-moments a:hover { color: var(--tertiary, #3f6f6b); }"
-    },
-    {
-      "name": "Cadence Bars",
-      "kind": "custom",
-      "description": "Monthly release cadence drawn with block characters in running text.",
-      "html": "<ul class=\"ds-cadence\"><li>2026-03 <span>█████████████████</span> 17</li><li>2026-04 <span>██████████</span> 10</li><li>2026-05 <span>██████████</span> 10</li><li>2026-06 <span>████████████████</span> 16</li></ul>",
-      "css": ".ds-cadence { font-family: Inter, system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 1rem; line-height: 1.6; color: var(--darkgray, #34332f); padding-left: 1.4rem; margin: 0; } .ds-cadence span { letter-spacing: -0.05em; color: var(--darkgray, #34332f); }"
-    },
-    {
-      "name": "Site Title",
+      "name": "Masthead Navigation",
       "kind": "nav",
-      "refersTo": "wordmark",
-      "description": "Ochre wordmark (home link) over the Graphite one-line tagline, top of the left rail.",
-      "html": "<div class=\"ds-site-title\"><a class=\"ds-wordmark\" href=\"#\">ChronoLog</a><p class=\"ds-tagline\">Tracked changes in ChatGPT, Claude Code and Cursor</p></div>",
-      "css": ".ds-site-title { display: flex; flex-direction: column; gap: 0.25rem; max-width: 256px; font-family: Inter, system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; } .ds-wordmark { font-size: 1.75rem; font-weight: 700; color: var(--secondary, #8a5c12); text-decoration: none; transition: color 0.2s ease; } .ds-wordmark:hover { color: var(--tertiary, #3f6f6b); } .ds-wordmark:focus-visible { outline: 2px solid var(--tertiary, #3f6f6b); outline-offset: 2px; } .ds-tagline { margin: 0; font-size: 0.85rem; line-height: 1.35; color: var(--gray, #6c6a63); }"
+      "description": "Double-ruled editorial masthead with Latin serif wordmark and four top-level links.",
+      "html": "<header class=\"ds-mast\"><div class=\"ds-mast-row\"><a class=\"ds-wordmark\" href=\"#\">ChronoLog <span>AI 编程工具与助手的能力变化</span></a><nav class=\"ds-nav\" aria-label=\"主导航\"><a href=\"#\" aria-current=\"page\">周报</a><a href=\"#\">能力</a><a href=\"#\">产品</a><a href=\"#\">方法论</a></nav></div><div class=\"ds-run\"><span>第 1 期　2026-11-30 — 12-06</span><span>2026-12-07 出版</span></div></header>",
+      "css": ".ds-mast { background: #fafaf7; color: #17171b; padding: 16px 20px 8px; font-family: 'PingFang SC', 'Noto Sans SC', system-ui, sans-serif; } .ds-mast-row { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; } .ds-wordmark { font: 600 24px/1 'Iowan Old Style', Charter, Georgia, serif; color: #17171b; text-decoration: none; display: inline-flex; align-items: baseline; gap: 12px; } .ds-wordmark:hover { color: #2a3d9a; } .ds-wordmark span { font: 400 13.5px/1.3 'PingFang SC', system-ui, sans-serif; color: #62626a; } .ds-nav { display: flex; gap: 22px; font-size: 15px; } .ds-nav a { color: #4f4f57; text-decoration: none; } .ds-nav a:hover { color: #2a3d9a; text-decoration: underline; text-underline-offset: 4px; } .ds-nav a:focus-visible { outline: 2px solid #2a3d9a; outline-offset: 2px; border-radius: 2px; } .ds-nav a[aria-current='page'] { color: #17171b; font-weight: 600; text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 2px; } .ds-run { margin-top: 14px; border-top: 2px solid #17171b; border-bottom: 1px solid #17171b; padding: 6px 0; display: flex; justify-content: space-between; font-size: 13px; color: #4f4f57; font-variant-numeric: tabular-nums; }"
     },
     {
-      "name": "Disclosure",
-      "kind": "custom",
-      "description": "Native <details> fold for timeline years and product archives: ruled list, Heading Ink summary, ochre CSS chevron.",
-      "html": "<div class=\"ds-folds\"><details class=\"ds-disclosure\" open><summary>2026 · 218 entries (ChatGPT 3 · Claude Code 126 · Cursor 89)</summary><p class=\"ds-month\">2026-10</p><ul><li>2026-10-20 · <strong>Cursor</strong> · <a href=\"#\">Agent SDK</a> · Launch</li></ul></details><details class=\"ds-disclosure\"><summary>2025 · 52 entries (ChatGPT 2 · Cursor 50)</summary><p>…</p></details></div>",
-      "css": ".ds-folds { font-family: Inter, system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: var(--darkgray, #34332f); max-width: 640px; } .ds-disclosure { border-top: 1px solid var(--lightgray, #dedbd2); } .ds-disclosure:last-child { border-bottom: 1px solid var(--lightgray, #dedbd2); } .ds-disclosure > summary { display: flex; align-items: center; gap: 0.75rem; padding: 0.65rem 0; list-style: none; cursor: pointer; font-weight: 600; color: var(--dark, #171714); } .ds-disclosure > summary::-webkit-details-marker { display: none; } .ds-disclosure > summary::before { content: ''; flex: none; width: 0.45rem; height: 0.45rem; margin-left: 0.15rem; border-right: 2px solid var(--secondary, #8a5c12); border-bottom: 2px solid var(--secondary, #8a5c12); transform: rotate(-45deg); transition: transform 0.2s ease, border-color 0.2s ease; } .ds-disclosure[open] > summary::before { transform: translateY(-0.15rem) rotate(45deg); } .ds-disclosure > summary:hover::before { border-color: var(--tertiary, #3f6f6b); } .ds-disclosure > summary:focus-visible { outline: 2px solid var(--tertiary, #3f6f6b); outline-offset: 2px; border-radius: 2px; } .ds-month { font-weight: 600; color: var(--dark, #171714); margin: 0.25rem 0; } .ds-disclosure ul { margin: 0 0 1rem; line-height: 1.6; } .ds-disclosure a { color: var(--secondary, #8a5c12); font-weight: 600; text-decoration: none; background: rgba(155,106,25,0.15); padding: 0 0.1rem; border-radius: 5px; }"
+      "name": "Matrix Form Filter Buttons",
+      "kind": "button",
+      "refersTo": "filter-button",
+      "description": "Restrained outline toggles filtering product columns by form factor on /capabilities.",
+      "html": "<div class=\"ds-filter-bar\" role=\"group\" aria-label=\"按产品形态筛选\"><button class=\"ds-fbtn ds-fbtn-active\" type=\"button\">全部形态（22）</button><button class=\"ds-fbtn\" type=\"button\">CLI Agent（7）</button><button class=\"ds-fbtn\" type=\"button\">编排层（3）</button></div>",
+      "css": ".ds-filter-bar { display: flex; flex-wrap: wrap; gap: 8px; background: #fafaf7; padding: 12px; } .ds-fbtn { font: 400 13px/1.4 'PingFang SC', 'Noto Sans SC', system-ui, sans-serif; background: #fafaf7; color: #4f4f57; border: 1px solid #d9d8d1; border-radius: 4px; padding: 5px 12px; cursor: pointer; transition: border-color 120ms ease, color 120ms ease, background 120ms ease; } .ds-fbtn:hover { border-color: #17171b; color: #17171b; } .ds-fbtn:focus-visible { outline: 2px solid #2a3d9a; outline-offset: 2px; } .ds-fbtn-active { background: #17171b; color: #fafaf7; border-color: #17171b; font-weight: 500; } .ds-fbtn-active:hover { color: #fafaf7; }"
     },
     {
-      "name": "Timeline Filter",
+      "name": "Fact Item & Verbatim Sidenote",
       "kind": "custom",
-      "description": "Native radio group above a theme timeline; the chosen product in Heading Ink at 600.",
-      "html": "<fieldset class=\"ds-filter\"><legend>Show</legend><label><input type=\"radio\" name=\"ds-tl\" checked> All</label><label><input type=\"radio\" name=\"ds-tl\"> ChatGPT</label><label><input type=\"radio\" name=\"ds-tl\"> Claude Code</label><label><input type=\"radio\" name=\"ds-tl\"> Cursor</label></fieldset>",
-      "css": ".ds-filter { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 1.25rem; margin: 0; padding: 0; border: 0; font-family: Inter, system-ui, sans-serif; } .ds-filter legend { float: left; padding: 0; margin-right: 0.25rem; color: var(--gray, #6c6a63); } .ds-filter label { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 2rem; cursor: pointer; color: var(--darkgray, #34332f); } .ds-filter label:has(input:checked) { color: var(--dark, #171714); font-weight: 600; } .ds-filter input { margin: 0; accent-color: var(--dark, #171714); } .ds-filter input:focus-visible { outline: 2px solid var(--tertiary, #3f6f6b); outline-offset: 2px; }"
+      "description": "Core factual change row pairing a structured summary on the left with a verbatim official quote on the right.",
+      "html": "<article class=\"ds-item\"><div><h3 class=\"ds-item-h\"><a href=\"#\">Kimi Code 新增 Git worktree 隔离会话支持</a><sup>1</sup></h3><div class=\"ds-meta\"><span class=\"ds-prod\"><b class=\"ds-bar\" style=\"background:#6b7f2a\"></b>Kimi Code</span><span>2026-12-03</span><span>Worktree isolation</span><span class=\"ds-major\">值得关注</span></div><p class=\"ds-note\">CLI 形态又一家补齐原生 worktree 隔离，可通过 <code>kimi -w</code> 直接在独立分支启动会话。</p></div><div class=\"ds-side\"><span class=\"ds-sn\">1</span><q>Add Git worktree support: run `kimi -w` to start a session in an isolated worktree.</q><div class=\"ds-src\"><a href=\"#\">Kimi Code 2.9.0 <svg width=\"11\" height=\"11\" viewBox=\"0 0 12 12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\"><path d=\"M4.5 2.5h5v5M9.5 2.5 3 9\"/></svg></a><a href=\"#\">归档锚点</a></div></div></article>",
+      "css": ".ds-item { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(200px, 1fr); column-gap: 32px; padding: 14px 16px; border-top: 1px solid #d9d8d1; border-bottom: 1px solid #d9d8d1; background: #fafaf7; color: #17171b; font-family: 'PingFang SC', 'Noto Sans SC', system-ui, sans-serif; } .ds-item-h { font-size: 17px; font-weight: 600; line-height: 1.45; margin: 0 0 6px; } .ds-item-h a { color: #17171b; text-decoration: none; } .ds-item-h a:hover { color: #2a3d9a; text-decoration: underline; } .ds-item-h sup { font: 600 12px/0 'Iowan Old Style', Georgia, serif; color: #2a3d9a; margin-left: 3px; } .ds-meta { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 13px; color: #62626a; font-variant-numeric: tabular-nums; } .ds-prod { color: #17171b; font-weight: 600; display: inline-flex; align-items: center; } .ds-bar { display: inline-block; width: 14px; height: 5px; border-radius: 3px; margin-right: 6px; } .ds-note { margin: 6px 0 0; font-size: 15px; line-height: 1.7; color: #4f4f57; } .ds-note code { font-family: ui-monospace, Menlo, monospace; font-size: 0.88em; background: #f3f2ec; padding: 1px 5px; border-radius: 3px; } .ds-side { font: 14px/1.55 'Iowan Old Style', Charter, Georgia, serif; color: #4f4f57; } .ds-sn { font-weight: 600; color: #2a3d9a; margin-right: 4px; } .ds-src { display: flex; gap: 10px; margin-top: 6px; font: 12.5px/1.4 'PingFang SC', system-ui, sans-serif; } .ds-src a { color: #2a3d9a; text-decoration: none; display: inline-flex; align-items: center; gap: 3px; } .ds-src a:hover { text-decoration: underline; }"
+    },
+    {
+      "name": "Signed Kaiti Editorial Box",
+      "kind": "card",
+      "refersTo": "editorial-box",
+      "description": "Double-ruled commentary container in Kaiti serif separating personal opinion from factual logs.",
+      "html": "<aside class=\"ds-ed\"><header class=\"ds-ed-hd\"><h2>编者按</h2><span>个人观点，不属于事实记录</span></header><h3>当隔离工作区变成标配，竞争开始转向编排与治理</h3><p>Kimi Code 本周补齐 <code>kimi -w</code> 之后，单机并行改动防冲突基本成为编程 Agent 的默认底盘。</p><p class=\"ds-sign\">—— 王硕</p></aside>",
+      "css": ".ds-ed { background: #fafaf7; color: #17171b; border-top: 2px solid #17171b; border-bottom: 1px solid #17171b; padding: 16px 4px 18px; max-width: 620px; } .ds-ed-hd { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px; font-family: 'PingFang SC', system-ui, sans-serif; } .ds-ed-hd h2 { font-size: 15px; font-weight: 700; letter-spacing: 0.08em; margin: 0; } .ds-ed-hd span { font-size: 12.5px; color: #62626a; } .ds-ed h3 { font: 700 21px/1.45 'Kaiti SC', STKaiti, 'LXGW WenKai', KaiTi, serif; margin: 4px 0 8px; } .ds-ed p { font: 400 18px/1.9 'Kaiti SC', STKaiti, 'LXGW WenKai', KaiTi, serif; margin: 0 0 10px; color: #232327; } .ds-ed code { font-family: ui-monospace, Menlo, monospace; font-size: 0.84em; background: #f3f2ec; padding: 1px 5px; border-radius: 3px; } .ds-ed .ds-sign { font-size: 14px; color: #4f4f57; text-align: right; margin: 0; }"
+    },
+    {
+      "name": "Matrix First-Appearance Badges",
+      "kind": "chip",
+      "refersTo": "matrix-badge-first",
+      "description": "Earliest-in-row month badges filled with product line color and WCAG AA auto-contrast ink.",
+      "html": "<div class=\"ds-badges\"><a class=\"ds-cfirst\" style=\"background:#2d2d2d;color:#ffffff\" href=\"#\">2025-10</a><a class=\"ds-cfirst\" style=\"background:#d9622b;color:#17171b\" href=\"#\">2026-02</a><a class=\"ds-cfirst\" style=\"background:#2f6fdb;color:#ffffff\" href=\"#\">2025-08</a><a class=\"ds-cpre\" href=\"#\">覆盖前</a><span class=\"ds-cnone\">—</span></div>",
+      "css": ".ds-badges { display: flex; align-items: center; gap: 14px; background: #fafaf7; padding: 12px; font-family: 'PingFang SC', system-ui, sans-serif; font-variant-numeric: tabular-nums; } .ds-cfirst { display: inline-block; font-size: 12.5px; font-weight: 600; line-height: 1.3; padding: 2px 6px; border-radius: 2px; text-decoration: none; transition: opacity 120ms ease; } .ds-cfirst:hover { opacity: 0.86; } .ds-cfirst:focus-visible { outline: 2px solid #2a3d9a; outline-offset: 2px; } .ds-cpre { font-size: 12px; color: #62626a; text-decoration: none; } .ds-cpre:hover { color: #2a3d9a; text-decoration: underline; } .ds-cnone { color: #b8b7af; font-size: 13px; }"
+    },
+    {
+      "name": "Diffusion Chart Row",
+      "kind": "custom",
+      "description": "Inline SVG horizontal timeline marking first official announcement dates with product line colors.",
+      "html": "<div class=\"ds-chart\"><svg viewBox=\"0 0 640 84\" width=\"100%\" role=\"img\" aria-label=\"能力扩散示例\"><line x1=\"140\" x2=\"620\" y1=\"24\" y2=\"24\" stroke=\"#ebeae4\" stroke-width=\"1\"/><text x=\"0\" y=\"28\" font-size=\"13\" font-weight=\"500\" fill=\"#17171b\" font-family=\"PingFang SC, sans-serif\">Cursor</text><line x1=\"240\" x2=\"600\" y1=\"24\" y2=\"24\" stroke=\"#2d2d2d\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><circle cx=\"240\" cy=\"24\" r=\"4.5\" fill=\"#fafaf7\" stroke=\"#2d2d2d\" stroke-width=\"2.2\"/><text x=\"230\" y=\"28\" font-size=\"11.5\" fill=\"#4f4f57\" text-anchor=\"end\" font-family=\"ui-monospace, monospace\">2025-10-29</text><line x1=\"140\" x2=\"620\" y1=\"56\" y2=\"56\" stroke=\"#ebeae4\" stroke-width=\"1\"/><text x=\"0\" y=\"60\" font-size=\"13\" font-weight=\"500\" fill=\"#17171b\" font-family=\"PingFang SC, sans-serif\">Claude Code</text><line x1=\"360\" x2=\"600\" y1=\"56\" y2=\"56\" stroke=\"#d9622b\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><circle cx=\"360\" cy=\"56\" r=\"4.5\" fill=\"#fafaf7\" stroke=\"#d9622b\" stroke-width=\"2.2\"/><text x=\"350\" y=\"60\" font-size=\"11.5\" fill=\"#4f4f57\" text-anchor=\"end\" font-family=\"ui-monospace, monospace\">2026-02-20</text></svg></div>",
+      "css": ".ds-chart { background: #fafaf7; padding: 12px 16px; border-top: 1px solid #d9d8d1; border-bottom: 1px solid #d9d8d1; }"
     }
   ],
   "narrative": {
-    "northStar": "The Reading-Room Archive",
-    "overview": "ChronoLog looks like a working archive in a quiet reading room: warm paper, near-black ink, and a single ochre tone that marks every citable thing. Nothing on the page competes with the record. The reader walks the stacks (Products, Themes, Archive in the left rail), pulls a file (a theme, a product, a card), and finds every claim stamped with a date and a path back to its official source. The calm is deliberate: the reader is weighing evidence, and the interface should feel like a catalogue, not a feed.\n\nThe system is Quartz's three-column reading layout, re-inked. Structure comes from typography and hairline rules, not from boxes or shadows. Density is that of a research document: plain lists of dated entries joined by middle dots, compact tables, and long cited paragraphs at a comfortable 1.6 line height. Color is scarce and functional. Ochre means \"this goes somewhere\", teal means \"you are pointing at it\", and everything else is ink on paper. Dark mode is the same room after hours: carbon paper, lamp-lit ochre, nothing new added.\n\nData visualization stays typographic. Cadence is drawn with block characters (█) in running text, timelines are tables of quarters × products, and an empty cell says why it is empty: a quiet middle dot, or `not archived`. This keeps the archive readable in Obsidian, in RSS and on the web alike.",
+    "northStar": "The Editorial Chronicle",
+    "overview": "ChronoLog is an archival research journal tracking how AI coding tools and general assistants evolve week by week. Its visual language draws from Chinese academic monographs and classic editorial broadsheets: warm rag-paper ground, crisp ink typography, three-line scholarly tables, paired right-hand verbatim sidenotes, and strict typographic separation between verifiable facts and signed editorial commentary.\n\nThe reading surface stays intentionally monochrome and calm so dense technical evidence—22 products, 60 capabilities, and 3,900+ official releases—reads with poise rather than dashboard noise. Chromatic product line colors appear only as functional indexing markers inside diffusion charts, matrix column headers, earliest-announcement badges, and tiny product indicators. We explicitly reject dark-mode SaaS glow, card-grid dashboards, marketing hero banners, and decorative animations.",
     "keyCharacteristics": [
-      "Warm off-white paper and warm near-black ink; one ochre accent, one teal hover.",
-      "Flat surfaces; hierarchy from type size, weight and hairline rules only.",
-      "Every citable reference is ochre: internal links sit on a soft ochre wash, external links are bare ochre text with an outbound glyph.",
-      "ISO dates (`YYYY-MM-DD`) and middle-dot (·) separators are a visual signature as much as a writing rule.",
-      "Charts are made of type: block-character bars, quarter-by-product tables."
+      "Warm off-white paper canvas with ink-driven hierarchy and zero decorative drop shadows.",
+      "Strict typographic boundary between fact (Heiti body + Latin serif verbatim sidenotes) and signed editorial commentary (Kaiti serif framed by double rules).",
+      "Single ultramarine accent reserved exclusively for hyperlinks, citation superscripts, focus rings, and selection highlights.",
+      "Product line colors confined to data visualization and identity markers, automatically paired with WCAG AA contrast ink.",
+      "Zero-client-JS reading pages with tabular numerals across all dates and matrix cells."
     ],
     "rules": [
       {
-        "name": "The Ochre-Means-Citable Rule",
-        "body": "Archive Ochre is spent only on things a reader can follow: links, tags, breadcrumbs, the source rule of an evidence quote, the wordmark. Never use it for decoration, emphasis or status.",
+        "name": "The Monochrome Body Rule",
+        "body": "Prose, navigation, and structural chrome remain strictly ink-on-paper plus ultramarine links. Never tint page backgrounds, section headers, or editorial commentary boxes with product colors.",
         "section": "colors"
       },
       {
-        "name": "The Teal-Under-the-Pointer Rule",
-        "body": "Patina Teal appears only as a response to the reader (hover, keyboard focus, selection). A surface that shows teal at rest is wrong.",
+        "name": "The Line-Color Containment Rule",
+        "body": "The 22 unique product line colors defined in data/products.yaml appear only in four places: the 14px × 5px product bar beside product names, matrix column header bars, earliest-announcement matrix badges, and SVG diffusion chart lines/nodes.",
         "section": "colors"
       },
       {
-        "name": "The One-Room Rule",
-        "body": "Every color in use comes from this palette. Stock Quartz colors do not ship: the cyan `info` callout that once framed the theme timeline year groups was replaced with palette disclosures (2026-10-31), and any new Quartz component is re-inked before it appears.",
+        "name": "The Guaranteed Badge Contrast Rule",
+        "body": "Every earliest-announcement matrix badge computes foreground ink dynamically (badgeColors) and darkens mid-tone fills slightly when required so text contrast stays >= 4.5:1 across all 22 product colors.",
         "section": "colors"
       },
       {
-        "name": "The Weight-Not-Color Rule",
-        "body": "Hierarchy is set by size and weight in ink colors. Headings never take the accent; the accent is reserved for links.",
+        "name": "The Kaiti Quarantine Rule",
+        "body": "Kaiti is reserved exclusively for signed editorial commentary bearing the disclaimer \"个人观点，不属于事实记录\". Never use Kaiti for factual summaries, quotes, or UI chrome.",
         "section": "typography"
       },
       {
-        "name": "The ISO-Date Rule",
-        "body": "Dates in content render as `YYYY-MM-DD` in the body face, set in running text at body size, never as badges.",
+        "name": "The Tabular Date Rule",
+        "body": "Every date, month cell (YYYY-MM), issue number, and version metadata row uses tabular numerals (font-variant-numeric: tabular-nums) so vertical columns align cleanly without jitter.",
         "section": "typography"
       },
       {
-        "name": "The Flat-Paper Rule",
-        "body": "Surfaces do not lift. If something needs separating, use a hairline rule or a change of tone, never a shadow or a card container.",
+        "name": "The No-Shadow Rule",
+        "body": "Never add box-shadow elevation to cards, containers, editorial boxes, or navigation bars. Structural separation comes from hairline rules (1px solid), double top-and-bottom rules (2px / 1px), and surface tint shifts.",
         "section": "elevation"
       }
     ],
     "dos": [
-      "**Do** keep Archive Ochre for followable things only (links, tags, breadcrumbs, source rules, wordmark); see The Ochre-Means-Citable Rule.",
-      "**Do** separate content with Paper Rule hairlines and tone, keeping every surface flat.",
-      "**Do** draw data with type: block-character bars, quarter × product tables, and middle-dot placeholders for quarters without a moment, kept distinct from `not archived`.",
-      "**Do** set dates as `YYYY-MM-DD` and join metadata with middle dots (`2026-10-30 · Memory and Personalization: …`).",
-      "**Do** verify that every new color pairing meets WCAG AA in both modes; the incumbent text colors measure 5.0–11.8:1 in light mode and 6.4–13:1 in dark mode.",
-      "**Do** keep every page free of horizontal scroll at 390px, breaking long identifiers anywhere.",
-      "**Do** put site-wide CSS in a component under `_scripts/` (currently `site_title.tsx`), never in `quartz/`, which is overwritten on install."
+      "Do keep every factual claim paired with a verbatim quote, official release link, and internal release anchor (#<change_id>).",
+      "Do render every date, month badge, and count with font-variant-numeric: tabular-nums.",
+      "Do frame personal commentary strictly inside the double-ruled Kaiti editorial box with the disclaimer and author signature.",
+      "Do confine product line colors to the four indexed slots (product bar, matrix header bar, earliest-month badge, diffusion chart line) and verify >= 4.5:1 contrast via badgeColors.",
+      "Do wrap wide tables and SVG charts inside horizontally scrollable .table-wrap / .chart-wrap containers so document-level horizontal overflow stays strictly zero at 390px and 1440px."
     ],
     "donts": [
-      "**Don't** introduce colors from outside the palette, including stock Quartz component colors such as the cyan callout.",
-      "**Don't** use shadows, raised cards or boxed containers for content blocks.",
-      "**Don't** color headings with the accent or use color alone to rank importance.",
-      "**Don't** show Patina Teal at rest; it belongs to hover and selection.",
-      "**Don't** use the reserved product colors decoratively; their first real use defines their rules.",
-      "**Don't** add a second typeface for display; Inter carries every role except quoted code."
+      "Don't add drop shadows, dark-mode surfaces, glassmorphism, or decorative hero cards to ChronoLog v2.0.",
+      "Don't use Kaiti outside signed editorial commentary or mix editorial opinions into factual item notes.",
+      "Don't render raw candidate first-appearance records or unverified dates in charts or matrices—only audited confirmed and pre_coverage records may appear.",
+      "Don't use product colors as section accents, page backgrounds, or link colors.",
+      "Don't let the homepage exceed 3 desktop screens (~2,700px at 1440x900) by expanding full-length tables or uncapped charts directly on /."
     ]
   }
 }

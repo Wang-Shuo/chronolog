@@ -1,0 +1,759 @@
+# ChronoLog 能力注册表（v2，已审定）
+#
+# 能力 = 用户能感知、一句话能定义、可以凭官方公告判定“有 / 没有”的功能概念。
+# 入选规则：
+#   1. 可判定：能从官方公告中找到明确证据，判断某产品是否具备。
+#   2. 跨产品：在追踪范围内至少 3 个产品已有或明显会有；只属于单一产品的特性进周报，不进矩阵。
+#   3. 稳定：不是一次界面调整、修复或参数变化，有清晰的“首次出现”事件。
+#   4. 粒度适中：不是“Agent”这类大词，也不是某个命令的实现细节。
+#   5. 与模型无关：新模型发布是事件，不是能力；“可调推理强度”这类交互能力才是能力。
+#
+# 字段：
+#   tier：core（30 条，矩阵默认显示，冷启动必审）| extended（30 条，折叠显示，逐步补全）
+#   forms：适用的产品形态；不适用的形态在矩阵中留空（决策 15）
+#   include / exclude：判定标准与反例，供 LLM 归类和人工审核共用
+#   aliases：各厂商的叫法（中英文），用于检索与归并
+#   status：candidate | active | retired。已于 2026-12-07 完成首轮审定并启用为 active。
+#
+# 审阅依据与修订记录见 docs/redesign-2026-12/capabilities.md。
+
+groups:
+  - {id: planning, name: 规划与执行}
+  - {id: delegation, name: 多 Agent 与委派}
+  - {id: context, name: 上下文与记忆}
+  - {id: extensibility, name: 扩展与集成}
+  - {id: governance, name: 权限与治理}
+  - {id: models, name: 模型与推理}
+  - {id: tools, name: 工具与多模态}
+  - {id: delivery, name: 协作与交付}
+  - {id: editor, name: 编辑器内}
+
+capabilities:
+  # ── 规划与执行 ──────────────────────────────────────────────
+  - id: plan-mode
+    name: Plan mode
+    name_zh: 计划模式
+    group: planning
+    tier: core
+    forms: [cli, ide, desktop, cloud, orchestrator]
+    definition: Agent 先只读调研并产出执行计划，经用户确认后才开始修改。
+    include: 专门的规划模式或开关；Plan/Act 切换；先出规格再执行的流程（规划阶段）。
+    exclude: Agent 在普通回复里顺带列出步骤。
+    aliases: [Plan mode, Plan/Act, Planning mode, Ask/Plan, /plan, Quest, Spec mode, 计划模式]
+    status: active
+
+  - id: autonomy-modes
+    name: Autonomy modes
+    name_zh: 自主级别
+    group: planning
+    tier: core
+    forms: [cli, ide, desktop, orchestrator]
+    definition: 提供多档预设的自动执行级别（逐项确认 / 自动接受编辑 / 全自动），用户可随时切换。
+    include: 命名的审批/执行模式档位或启动参数（YOLO、Accept edits、Full Access）。
+    exclude: 针对单个工具的“总是允许”（归入权限规则）；Cursor 中用于自动选模型的 Auto mode（归入自动选模型）。
+    aliases: [Auto mode, YOLO, Autopilot, Accept edits, --full-auto, --dangerously-skip-permissions, Supervised / Auto / Full Access]
+    status: active
+
+  - id: goal-mode
+    name: Goal mode
+    name_zh: 目标模式
+    group: planning
+    tier: core
+    forms: [cli, ide, desktop, cloud]
+    definition: 用户设定完成条件后，Agent 跨多轮持续自主工作，直到条件满足或被停止。
+    include: /goal、/loop 一类命令；“长时运行 Agent”；目标队列。
+    exclude: 普通的单轮任务；按时间表重复运行的任务（归入定时与触发任务）。
+    aliases: [/goal, /loop, Long-running agents, Goal mode, goal queue, 目标模式]
+    status: active
+
+  - id: todo-list
+    name: Todo list
+    name_zh: 任务清单
+    group: planning
+    tier: extended
+    forms: [cli, ide, desktop, cloud, orchestrator]
+    definition: Agent 维护一份用户可见的待办清单，并随执行实时更新状态。
+    include: 内置的 todo/task 列表工具及其界面展示。
+    exclude: 只存在于模型思考中、用户看不到的计划；外部任务系统集成（归入任务系统集成）。
+    aliases: [TodoWrite, update_plan, Task list, Task artifacts, 任务清单]
+    status: active
+
+  - id: mid-turn-steering
+    name: Mid-turn steering
+    name_zh: 运行中插话
+    group: planning
+    tier: extended
+    forms: [cli, ide, desktop, orchestrator]
+    definition: Agent 执行过程中，用户可以追加或排队消息来调整方向，而不必中断任务。
+    include: 消息排队、执行中引导、保留待发消息。
+    exclude: 只能停止当前轮次后重新提问。
+    aliases: [Queued messages, Steer, 排队消息, 排队/引导]
+    status: active
+
+  - id: side-questions
+    name: Side questions
+    name_zh: 旁路提问
+    group: planning
+    tier: extended
+    forms: [cli, ide, desktop]
+    definition: 在不打断、不污染主任务上下文的前提下，另开一个临时提问。
+    include: /btw、/side、侧边任务。
+    exclude: 新开一个完全独立的会话。
+    aliases: [/btw, /side, 侧边任务]
+    status: active
+
+  # ── 多 Agent 与委派 ─────────────────────────────────────────
+  - id: subagents
+    name: Subagents
+    name_zh: 子 Agent
+    group: delegation
+    tier: core
+    forms: [cli, ide, desktop, cloud, orchestrator]
+    definition: 主 Agent 运行时派生拥有独立上下文的子 Agent 执行子任务，并汇总其结果。
+    include: 内置或可配置的子 Agent 派生；并行派生多个子 Agent。
+    exclude: 用户手动开启的多个独立会话（归入并行会话管理）；多个对等 Agent 互相通信协作（归入 Agent 团队）；仅定义静态角色配置（归入自定义 Agent）。
+    aliases: [Subagents, Task tool, 子代理, Fast Context subagent]
+    status: active
+
+  - id: agent-teams
+    name: Agent teams
+    name_zh: Agent 团队
+    group: delegation
+    tier: core
+    forms: [cli, ide, desktop, cloud, orchestrator]
+    definition: 多个 Agent 以“负责人 + 成员”的方式协作，成员之间可以通信、分工或共享任务列表。
+    include: 团队负责人分派、成员互相发消息、共享任务看板、Swarm、专家团、多阶段研发分工。
+    exclude: 一次性派生、只向主 Agent 汇报的单向子 Agent（归入子 Agent）。
+    aliases: [Agent teams, Swarm, 专家团, Forge, 团队成员]
+    status: active
+
+  - id: background-agents
+    name: Background agents
+    name_zh: 后台 / 云端 Agent
+    group: delegation
+    tier: core
+    forms: [cli, ide, desktop, cloud]
+    definition: 任务在远端或后台环境中异步执行，完成后交付结果（常为 PR），用户无需保持会话在线。
+    include: 云端任务、后台 Agent、从 issue 指派给云端 Agent、全天候云端搭档。
+    exclude: 本地终端里的后台 shell 命令；仅靠本地 SSH 连接自有服务器执行（归入远端主机执行）。
+    aliases: [Background Agents, Cloud Agents, Codex Cloud, Claude Code on the web, Copilot coding agent, QBot]
+    status: active
+
+  - id: worktree-isolation
+    name: Worktree isolation
+    name_zh: Worktree 隔离
+    group: delegation
+    tier: core
+    forms: [cli, ide, desktop, orchestrator]
+    definition: 自动为每个任务或会话分配独立的 git worktree 与分支，避免并行改动冲突。
+    include: 内置 worktree 创建、切换、合并或清理；/worktree 命令；编排层按任务分配 worktree。
+    exclude: 用户自己手动运行 git worktree。
+    aliases: [Git worktree, /worktree, Isolated worktree, Parallel worktrees]
+    status: active
+
+  - id: multi-harness
+    name: Multi-harness
+    name_zh: 多厂商 Agent 接入
+    group: delegation
+    tier: core
+    forms: [orchestrator, ide, desktop, cloud]
+    definition: 在同一工作区接入并调度不同厂商的 Agent（如 Claude Code、Codex），可以切换或接续。
+    include: 编排层的 harness/provider 机制；IDE 中启用第三方 Agent。
+    exclude: 只在同一个 Agent 里切换底层模型（归入自带模型）。
+    aliases: [Harnesses, Providers, Third-party agents, Agent HQ]
+    status: active
+
+  - id: custom-agents
+    name: Custom agents
+    name_zh: 自定义 Agent
+    group: delegation
+    tier: extended
+    forms: [cli, ide, desktop, cloud, orchestrator, assistant]
+    definition: 用户以文件或界面定义可复用的具名 Agent（角色、指令、可用工具、模型）。
+    include: .claude/agents、.github/agents/*.agent.md 等定义文件；助手中的 GPTs、Gems；自定义角色与模式。
+    exclude: 只改系统提示词、没有名称和复用入口的设置（归入个人自定义指令）；产品内置的子 Agent 派生机制（归入子 Agent）。
+    aliases: [Custom agents, .agent.md, Roles, GPTs, Gems, Custom modes, 自定义智能体]
+    status: active
+
+  - id: parallel-sessions
+    name: Parallel sessions
+    name_zh: 并行会话管理
+    group: delegation
+    tier: extended
+    forms: [cli, ide, desktop, cloud, orchestrator]
+    definition: 同时运行多个独立的 Agent 会话，并在同一界面统一查看、切换和比较。
+    include: Agent 管理面板、多会话总览视图、一个提示同时分发给多个 Agent。
+    exclude: 由主 Agent 自动派生的子 Agent（归入子 Agent）。
+    aliases: [Agent Manager, Agents window, Agent view, Fan out]
+    status: active
+
+  - id: session-handoff
+    name: Session handoff
+    name_zh: 会话接力
+    group: delegation
+    tier: extended
+    forms: [cli, ide, desktop, cloud, orchestrator]
+    definition: 同一任务可以在本地与云端、不同设备或不同 Agent 之间转移，并延续上下文。
+    include: teleport、在云端继续、跨端交接、跨 Agent 结构化交接。
+    exclude: 只是导出或分享对话记录。
+    aliases: [Teleport, Continue in cloud, Handoff, 离线交接]
+    status: active
+
+  # ── 上下文与记忆 ────────────────────────────────────────────
+  - id: project-instructions
+    name: Project instructions
+    name_zh: 项目指令文件
+    group: context
+    tier: core
+    forms: [cli, ide, desktop, cloud, orchestrator]
+    definition: 自动读取仓库中的指令或规则文件，作为每次会话的持久上下文。
+    include: AGENTS.md、CLAUDE.md、GEMINI.md、CODEBUDDY.md、规则目录；/init 生成指令文件。
+    exclude: 用户级的个人偏好（归入个人自定义指令）；自动学习并保存的记忆（归入跨会话记忆）。
+    aliases: [AGENTS.md, CLAUDE.md, GEMINI.md, CODEBUDDY.md, .cursor/rules, copilot-instructions.md, .windsurfrules, .clinerules, 项目规则]
+    status: active
+
+  - id: memory
+    name: Memory
+    name_zh: 跨会话记忆
+    group: context
+    tier: core
+    forms: [cli, ide, desktop, cloud, orchestrator, assistant]
+    definition: 产品自动记住用户或项目信息并在之后的会话中使用，用户可以查看和管理。
+    include: 自动记忆、“记住这个”、跨会话引用历史对话。
+    exclude: 手写的项目指令文件（归入项目指令文件）；RAM / 内存占用 / 内存泄漏等同形词。
+    aliases: [Memory, Memories, save_memory, Auto memory, 记忆]
+    status: active
+
+  - id: context-compaction
+    name: Context compaction
+    name_zh: 上下文压缩
+    group: context
+    tier: core
+    forms: [cli, ide, desktop, orchestrator]
+    definition: 手动或自动压缩对话历史，以便在上下文窗口内延续长任务。
+    include: /compact、自动压缩、预留压缩缓冲、摘要后继续。
+    exclude: 单纯扩大模型上下文窗口（模型属性）。
+    aliases: [/compact, Auto-compact, Compaction, 上下文压缩]
+    status: active
+
+  - id: checkpoints
+    name: Checkpoints
+    name_zh: 检查点与回滚
+    group: context
+    tier: core
+    forms: [cli, ide, desktop, orchestrator]
+    definition: 把 Agent 的代码改动（可连同对话）回滚到之前某个时间点的状态。
+    include: /rewind、/restore、/undo、按轮次回滚、冲突快照还原。
+    exclude: 依赖用户自己执行 git checkout/reset。
+    aliases: [Checkpoints, Checkpointing, /rewind, /restore, /undo, Revert, 对话回滚]
+    status: active
+
+  - id: custom-instructions
+    name: Custom instructions
+    name_zh: 个人自定义指令
+    group: context
+    tier: extended
+    forms: [cli, ide, desktop, orchestrator, assistant]
+    definition: 用户级的持久指令或偏好，对该用户的所有会话生效。
+    include: 个人偏好设置、用户级规则、全局回答风格。
+    exclude: 仓库内的项目指令文件（归入项目指令文件）。
+    aliases: [Custom instructions, Personal preferences, User rules, 用户级规则]
+    status: active
+
+  - id: session-resume
+    name: Resume & fork
+    name_zh: 会话恢复与分叉
+    group: context
+    tier: extended
+    forms: [cli, ide, desktop, orchestrator, assistant]
+    definition: 恢复历史会话继续工作，或从某一节点分叉出新的会话。
+    include: /resume、--continue、/fork、对话分支、跨端分叉。
+    exclude: 仅能只读浏览历史记录。
+    aliases: [/resume, --continue, /fork, /chat save, Branch conversation, 会话分叉]
+    status: active
+
+  - id: codebase-index
+    name: Codebase index
+    name_zh: 代码库索引
+    group: context
+    tier: extended
+    forms: [ide, desktop, cloud]
+    definition: 为仓库建立索引，用于语义检索，或自动生成仓库知识文档。
+    include: 语义索引、@workspace、自动生成的仓库 Wiki。
+    exclude: 运行时的 grep / 文件名搜索工具。
+    aliases: [Codebase indexing, "@workspace", RepoWiki, DeepWiki, 代码库索引]
+    status: active
+
+  - id: multi-directory
+    name: Multi-directory workspace
+    name_zh: 多目录工作区
+    group: context
+    tier: extended
+    forms: [cli, ide, desktop, orchestrator]
+    definition: 一个会话可以同时访问多个仓库或目录。
+    include: /add-dir、multi-root、多仓库项目。
+    exclude: 在同一仓库里切换子目录。
+    aliases: [/add-dir, Multi-root, Multi-repo projects, 多仓库工作区]
+    status: active
+
+  - id: projects
+    name: Projects
+    name_zh: 项目空间
+    group: context
+    tier: extended
+    forms: [assistant]
+    definition: 把对话、文件和指令组织到同一个项目中，项目内共享上下文。
+    include: 项目知识库、项目级指令与文件集合。
+    exclude: 只是对话文件夹或标签；代码仓库工作区。
+    aliases: [Projects, Notebooks]
+    status: active
+
+  # ── 扩展与集成 ──────────────────────────────────────────────
+  - id: mcp
+    name: MCP
+    name_zh: MCP 接入
+    group: extensibility
+    tier: core
+    forms: [cli, ide, desktop, cloud, orchestrator, assistant]
+    definition: 作为客户端接入 Model Context Protocol 服务器，使用其工具、资源或提示。
+    include: 本地 stdio 或远程 Streamable HTTP MCP 服务器；MCP OAuth、resources/prompts、elicitation 记为演进。
+    exclude: 产品自身作为 MCP 服务器被外部调用；不基于 MCP 或以一键 SaaS 应用目录形式呈现的官方连接器（归入应用与连接器）。
+    aliases: [MCP, Model Context Protocol, MCP servers, Remote MCP]
+    status: active
+
+  - id: skills
+    name: Skills
+    name_zh: Skills
+    group: extensibility
+    tier: core
+    forms: [cli, ide, desktop, cloud, orchestrator, assistant]
+    definition: 按需加载的指令与资源包（SKILL.md 约定），由模型自动触发或用户手动调用。
+    include: Agent Skills、技能市场、内置 skill-creator、含附带脚本或文档的技能包。
+    exclude: 泛指“编程能力 / coding skills”等同形词；不含元信息与按需加载的纯提示词模板命令（归入自定义命令）。
+    aliases: [Skills, Agent Skills, SKILL.md, SkillHub, 技能]
+    status: active
+
+  - id: hooks
+    name: Hooks
+    name_zh: Hooks
+    group: extensibility
+    tier: core
+    forms: [cli, ide, desktop, cloud, orchestrator, assistant]
+    definition: 在生命周期事件（工具调用前后、提交提示、会话开始/结束、文件上传等）执行用户或组织定义的脚本或 HTTP 回调，可以拦截或修改行为。
+    include: 命令型或 HTTP 型钩子；组织级推理钩子（Inference hooks）。
+    exclude: git hooks（pre-commit 等）；仅用于单向通知、无法参与执行的 webhook。
+    aliases: [Hooks, hooks.json, Cascade Hooks, Agent Hooks, Inference hooks]
+    status: active
+
+  - id: plugins
+    name: Plugins
+    name_zh: 插件与市场
+    group: extensibility
+    tier: core
+    forms: [cli, ide, desktop, cloud, orchestrator, assistant]
+    definition: 把命令、Agent、Skills、Hooks、MCP 等打包分发，并能从市场或统一插件页安装管理。
+    include: 插件包、扩展包、插件市场、面向团队/组织分发的插件集合。
+    exclude: 单独配置一个 MCP 服务器（归入 MCP）；宿主机编辑器（如 VS Code）本身的扩展商店。
+    aliases: [Plugins, Plugin marketplace, Extensions, 插件市场]
+    status: active
+
+  - id: apps-connectors
+    name: Apps & connectors
+    name_zh: 应用与连接器
+    group: extensibility
+    tier: core
+    forms: [assistant, cloud]
+    definition: 以一键授权目录的形式接入第三方 SaaS 应用的数据与操作（如 Google Drive、Gmail、Slack、SharePoint、日历）。
+    include: 官方应用目录、OAuth 连接器、支持写入第三方应用的动作。
+    exclude: 一次性手动上传文件；用户自行配置的 MCP 服务器（归入 MCP）；从 Slack/Linear 反向触发 Agent（归入即时通讯入口 / 任务系统集成）。
+    aliases: [Connectors, Apps, Agents in Microsoft 365, 连接器]
+    status: active
+
+  - id: headless-sdk
+    name: Headless & SDK
+    name_zh: 无头模式与 SDK
+    group: extensibility
+    tier: core
+    forms: [cli, ide, desktop, cloud, orchestrator]
+    definition: 以非交互方式运行，或作为官方 SDK / 本地服务被程序调用。
+    include: -p / exec 模式、结构化 JSON 输出、官方 Agent SDK、常驻服务模式（serve / daemon）。
+    exclude: 产品的普通 REST 管理或计费 API。
+    aliases: [-p, codex exec, Headless mode, Agent SDK, orca serve, stream-json]
+    status: active
+
+  - id: custom-commands
+    name: Custom commands
+    name_zh: 自定义命令
+    group: extensibility
+    tier: extended
+    forms: [cli, ide, desktop]
+    definition: 用户定义可复用的斜杠命令或纯提示词模板文件。
+    include: .claude/commands、自定义命令文件、prompt files。
+    exclude: 产品内置的斜杠命令；按需加载的 SKILL.md 技能包（归入 Skills；部分产品已将二者合并）。
+    aliases: [Custom slash commands, Custom commands, Prompt files, Saved prompts, 自定义命令]
+    status: active
+
+  - id: ci-integration
+    name: CI integration
+    name_zh: CI 集成
+    group: extensibility
+    tier: extended
+    forms: [cli, cloud]
+    definition: 官方提供在 CI（如 GitHub Actions、GitLab CI）中运行 Agent 的集成。
+    include: 官方 Action、官方 CI 模板。
+    exclude: 用户自行在 CI 脚本里调用 CLI。
+    aliases: [GitHub Actions, claude-code-action, run-gemini-cli]
+    status: active
+
+  - id: ide-integration
+    name: IDE integration
+    name_zh: 编辑器联动
+    group: extensibility
+    tier: extended
+    forms: [cli, orchestrator]
+    definition: 命令行或编排工具与外部编辑器联动：在编辑器中展示 diff，读取选区和诊断信息作为上下文。
+    include: /ide、编辑器伴随扩展。
+    exclude: 产品本身就是编辑器或编辑器插件。
+    aliases: [/ide, VS Code extension, JetBrains plugin]
+    status: active
+
+  - id: chat-integration
+    name: Chat integration
+    name_zh: 即时通讯入口
+    group: extensibility
+    tier: extended
+    forms: [cli, ide, desktop, cloud, orchestrator, assistant]
+    definition: 在 Slack、飞书、Teams、Telegram 等即时通讯工具中直接调用 Agent 并接收结果。
+    include: 机器人 / 应用对话入口。
+    exclude: 只把完成通知单向推送到即时通讯工具；在助手里读取 Slack 历史数据（归入应用与连接器）。
+    aliases: [Slack, Teams, 飞书, Telegram]
+    status: active
+
+  - id: issue-tracker
+    name: Issue tracker integration
+    name_zh: 任务系统集成
+    group: extensibility
+    tier: extended
+    forms: [ide, desktop, cloud, orchestrator]
+    definition: 从 Linear、Jira、GitHub Issues 等任务系统直接把任务交给 Agent，或按 issue 自动创建工作区。
+    include: 从 issue 创建工作区或会话、将 issue 指派给 Agent。
+    exclude: 只在回复里引用 issue 链接；只读查询 issue 内容（归入应用与连接器）。
+    aliases: [Linear, Jira, GitHub Issues]
+    status: active
+
+  # ── 权限与治理 ──────────────────────────────────────────────
+  - id: permission-rules
+    name: Permission rules
+    name_zh: 权限规则
+    group: governance
+    tier: core
+    forms: [cli, ide, desktop, orchestrator]
+    definition: 按工具、命令、路径或 MCP/Skill 动作设置允许 / 询问 / 拒绝规则，可在项目或组织级配置。
+    include: allow/deny 列表、细粒度工具/动作审批策略、受信任目录。
+    exclude: 只有全局的“自动 / 手动”档位切换（归入自主级别）。
+    aliases: [Permission rules, Allowlist, Allowed tools, Approval policy, Trusted Folders, 权限规则]
+    status: active
+
+  - id: sandbox
+    name: Sandbox
+    name_zh: 沙箱执行
+    group: governance
+    tier: core
+    forms: [cli, ide, desktop, cloud]
+    definition: 在操作系统级或容器隔离环境中执行命令，并能限制文件系统和网络访问。
+    include: Seatbelt / Landlock、Windows 终端沙箱、容器沙箱、DevContainer、网络出口白名单。
+    exclude: 只是在执行前弹窗确认。
+    aliases: [Sandbox, Sandboxing, Seatbelt, Landlock, DevContainer, Network policy, 沙箱]
+    status: active
+
+  - id: managed-settings
+    name: Managed settings
+    name_zh: 组织级管控
+    group: governance
+    tier: extended
+    forms: [cli, ide, desktop, cloud, orchestrator, assistant]
+    definition: 管理员集中下发策略与托管设置（模型、工具、权限、敏感标签拦截），并提供审计能力。
+    include: managed settings、管理控制台策略、审计日志、敏感标签拦截、专属域部署。
+    exclude: 只有成员增删和账单管理。
+    aliases: [Managed settings, Admin controls, Enterprise policies, Audit logs, 组织管控]
+    status: active
+
+  - id: telemetry
+    name: OpenTelemetry
+    name_zh: 可观测性导出
+    group: governance
+    tier: extended
+    forms: [cli, ide, desktop]
+    definition: 以 OpenTelemetry 标准导出用量、延迟、工具调用等指标、日志或链路追踪。
+    include: OTel 指标、日志、追踪。
+    exclude: 只在产品界面内展示用量（归入用量可见）。
+    aliases: [OpenTelemetry, OTel]
+    status: active
+
+  - id: usage-visibility
+    name: Usage visibility
+    name_zh: 用量可见
+    group: governance
+    tier: extended
+    forms: [cli, ide, desktop, cloud, orchestrator, assistant]
+    definition: 在产品内查看 token、积分、额度或成本的消耗明细。
+    include: /usage、/cost、会话级成本统计、用量面板、上下文用量提示。
+    exclude: 只在外部账单页可见。
+    aliases: [/usage, /cost, Usage dashboard, 成本统计, 用量]
+    status: active
+
+  # ── 模型与推理 ──────────────────────────────────────────────
+  - id: byok
+    name: Bring your own model
+    name_zh: 自带模型
+    group: models
+    tier: core
+    forms: [cli, ide, desktop, cloud, orchestrator]
+    definition: 可以接入自有 API key、自定义 endpoint、云托管模型（Bedrock / Vertex）或本地模型。
+    include: BYOK、自定义 provider、models.json、Bedrock / Vertex、Ollama 等本地模型。
+    exclude: 只在厂商提供的内置模型列表中切换。
+    aliases: [BYOK, Custom providers, models.json, Local models, 个人模型]
+    status: active
+
+  - id: reasoning-effort
+    name: Reasoning effort
+    name_zh: 推理强度调节
+    group: models
+    tier: core
+    forms: [cli, ide, desktop, cloud, orchestrator, assistant]
+    definition: 用户可以按档位或预算调整模型的思考深度。
+    include: effort 档位、思考预算、深度思考开关。
+    exclude: 只能通过手动更换不同型号的模型间接实现。
+    aliases: [/effort, Reasoning effort, Extended thinking, Thinking level, 深度思考]
+    status: active
+
+  - id: auto-model
+    name: Auto model selection
+    name_zh: 自动选模型
+    group: models
+    tier: extended
+    forms: [cli, ide, desktop, cloud, assistant]
+    definition: 系统根据任务复杂度或可用额度自动选择或路由模型。
+    include: Auto 模型模式、Cursor Router、模型路由、额度耗尽自动回退。
+    exclude: 固定的单一默认模型；审批自动化档位（归入自主级别）。
+    aliases: [Auto model, Model routing, Cursor Router, 模型路由]
+    status: active
+
+  - id: fast-mode
+    name: Fast mode
+    name_zh: 快速模式
+    group: models
+    tier: extended
+    forms: [cli, ide, desktop, assistant]
+    definition: 以更高价格或额度换取更快输出速度的专门模式。
+    include: /fast、优先处理档位。
+    exclude: 换用参数量更小的模型。
+    aliases: [/fast, Fast mode, Priority processing, 快速模式]
+    status: active
+
+  # ── 工具与多模态 ────────────────────────────────────────────
+  - id: browser-use
+    name: Browser & computer use
+    name_zh: 浏览器与电脑操作
+    group: tools
+    tier: core
+    forms: [cli, ide, desktop, cloud, orchestrator, assistant]
+    definition: Agent 能自主操作浏览器或桌面界面（点击、填写、截图、运行页面脚本）来完成或验证任务。
+    include: 浏览器自动化工具、内置浏览器 Agent、computer use、模拟器控制、助手的 Agent 操作模式。
+    exclude: 仅在内置浏览器中静态预览页面；人工点选元素标注（归入可视化编辑）。
+    aliases: [Browser tool, Browser agent, Computer use, Claude in Chrome, ChatGPT agent, /browser]
+    status: active
+
+  - id: voice
+    name: Voice
+    name_zh: 语音
+    group: tools
+    tier: core
+    forms: [cli, ide, desktop, orchestrator, assistant]
+    definition: 支持语音输入，或与 Agent / 助手进行实时语音对话。
+    include: 听写输入、语音模式、实时语音对话。
+    exclude: 只支持朗读文本回复（TTS）。
+    aliases: [Voice mode, /voice, Dictation, Advanced Voice, 语音输入]
+    status: active
+
+  - id: deep-research
+    name: Deep research
+    name_zh: 深度研究
+    group: tools
+    tier: core
+    forms: [assistant]
+    definition: 多步检索后生成带引用的长篇研究报告。
+    include: 深度研究、Research 模式。
+    exclude: 单次网页搜索回复（归入网页搜索）。
+    aliases: [Deep research, Research, 深度研究]
+    status: active
+
+  - id: canvas-artifacts
+    name: Canvas & artifacts
+    name_zh: 画布与工件
+    group: tools
+    tier: core
+    forms: [assistant]
+    definition: 在对话旁提供可编辑或可运行的产物面板（文档、代码、可交互应用）。
+    include: Canvas、Artifacts、可交互预览面板。
+    exclude: 对话流里的普通代码块。
+    aliases: [Canvas, Artifacts]
+    status: active
+
+  - id: web-search
+    name: Web search
+    name_zh: 网页搜索
+    group: tools
+    tier: extended
+    forms: [cli, ide, desktop, cloud, assistant]
+    definition: Agent 或助手可以内置检索网络并引用结果。
+    include: 内置搜索工具、联网模式、文献检索。
+    exclude: 只能抓取用户显式给定的单个 URL（web fetch）。
+    aliases: [Web search, Search, Browsing, 联网搜索]
+    status: active
+
+  - id: image-input
+    name: Image input
+    name_zh: 图片输入
+    group: tools
+    tier: extended
+    forms: [cli, ide, desktop, orchestrator]
+    definition: 可以粘贴或附加截图、图片作为上下文。
+    include: 粘贴图片、拖入截图、图片预览加入草稿。
+    exclude: 只能附加纯文本或代码文件。
+    aliases: [Image paste, Image attachments, Screenshots]
+    status: active
+
+  - id: image-generation
+    name: Image generation
+    name_zh: 图像生成
+    group: tools
+    tier: extended
+    forms: [assistant, cli]
+    definition: 在产品内直接生成或编辑图像（含动图）。
+    include: 内置图像生成工具。
+    exclude: 需要用户自己接入外部图像 MCP 或脚本。
+    aliases: [Image generation, imagegen, 生图]
+    status: active
+
+  - id: design-mode
+    name: Design mode
+    name_zh: 可视化编辑
+    group: tools
+    tier: extended
+    forms: [ide, desktop, cloud, orchestrator]
+    definition: 在渲染出的页面预览上点选元素并标注或调样式，让 Agent 据此修改代码。
+    include: 设计模式、点选元素发给 Agent、属性级可视化编辑栏。
+    exclude: 只能手动截图后再用文字描述；由 Agent 自主操作浏览器验证（归入浏览器与电脑操作）。
+    aliases: [Design mode, Visual editor, Element picker]
+    status: active
+
+  # ── 协作与交付 ──────────────────────────────────────────────
+  - id: code-review
+    name: Code review
+    name_zh: 代码审查
+    group: delivery
+    tier: core
+    forms: [cli, ide, desktop, cloud, orchestrator]
+    definition: Agent 审查 diff、仓库或 PR 并给出修改意见，包括安全审查。
+    include: /review、/code-review、PR 自动审查、安全审查/扫描命令。
+    exclude: 只展示 diff 供人类人工审查（归入交互式 Diff 批注）。
+    aliases: [Code review, /review, /code-review, Bugbot, /security-review, 代码安全扫描]
+    status: active
+
+  - id: scheduled-tasks
+    name: Scheduled & triggered tasks
+    name_zh: 定时与触发任务
+    group: delivery
+    tier: core
+    forms: [cli, ide, desktop, cloud, orchestrator, assistant]
+    definition: 按时间计划或事件自动启动任务，并保留运行记录。
+    include: 定时任务、Automations、事件触发的例程、立即可触发的定时自动化。
+    exclude: 需要用户每次手动发起的任务；单次长时运行循环（归入目标模式）。
+    aliases: [Tasks, Automations, /schedule, Routines, Scheduled tasks, 定时任务]
+    status: active
+
+  - id: remote-control
+    name: Remote control
+    name_zh: 远程与移动端遥控
+    group: delivery
+    tier: core
+    forms: [cli, ide, desktop, cloud, orchestrator]
+    definition: 从手机或异地设备查看并操控正在运行的 Agent 会话，并接收需要处理的提醒。
+    include: 移动端 App、Remote Control、配对移动设备、远程审批推送。
+    exclude: 只能在网页上只读查看结果；本地界面连到远端服务器执行（归入远端主机执行）。
+    aliases: [Remote Control, Mobile app, T3 Connect, Mobile pairing, 远控]
+    status: active
+
+  - id: pr-automation
+    name: PR automation
+    name_zh: PR 自动化
+    group: delivery
+    tier: extended
+    forms: [cli, ide, desktop, cloud, orchestrator]
+    definition: Agent 自动提交、创建 PR，并持续跟进 CI 失败、冲突和评审意见。
+    include: 一键提交与开 PR、自动修复 CI、回应 PR 评审评论。
+    exclude: 只生成 commit message；只给出评审意见不改代码（归入代码审查）。
+    aliases: [Create PR, Autofix, PR babysitting]
+    status: active
+
+  - id: remote-hosts
+    name: Remote hosts
+    name_zh: 远端主机执行
+    group: delivery
+    tier: extended
+    forms: [ide, desktop, orchestrator]
+    definition: 在本地界面中连接远端主机（SSH 或配对的远端运行时），直接在远端环境运行 Agent 并读写文件。
+    include: Remote SSH、配对远端服务器执行、远端运行时。
+    exclude: 厂商托管的云端 Agent 沙箱（归入后台 / 云端 Agent）；用手机遥控本机（归入远程与移动端遥控）。
+    aliases: [Remote SSH, Remote runtime, SSH hosts, Paired server]
+    status: active
+
+  - id: diff-review-ui
+    name: Interactive diff review
+    name_zh: 交互式 Diff 批注
+    group: delivery
+    tier: extended
+    forms: [cli, ide, desktop, orchestrator]
+    definition: 在内建的 diff 视图中逐行查看 Agent 改动并写行内批注，直接反馈给 Agent 继续修改。
+    include: 带行内评论反馈的审查面板、按轮次/分支查看 diff 并批注。
+    exclude: 只在终端输出纯文本 diff；由 Agent 审查人类代码（归入代码审查）。
+    aliases: [Review panel, Inline diff comments, Comment on selected code, Unified diff review]
+    status: active
+
+  - id: share-sessions
+    name: Share sessions
+    name_zh: 会话分享
+    group: delivery
+    tier: extended
+    forms: [cli, ide, desktop, cloud, orchestrator, assistant]
+    definition: 生成链接，与他人分享会话过程或结果。
+    include: 分享链接、团队共享会话。
+    exclude: 仅导出本地文件。
+    aliases: [Share, Shared links, /share]
+    status: active
+
+  # ── 编辑器内 ────────────────────────────────────────────────
+  - id: next-edit
+    name: Next-edit prediction
+    name_zh: 下一处编辑预测
+    group: editor
+    tier: core
+    forms: [ide]
+    definition: 在补全的基础上，预测并补全多行或跨位置的下一处编辑。
+    include: Tab 模型、Supercomplete、NES、行间生成。
+    exclude: 只补全当前光标处的单行。
+    aliases: [Cursor Tab, Supercomplete, Next edit suggestions, 行间生成]
+    status: active
+
+  - id: lsp
+    name: Language server tools
+    name_zh: 语言服务器工具
+    group: editor
+    tier: extended
+    forms: [cli, ide]
+    definition: Agent 调用语言服务器（跳转定义、查找引用、诊断）来理解和验证代码。
+    include: 内置 LSP 工具、LSP 插件。
+    exclude: 编辑器本身的语法高亮或人工跳转定义。
+    aliases: [LSP, Language server, Code intelligence]
+    status: active

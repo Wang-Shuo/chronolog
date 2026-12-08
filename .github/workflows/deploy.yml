@@ -1,87 +1,114 @@
-name: Deploy reviewed site
+name: Deploy Site & Newsletter
+
 on:
   push:
     branches: [main]
+    paths:
+      - "data/**"
+      - "content/**"
+      - "site/**"
+      - ".github/workflows/deploy.yml"
+  workflow_dispatch:
+    inputs:
+      deliver_week:
+        description: Optional ISO week id (e.g. 2026-w49) to send via Buttondown
+        type: string
+        required: false
+        default: ""
+      email_mode:
+        description: Buttondown delivery mode (draft | test | send)
+        type: choice
+        options:
+          - draft
+          - test
+          - send
+        default: test
+
 permissions:
   contents: read
-  pull-requests: read
+  pages: write
+  id-token: write
+
 concurrency:
-  group: chronolog-pages
+  group: pages-deploy
   cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
-    permissions:
-      contents: read
-      pull-requests: read
-      pages: read
+    timeout-minutes: 15
+    outputs:
+      changed_week: ${{ steps.detect.outputs.changed_week }}
     steps:
       - uses: actions/checkout@v4
         with:
-          persist-credentials: false
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
+          fetch-depth: 2
+
+      - name: Detect added or updated weekly issue
+        id: detect
+        run: |
+          week="${{ inputs.deliver_week }}"
+          if [ -z "$week" ] && [ "${{ github.event_name }}" = "push" ]; then
+            changed=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'content/weekly/*.md' | head -n 1 || true)
+            if [ -n "$changed" ]; then
+              week=$(basename "$changed" .md)
+            fi
+          fi
+          echo "changed_week=${week}" >> "$GITHUB_OUTPUT"
+          echo "Detected weekly issue: ${week:-none}"
+
       - uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          node-version: "22"
           cache: npm
-      - name: Require a reviewed merged PR
-        env:
-          GH_TOKEN: ${{ github.token }}
-          BASE_BRANCH: ${{ github.event.repository.default_branch }}
-        run: python -m _scripts.review_gate --commit "$GITHUB_SHA" --base "$BASE_BRANCH" --output _pipeline/review-gate.json
-      - uses: actions/configure-pages@v5
-        id: pages
-      - run: python -m pip install -e '.[dev]'
-      - run: npm ci
-      - name: Build exact reviewed commit
-        env:
-          PAGES_URL: ${{ steps.pages.outputs.base_url }}
-          # Optional page-view counting; empty keeps the site free of analytics scripts.
-          CHRONOLOG_GOATCOUNTER_CODE: ${{ vars.CHRONOLOG_GOATCOUNTER_CODE }}
+          cache-dependency-path: site/package-lock.json
+
+      - run: npm --prefix site ci
+      - run: npm --prefix site run build
+
+      - name: Verify build artifact size gate (< 1 MB)
         run: |
-          base="${PAGES_URL#https://}"
-          python -m _scripts.operations --mode check --run-id "deploy-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" --output _pipeline/deploy --base-url "$base" --production
+          python3 - <<'EOF'
+          from pathlib import Path
+          dist = Path("site/dist")
+          over = [p for p in dist.rglob("*") if p.is_file() and p.stat().st_size > 1024 * 1024]
+          assert not over, f"Files exceeding 1 MB: {over}"
+          EOF
+
+      - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: _pipeline/deploy/site
-          retention-days: 14
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: deployment-evidence-${{ github.run_id }}-${{ github.run_attempt }}
-          retention-days: 90
-          path: |
-            _pipeline/review-gate.json
-            _pipeline/deploy/*.json
-            _pipeline/deploy/*.md
-            _pipeline/deploy/*.log
-            _pipeline/deploy/site/deployment.json
+          path: site/dist
+
   deploy:
     needs: build
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      pages: write
-      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/deploy-pages@v4
-        id: deployment
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  newsletter:
+    needs: [build, deploy]
+    if: ${{ needs.build.outputs.changed_week != '' && secrets.BUTTONDOWN_API_KEY != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
-          persist-credentials: false
-      - name: Verify public commit and RSS
+          python-version: "3.11"
+          cache: pip
+      - run: python -m pip install -e '.[dev]'
+      - name: Deliver weekly issue via Buttondown
         env:
-          PUBLIC_URL: ${{ steps.deployment.outputs.page_url }}
-        run: python -m _scripts.verify_public --url "$PUBLIC_URL" --commit "$GITHUB_SHA" --output _pipeline/public-verification.json
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: public-verification-${{ github.run_id }}-${{ github.run_attempt }}
-          retention-days: 90
-          path: _pipeline/public-verification.json
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+          BUTTONDOWN_TEST_EMAIL: ${{ secrets.BUTTONDOWN_TEST_EMAIL }}
+          CHRONOLOG_ALLOW_PUBLIC_SEND: ${{ vars.CHRONOLOG_ALLOW_PUBLIC_SEND || '0' }}
+        run: |
+          mode="${{ inputs.email_mode || vars.CHRONOLOG_EMAIL_MODE || 'test' }}"
+          python -m pipeline.weekly buttondown \
+            --week "${{ needs.build.outputs.changed_week }}" \
+            --mode "$mode"

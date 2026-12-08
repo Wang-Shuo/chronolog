@@ -2,67 +2,99 @@
 
 <!-- impeccable:product-schema 1 -->
 
+> v2 版本（2026-12-05 重构决策）。v1（Quartz/Obsidian、45 个产品、"按主题组织"）的完整状态冻结在 tag `v1-quartz-final`。决策过程见 `docs/redesign-2026-12/decisions.md`。
+
 ## Platform
 
-web
+web（静态站点）
 
 ## Users
 
-**Primary: industry analysts and investors.** They come to ChronoLog to spot inflection points in AI products: when a capability first appeared in an official changelog, which tracked products followed and how long it took, and where a product's strategic emphasis shifted. They read across products and across months, compare themes, and need every statement to trace back to a dated official source they can cite.
+**首要读者：作者本人。** ChronoLog 首先是作者每周真实使用的研究工具，用来跟踪 AI 编程工具和通用 AI 助手"新增了什么能力、谁先谁后、怎么演进"。
 
-Secondary audiences named in the PRD (product managers doing competitive research, developers and tech leads tracking their toolchain, content creators looking for structured material) are served by the same archive but do not decide trade-offs when they conflict with the primary reader.
+**第二读者：中文周报订阅者。** 关注 AI 编程工具的开发者、技术负责人、产品经理和行业观察者。他们订阅的是一份每周一期、有判断、可追溯来源的中文周报。
 
-As of 2026-10-31 there are no measured readers: analytics were only just wired (GoatCounter, opt-in at build time), the repository has no issues, and no reader testing has been done. Reader needs above are the confirmed target, not observed behavior.
+v1 设定的"行业分析师和投资人"降级为一个待验证的假设。截至 2026-12-05，产品没有任何经过测量的读者。
 
 ## Product Purpose
 
-ChronoLog turns official product release histories into a theme-organized archive: Release pages, normalized Change Cards (one announced change each, dated, with one theme, a kind and the quoted source line), product timelines with cadence and Eras, and cross-product Theme pages with curated research summaries.
+ChronoLog 从官方 changelog 中提取 AI 产品的能力变化，产出两样东西：
 
-Success means a reader can find a trend or turning point within a few minutes (the PRD Phase 3 test: "find a trend in 3 minutes") and leave with a dated, sourced claim they trust.
+1. **每周一期的中文周报**：从上周的全部更新中选出 5–10 条重要变化（事实层，每条附原文引用），再配一段署名的编者点评（观点层）。
+2. **能力库**：一组具体、可判定的能力（如 Hooks、Subagents、Skills、MCP、Plan mode），每个能力记录了各产品首次在官方公告中出现的日期，以及之后的演进。由此生成"能力 × 产品"矩阵和每个能力的扩散时间线。
+
+成功的标准：
+- 周报能连续每周发出，每期的人工时间不超过 60 分钟。
+- 作者自己每周确实在用。
+- 读者读到的每一条事实，都能一步回到官方原文。
 
 ## Positioning
 
-The primary axis is **theme, not time**. Instead of "what did Cursor ship in March?", ChronoLog answers "how did the agent-mode theme evolve across the tracked products, and in what order?". Its claims are deliberately bounded to what official changelogs announce, with source links, coverage gaps and scope stated, so the archive is citable rather than speculative.
+**主轴是时间加能力。**周报是时间入口，回答"这周发生了什么值得看的变化"；能力矩阵是研究入口，回答"这个能力谁有、谁先、怎么演进"。主题不再作为主轴，降级为能力的分组标签。
+
+和同类产品的区别有三点：
+- 用中文写；
+- 以能力为单位，而不是罗列 changelog 条目；
+- 事实和观点严格分开：事实层只陈述官方公告，观点层署名、明确标注为个人观点。
 
 ## Operating Context
 
-- Data comes only from official changelogs and release repositories. `_scripts/sources.yaml` defines the ten enabled products and each source's coverage limits; ChatGPT may require an imported browser snapshot when its Help Center returns a 403.
-- A deterministic Python pipeline (no external LLM API at run time) collects, extracts cards, classifies themes against a fixed vocabulary (`_scripts/themes.yaml`), validates a staged vault and publishes through a recoverable transaction. A scheduled GitHub workflow generates daily; every content batch is reviewed in a pull request before deployment to GitHub Pages.
-- Curators write theme summaries, product positioning, Eras and key moments in `_scripts/editorial.yaml`, following `docs/style-guide.md`. Human regions in the Markdown are never overwritten by the pipeline.
-- The vault opens directly in Obsidian; Obsidian is the editor's back office and Quartz is the public site.
+- **产品范围（22 个）：**
+  - **编程 Agent：**Claude Code、Codex CLI、Cursor、Gemini CLI、GitHub Copilot CLI、Windsurf (Devin Desktop)、Devin、Cline、OpenCode、OpenHands、Kimi Code、Qoder、Qoder CN（原通义灵码）、CodeBuddy、Google Antigravity。
+  - **Agent 编排层：**T3 Code、Cindy、Orca。
+  - **通用助手：**ChatGPT、Claude、Gemini、Microsoft 365 Copilot。
+  - 一份独立的官方 changelog 对应一个产品条目。范围外的产品冻结在 v1 tag，不采集、不展示。
+- **产品形态：**每个产品标注一种形态，可选 CLI Agent、IDE/编辑器、桌面 App、云端 Agent、编排层、通用助手。每个能力标注适用的形态。
+- **数据流水线：**
+  - 采集层抓取官方来源，产出原始发布记录。
+  - LLM 处理层负责：把一次发布拆分成独立的变化，写出完整的中文标题，判断重要性，归到能力上，判断是"首次出现"还是"演进"，并起草周报。
+  - GitHub Actions 每日运行，结果以 PR 的形式提交审核。
+- **人工把关（分级）：**
+  - 常规变化自动上线。
+  - 涉及新增能力或"首次出现"的判定，必须人工确认。
+  - 周报由人工终审后发布。
+- **事实源：**结构化数据存在 git 仓库里，Markdown 只用于人写的内容（周报、能力综述、产品简介）。用 Astro 生成静态站，部署在 GitHub Pages。
+- **发布节奏：**每周一发布，覆盖上周一至周日。
+- **分发渠道：**站点、RSS、邮件（Buttondown）。站点是唯一的事实源。
 
 ## Capabilities and Constraints
 
-- Page types: Home, About the data, Product, Theme (25 themes), Release, Change Card (including digest and "Other changes" cards), monthly Archive, RSS feed.
-- Card kinds: launch, expansion, pricing, policy, fix, digest, change. Dates are announcement dates, not availability dates. Cadence is measured to the newest archived release, and products can be marked quiet or silent.
-- Every card ends with a link that opens a prefilled GitHub issue for reporting problems.
-- Static site only: no backend, user accounts, personalization, comments or paywall.
-- The public site is currently written in English, in the third person. This is the current state, not a binding commitment.
-- Known quality gaps (2026-10-31 review): theme classification is about 64–74% accurate in sampling (target ≥ 90%), about 25% of titles are truncated, and Claude Code's verbose release notes dominate counts. Design must not present the data as more precise or more complete than it is.
-- **Product scope (2026-11-06):** ChatGPT, Claude Code, Cursor, Codex CLI, Gemini CLI, GitHub Copilot CLI, Windsurf (now Devin Desktop), Cline, Aider and OpenHands. CLI sources represent the named CLI, not every surface of the vendor's product. New GitHub sources track stable versioned application releases; Windsurf tracks the official stable desktop changelog. Continue and Tabby remain disabled. Product navigation and filters derive from the catalog rather than a fixed product count.
-- Planned but not yet built (PRD): a weekly signal layer, a capability matrix, revision ("silent edit") detection, and CSV/JSON exports.
+- **v2.0 的页面：**首页（以周报为主）、周报、能力矩阵、能力页、产品页、发布页、方法论。
+- **推迟到 v2.1 及以后：**变化流的筛选、站内搜索（Pagefind）、深色模式、社区平台同步、本地审核工具。
+- **单条变化没有独立页面**，只有稳定锚点，挂在发布页上，供引用时链接。
+- **矩阵的格子有四种状态：**
+  - 首次公告日期；
+  - "覆盖前"：该能力早于归档的起点；
+  - "—"：适用于该产品，但没有见到官方公告；
+  - 空白：该能力不适用于这种产品形态。
+- **静态站点：**没有后端、账号、评论和付费墙。
 
 ## Brand Commitments
 
-- Name: **ChronoLog**. Product names follow `display_name` in `_scripts/sources.yaml`; feature and model names are kept as the source writes them.
-- **Epistemic restraint (binding):** every factual statement cites an official source. Announcement is never presented as availability. No claims that one product followed, influenced or outperformed another; no cross-product causation, adoption or quality comparisons. Uncertainty is stated once, in a scope sentence, not scattered as hedging.
-- **Short quotes plus a link (binding):** quote the source briefly and link to it rather than republishing whole changelogs.
-- **Static, no accounts (binding):** a Markdown/Obsidian vault is the single source of truth, published as a static Quartz site.
-- Editorial voice (`docs/style-guide.md`): research notes with citations, not marketing copy. Dates are always `YYYY-MM-DD`.
+- **名称：**ChronoLog。产品名按目录里的显示名书写；功能名和模型名按源文原样书写，不翻译。
+- **事实层要克制（强制）：**
+  - 每条事实都必须附官方来源。
+  - 日期一律是公告日期，不代表实际上线日期。
+  - 允许按公告日期做"时间先后"比较，但页面上必须注明：日期指官方公告日期，不代表上线日期，也不代表因果关系。
+  - 事实层禁止做因果、影响、跟随、质量方面的判断。
+- **观点层要标明身份（强制）：**观点只出现在周报的编者点评里，必须署名，并标注"个人观点，不属于事实记录"。观点不回流到能力数据。
+- **短引用加链接（强制）：**引文必须是官方原文的逐字子串，由程序校验，不改写、不翻译；同时附上原文链接。不整段转载 changelog。
+- **LLM 透明（强制）：**每条由 LLM 生成的记录，都要保存模型、prompt 版本和输入哈希。方法论页面要说明 LLM 的用途和人工把关的方式。
+- **静态、无账号（强制）：**git 里的结构化数据是唯一事实源。
+- **语言：**中文为主。日期写作 `YYYY-MM-DD`。
 
 ## Evidence on Hand
 
-- Live site: https://wang-shuo.github.io/chronolog/
-- Archive as of 2026-10-31: 3 active products, 818 archived releases, 2,742 tracked changes, 25 themes, 62 pending theme reviews (`About.md`, `index.md`).
-- Curated research summaries exist for 7 themes; Eras exist for the products in `_scripts/editorial.yaml`.
-- Brand icon and share image: `_scripts/brand/`.
-- Product and design history: `docs/chronolog-prd.md`, `docs/design-review-2026-10-15.md`, `docs/review-2026-10-31.md`.
-- Absent and not to be fabricated: reader testimonials, usage numbers, press, partnerships, accuracy figures beyond the sampled review, or any claim of complete lifetime coverage.
+- 线上站点（v1）：https://wang-shuo.github.io/chronolog/
+- v1 归档（tag `v1-quartz-final`）：45 个产品，约 6,000 条发布记录，约 2.17 万张卡片。v1 卡片不迁移；范围内产品的历史由 LLM 重新处理。
+- 采集层现有约 40 个源的适配代码，范围内大部分产品可以直接沿用。
+- 视觉样张：`docs/redesign-2026-12/samples/`，已选定 A2（期刊骨架 + 产品线路色）。
+- 不得编造的内容：读者数、订阅数、媒体报道、合作关系、超出实测范围的准确率，以及任何"完整覆盖产品全部历史"的说法。
 
 ## Product Principles
 
-1. **Theme before time.** The way into the archive is a question about how something evolved, not a feed of everything that shipped.
-2. **Every claim is citable.** A reader can reach the dated official source from any fact in one step, and the site never says more than the source does.
-3. **Signal over volume.** Launches, pricing, policy, new models and deprecations come first; routine fix lines must not drown them, and verbose changelogs must not outweigh terse ones just because they write more.
-4. **Honest coverage.** Gaps, sampling rules, classification limits and scope are visible to the reader, but stated once and plainly rather than as defensive hedging.
-5. **Reader-facing, not pipeline-facing.** Operational detail (fetch timestamps, hashes, review queues, maintenance notes) stays out of the reader's path and lives on About or in the repository.
+1. **能力优先于条目。**读者关心的是"多了什么能力"，而不是"发了哪个版本"。
+2. **每条事实都能引用。**从任何一条事实出发，一步就能回到官方原文，站点不比来源多说一句。
+3. **信号大于数量。**周报每期只选 5–10 条。changelog 写得啰嗦的产品，不应该因为字数多就占据更多版面。
+4. **"不适用"和"没有"要分开。**这两种状态在视觉上必须可区分。覆盖缺口要明确说一次，不要处处防御性地含糊其辞。
+5. **一个人可维护。**任何新功能都要算一下每周的人工成本，总预算是 60 分钟。

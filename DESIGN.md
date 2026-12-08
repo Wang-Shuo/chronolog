@@ -1,272 +1,243 @@
 ---
 name: ChronoLog
-description: A reading-room archive of official AI product changelogs, organized by theme.
+description: AI 编程工具与助手的能力变化 — Academic journal typography paired with restrained product line-color indexing.
 colors:
-  archive-ochre: "#8a5c12"
-  archive-ochre-lamp: "#d49a36"
-  patina-teal: "#3f6f6b"
-  patina-teal-lamp: "#74aaa4"
-  reading-room-paper: "#f8f7f2"
-  paper-rule: "#dedbd2"
-  graphite: "#6c6a63"
-  carbon-ink: "#34332f"
-  heading-ink: "#171714"
-  night-graphite: "#9d9a90"
-  ochre-wash: "rgba(155, 106, 25, 0.15)"
-  ochre-wash-lamp: "rgba(212, 154, 54, 0.2)"
-  marginal-note: "#fff0bd"
-  marginal-note-lamp: "#5a4314"
-  product-chatgpt: "#0f766e"
-  product-claude-code: "#b45309"
-  product-cursor: "#4b5563"
+  ultramarine-ink: "#2a3d9a"
+  ultramarine-wash: "#e7e9f4"
+  paper-ground: "#fafaf7"
+  paper-surface: "#f3f2ec"
+  ink-primary: "#17171b"
+  ink-secondary: "#4f4f57"
+  ink-muted: "#62626a"
+  hairline-rule: "#d9d8d1"
+  cell-muted: "#b8b7af"
 typography:
   display:
-    fontFamily: "Inter, system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
-    fontSize: "2rem"
+    fontFamily: "Songti SC, Noto Serif SC, Source Han Serif SC, STSong, serif"
+    fontSize: "2.25rem"
     fontWeight: 700
-    lineHeight: "normal"
+    lineHeight: 1.3
+    letterSpacing: "0.01em"
   headline:
-    fontFamily: "Inter, system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
-    fontSize: "1.4rem"
+    fontFamily: "Songti SC, Noto Serif SC, Source Han Serif SC, STSong, serif"
+    fontSize: "1.375rem"
     fontWeight: 700
-    lineHeight: "normal"
+    lineHeight: 1.4
+    letterSpacing: "0em"
   title:
-    fontFamily: "Inter, system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
-    fontSize: "1.12rem"
-    fontWeight: 700
-    lineHeight: "normal"
+    fontFamily: "PingFang SC, Hiragino Sans GB, Noto Sans SC, system-ui, -apple-system, sans-serif"
+    fontSize: "1.125rem"
+    fontWeight: 600
+    lineHeight: 1.5
+    letterSpacing: "0em"
+  editorial:
+    fontFamily: "Kaiti SC, STKaiti, LXGW WenKai, KaiTi, serif"
+    fontSize: "1.125rem"
+    fontWeight: 400
+    lineHeight: 1.9
+    letterSpacing: "0em"
   body:
-    fontFamily: "Inter, system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
-    fontSize: "1rem"
+    fontFamily: "PingFang SC, Hiragino Sans GB, Noto Sans SC, system-ui, -apple-system, sans-serif"
+    fontSize: "1.0625rem"
     fontWeight: 400
-    lineHeight: 1.6
+    lineHeight: 1.8
+    letterSpacing: "0em"
+  sidenote:
+    fontFamily: "Iowan Old Style, Charter, Georgia, serif"
+    fontSize: "0.875rem"
+    fontWeight: 400
+    lineHeight: 1.55
+    letterSpacing: "0em"
   label:
-    fontFamily: "Inter, system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
-    fontSize: "0.85rem"
+    fontFamily: "ui-monospace, SFMono-Regular, Menlo, monospace"
+    fontSize: "0.8125rem"
     fontWeight: 400
-    lineHeight: 1.35
-  wordmark:
-    fontFamily: "Inter, system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
-    fontSize: "1.75rem"
-    fontWeight: 700
-  mono:
-    fontFamily: "'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace"
-    fontSize: "0.9em"
-    fontWeight: 400
+    lineHeight: 1.4
+    letterSpacing: "0.02em"
+    fontFeature: "tnum"
 rounded:
-  hairline: "3px"
-  field: "4px"
-  pill: "5px"
+  xs: "2px"
+  sm: "4px"
+  pill: "3px"
 spacing:
-  pill-x: "0.1rem"
-  cell-y: "0.2rem"
-  cell-x: "0.7rem"
-  gutter: "1rem"
-  column-pad: "2rem"
-  top: "6rem"
-  side-panel: "320px"
+  xs: "6px"
+  sm: "12px"
+  md: "16px"
+  lg: "24px"
+  xl: "34px"
+  gutter: "44px"
 components:
-  link-internal:
-    backgroundColor: "{colors.ochre-wash}"
-    textColor: "{colors.archive-ochre}"
-    rounded: "{rounded.pill}"
-    padding: "0 0.1rem"
-  link-internal-hover:
-    backgroundColor: "{colors.ochre-wash}"
-    textColor: "{colors.patina-teal}"
-  link-external:
-    textColor: "{colors.archive-ochre}"
-  link-external-hover:
-    textColor: "{colors.patina-teal}"
-  tag-pill:
-    backgroundColor: "{colors.ochre-wash}"
-    textColor: "{colors.archive-ochre}"
-    rounded: "{rounded.pill}"
-    padding: "0 0.1rem"
-  search-field:
-    backgroundColor: "{colors.reading-room-paper}"
-    textColor: "{colors.carbon-ink}"
-    rounded: "{rounded.field}"
-    height: "2rem"
-  evidence-quote:
-    textColor: "{colors.carbon-ink}"
-    padding: "0 0 0 1rem"
-  table-header:
-    textColor: "{colors.carbon-ink}"
-    typography: "{typography.body}"
-    padding: "0.4rem 0.7rem"
-  table-cell:
-    textColor: "{colors.carbon-ink}"
-    padding: "0.2rem 0.7rem"
-  wordmark:
-    textColor: "{colors.archive-ochre}"
-    typography: "{typography.wordmark}"
-  tagline:
-    textColor: "{colors.graphite}"
+  filter-button:
+    backgroundColor: "{colors.paper-ground}"
+    textColor: "{colors.ink-secondary}"
+    rounded: "{rounded.sm}"
+    padding: "5px 12px"
+  filter-button-active:
+    backgroundColor: "{colors.ink-primary}"
+    textColor: "{colors.paper-ground}"
+    rounded: "{rounded.sm}"
+    padding: "5px 12px"
+  matrix-badge-first:
+    backgroundColor: "{colors.ink-primary}"
+    textColor: "{colors.paper-ground}"
+    rounded: "{rounded.xs}"
+    padding: "2px 6px"
+  editorial-box:
+    backgroundColor: "{colors.paper-ground}"
+    textColor: "{colors.ink-primary}"
+    typography: "{typography.editorial}"
+    padding: "16px 0 18px"
+  code-inline:
+    backgroundColor: "{colors.paper-surface}"
+    textColor: "{colors.ink-primary}"
     typography: "{typography.label}"
+    rounded: "{rounded.pill}"
+    padding: "1px 5px"
 ---
 
 # Design System: ChronoLog
 
 ## Overview
 
-**Creative North Star: "The Reading-Room Archive"**
+**Creative North Star: "The Editorial Chronicle"**
 
-ChronoLog looks like a working archive in a quiet reading room: warm paper, near-black ink, and a single ochre tone that marks every citable thing. Nothing on the page competes with the record. The reader walks the stacks (Products, Themes, Archive in the left rail), pulls a file (a theme, a product, a card), and finds every claim stamped with a date and a path back to its official source. The calm is deliberate: the reader is weighing evidence, and the interface should feel like a catalogue, not a feed.
+ChronoLog is an archival research journal tracking how AI coding tools and general assistants evolve week by week. Its visual language draws from Chinese academic monographs and classic editorial broadsheets: warm rag-paper ground, crisp ink typography, three-line scholarly tables, paired right-hand verbatim sidenotes, and strict typographic separation between verifiable facts and signed editorial commentary.
 
-The system is Quartz's three-column reading layout, re-inked. Structure comes from typography and hairline rules, not from boxes or shadows. Density is that of a research document: plain lists of dated entries joined by middle dots, compact tables, and long cited paragraphs at a comfortable 1.6 line height. Color is scarce and functional. Ochre means "this goes somewhere", teal means "you are pointing at it", and everything else is ink on paper. Dark mode is the same room after hours: carbon paper, lamp-lit ochre, nothing new added.
-
-Data visualization stays typographic. Cadence is drawn with block characters (█) in running text, timelines are tables of quarters × products, and an empty cell says why it is empty: a quiet middle dot, or `not archived`. This keeps the archive readable in Obsidian, in RSS and on the web alike.
+The reading surface stays intentionally monochrome and calm so dense technical evidence—22 products, 60 capabilities, and 3,900+ official releases—reads with poise rather than dashboard noise. Chromatic product line colors appear only as functional indexing markers inside diffusion charts, matrix column headers, earliest-announcement badges, and tiny product indicators. We explicitly reject dark-mode SaaS glow, card-grid dashboards, marketing hero banners, and decorative animations.
 
 **Key Characteristics:**
-- Warm off-white paper and warm near-black ink; one ochre accent, one teal hover.
-- Flat surfaces; hierarchy from type size, weight and hairline rules only.
-- Every citable reference is ochre: internal links sit on a soft ochre wash, external links are bare ochre text with an outbound glyph.
-- ISO dates (`YYYY-MM-DD`) and middle-dot (·) separators are a visual signature as much as a writing rule.
-- Charts are made of type: block-character bars, quarter-by-product tables.
+- Warm off-white paper canvas with ink-driven hierarchy and zero decorative drop shadows.
+- Strict typographic boundary between fact (Heiti body + Latin serif verbatim sidenotes) and signed editorial commentary (Kaiti serif framed by double rules).
+- Single ultramarine accent reserved exclusively for hyperlinks, citation superscripts, focus rings, and selection highlights.
+- Product line colors confined to data visualization and identity markers, automatically paired with WCAG AA contrast ink.
+- Zero-client-JS reading pages with tabular numerals across all dates and matrix cells.
 
 ## Colors
 
-A paper-and-ink palette with one warm metallic accent and one oxidized cool counterpart; every hue is pulled slightly toward yellow so the page never reads as clinical white.
+The palette pairs warm archival paper neutrals with a single deep ultramarine editorial accent, keeping all body and metadata text above WCAG AA (4.5:1) contrast on the light ground.
 
 ### Primary
-- **Archive Ochre** (light): links, the wordmark, tag pills, breadcrumbs, the evidence-quote rule. It is the color of "citable, follow this". Measures 5.4:1 on Reading-Room Paper.
-- **Archive Ochre, Lamp-Lit** (dark): the same role in dark mode, brighter so it holds 7.2:1 on carbon paper.
-- **Ochre Wash** / **Ochre Wash, Lamp-Lit**: the translucent background behind internal links and tag pills. It turns each internal link into a small catalogue tab.
-
-### Secondary
-- **Patina Teal** (light) / **Patina Teal, Lamp-Lit** (dark): hover state for every link, the keyboard focus ring and the selection tint. It appears only in response to the reader, never at rest.
+- **Ultramarine Ink** (`ultramarine-ink`): Used for hyperlinks, superscript citation numbers, major-release indicators, active focus outlines, and link hover cues. Chosen for its high contrast (9.3:1 on paper ground) and classic print-ink restraint.
+- **Ultramarine Wash** (`ultramarine-wash`): Subtle selection highlight and anchor `:target` row background when a reader jumps from a weekly issue or matrix cell to a specific change on a release page.
 
 ### Neutral
-- **Reading-Room Paper**: page background in light mode; text color of headings in dark mode.
-- **Paper Rule**: table row rules, search-field border and the faint dividers between page regions; body text in dark mode.
-- **Graphite**: secondary text (site tagline, table header rule, metadata). Measures 5.0:1 on paper.
-- **Night Graphite**: the dark-mode counterpart of Graphite.
-- **Carbon Ink**: body text in light mode; rules in dark mode.
-- **Heading Ink**: headings in light mode; page background ("carbon paper") in dark mode.
-- **Marginal Note** / **Marginal Note, Lamp-Lit**: `==highlighted==` text, like a pencil underline.
-
-### Reserved (defined, not yet in use)
-- **ChatGPT Teal**, **Claude Code Amber**, **Cursor Slate** (`--product-*` custom properties in `_scripts/site_title.tsx`, with brighter dark-mode values): reserved for distinguishing products in comparisons. No surface uses them yet; the first one to do so sets their usage rules here.
+- **Paper Ground** (`paper-ground`): Primary page background across all routes; warm off-white chosen to reduce glare during sustained reading.
+- **Paper Surface** (`paper-surface`): Soft tonal fill for inline code spans, matrix group divider rows, hover states on table rows, and subtle metadata surfaces.
+- **Ink Primary** (`ink-primary`): Headings, body copy, masthead wordmark, double-rule dividers, and active filter button fills.
+- **Ink Secondary** (`ink-secondary`): Navigation links, sidenote quotes, editorial signatures, and secondary explanatory prose.
+- **Ink Muted** (`ink-muted`): Dates, running headers, source attributions, figure captions, and disclaimer text; calibrated at 5.83:1 contrast on paper ground so muted metadata stays comfortably readable.
+- **Hairline Rule** (`hairline-rule`): Horizontal separators between fact items, table body rows, and sidebar sections.
+- **Cell Muted** (`cell-muted`): Subtle em-dash indicators for applicable capabilities not yet announced by a product.
 
 ### Named Rules
-**The Ochre-Means-Citable Rule.** Archive Ochre is spent only on things a reader can follow: links, tags, breadcrumbs, the source rule of an evidence quote, the wordmark. Never use it for decoration, emphasis or status.
+**The Monochrome Body Rule.** Prose, navigation, and structural chrome remain strictly ink-on-paper plus ultramarine links. Never tint page backgrounds, section headers, or editorial commentary boxes with product colors.
 
-**The Teal-Under-the-Pointer Rule.** Patina Teal appears only as a response to the reader (hover, keyboard focus, selection). A surface that shows teal at rest is wrong.
+**The Line-Color Containment Rule.** The 22 unique product line colors defined in `data/products.yaml` appear only in four places: the 14px × 5px product bar beside product names, matrix column header bars, earliest-announcement matrix badges, and SVG diffusion chart lines/nodes.
 
-**The One-Room Rule.** Every color in use comes from this palette. Stock Quartz colors do not ship: the cyan `info` callout that once framed the theme timeline year groups was replaced with palette disclosures (2026-10-31), and any new Quartz component is re-inked before it appears.
+**The Guaranteed Badge Contrast Rule.** Every earliest-announcement matrix badge computes foreground ink dynamically (`badgeColors`) and darkens mid-tone fills slightly when required so text contrast stays ≥ 4.5:1 across all 22 product colors.
 
 ## Typography
 
-**Display Font:** Inter (with system-ui, Segoe UI, Roboto, Helvetica fallbacks)
-**Body Font:** Inter
-**Label/Mono Font:** JetBrains Mono, for code identifiers, flags and environment variables quoted from changelogs
+**Display & Section Font:** Songti SC (with Noto Serif SC, Source Han Serif SC, STSong, serif fallback)
+**Body & UI Font:** PingFang SC (with Hiragino Sans GB, Noto Sans SC, system-ui, sans-serif fallback)
+**Editorial Commentary Font:** Kaiti SC (with STKaiti, LXGW WenKai, KaiTi, serif fallback)
+**Wordmark & Sidenote Font:** Iowan Old Style (with Charter, Georgia, serif fallback)
+**Label & Code Font:** System monospace (`ui-monospace`, SFMono-Regular, Menlo)
 
-**Character:** One neutral grotesque throughout, so the record carries the voice rather than the type. Weight does the work: 700 for headings, 600 for links, 400 for everything else. The mono face appears only where the source itself is code.
+**Character:** Scholarly Songti headings anchor page authority, clean sans-serif body text keeps mixed Chinese/English technical terms crisp, Latin serif sidenotes evoke footnote marginalia, and Kaiti visually quarantines personal commentary from factual records.
 
 ### Hierarchy
-- **Display** (700, 2rem): the page's own H1, such as a theme name, a product name or a card title.
-- **Headline** (700, 1.4rem): page sections such as "Latest changes", "Research summary", "Key moments", "Timeline".
-- **Title** (700, 1.12rem): sub-groups within a section, such as a product name under "Latest changes".
-- **Body** (400, 1rem, line height 1.6): cited paragraphs, dated lists, table cells. The center column caps measure at roughly 750–800px (about 80–90 characters).
-- **Label** (400, 0.85rem, line height 1.35, Graphite): the site tagline and other quiet metadata.
-- **Wordmark** (700, 1.75rem, Archive Ochre): "ChronoLog" at the top of the left rail; it is the home link.
-- **Mono** (400, 0.9em): inline code from source text.
+- **Display** (700, 36px / 2.25rem, 1.3 line-height): Weekly issue headlines and primary page titles; balanced wrapping (`text-wrap: balance`) within a 620px measure.
+- **Headline** (700, 22px / 1.375rem, 1.4 line-height): Major section headings ("本周要点", "核心层能力") in Songti.
+- **Title** (600, 18px / 1.125rem, 1.5 line-height): Fact item titles in sans-serif paired with ultramarine superscript citation numbers.
+- **Editorial** (400, 18px / 1.125rem, 1.9 line-height): Signed editor's commentary exclusively in Kaiti, paired with a 21px bold Kaiti subhead and right-aligned signature.
+- **Body** (400, 17px / 1.0625rem, 1.8 line-height): Reading column copy constrained to 620px max width (~34–38 Chinese characters per line) for effortless scanning.
+- **Sidenote** (400, 14px / 0.875rem, 1.55 line-height): Verbatim official release excerpts in Latin serif with smart quotes and 12.5px sans-serif source links below.
+- **Label** (400, 13px / 0.8125rem, 1.4 line-height): Running headers, dates, matrix months, and metadata; always rendered with `font-variant-numeric: tabular-nums`.
 
 ### Named Rules
-**The Weight-Not-Color Rule.** Hierarchy is set by size and weight in ink colors. Headings never take the accent; the accent is reserved for links.
+**The Kaiti Quarantine Rule.** Kaiti is reserved exclusively for signed editorial commentary bearing the disclaimer "个人观点，不属于事实记录". Never use Kaiti for factual summaries, quotes, or UI chrome.
 
-**The ISO-Date Rule.** Dates in content render as `YYYY-MM-DD` in the body face, set in running text at body size, never as badges.
+**The Tabular Date Rule.** Every date, month cell (`YYYY-MM`), issue number, and version metadata row uses tabular numerals (`font-variant-numeric: tabular-nums`) so vertical columns align cleanly without jitter.
 
 ## Layout
 
-Quartz's three-column reading grid on a single paper surface.
+Pages sit within a centered `1180px` container (`padding: 0 32px`). Issue and detail pages use a classic three-column editorial grid: a `170px` sticky left rail for in-page contents and back issues, a `620px` main reading column, and a `270px` right sidenote column separated by `44px` column gutters. Full-width analytical views (`/capabilities`, `/products`, `/about`) collapse to a single `minmax(0, 1fr)` wide track so tables and directories breathe across the full container.
 
-- **Desktop (≥ 1200px):** left rail (320px: wordmark, tagline, search, theme toggle, Explorer), center reading column, right rail (320px: Graph on card pages only, Table of Contents, Backlinks). The whole grid is capped at 1500px and centered. The rails are sticky, full-height columns with 6rem top padding, 2rem side padding and 1.2rem between their components; the center column scrolls between them.
-- **Tablet (800–1200px):** the left rail stays; the right rail drops below the content. The page gets 1rem side padding.
-- **Mobile (< 800px):** a single column with 1rem side padding. Wordmark, search and theme toggle share one header row, Explorer and Table of Contents are hidden, and Backlinks follow the content. No page may scroll horizontally at 390px; long identifiers in content and sidebars break anywhere (`overflow-wrap: anywhere`).
-- **Rhythm:** heading top margins step down by level (2.25rem, 1.9rem, 1.62rem, 1.5rem) with 1rem below each. Lists of dated entries are plain bullets at body line height.
-- **Navigation order** in the Explorer is fixed: Products → Themes → Archive, months newest first. Changes, Releases, Alerts and tags are never listed in the rail.
+Vertical rhythm follows restrained editorial cadence: `26px` top opening offset, `34px` between major sections, and `13px–14px` vertical padding per paired fact row. On the homepage at `1440×900`, the weekly issue stays within `≤ 3` screens (`~2,686px`) by capping homepage Fig 1 at 6 rows, Table 1 preview at 5×8, and sidenote previews at 115 characters (linking to full quotes on release pages).
+
+Responsive breakpoints adapt without horizontal page overflow:
+- **Wide desktop (`> 1120px`)**: Full three-column rail + reading column + right sidenote layout; full matrix scrolls horizontally inside its own `.table-wrap` container with a sticky first capability column.
+- **Tablet & narrow desktop (`≤ 1120px`)**: Left rail stacks cleanly above content or hides sticky positioning; paired fact items keep a single reading column with sidenotes tucked beneath each item bordered by a left hairline rule.
+- **Mobile (`≤ 640px`)**: Container horizontal padding tightens to `18px`, masthead wraps navigation onto its own row, display heading scales down cleanly, and tables/charts stay contained within scrollable horizontal wrappers with zero document-level `scrollWidth > innerWidth`.
 
 ## Elevation & Depth
 
-Flat, by design. No surface carries a shadow. Depth comes from tone and line: Paper Rule hairlines between table rows, a 2px Graphite rule under table headers, the Ochre Wash behind internal links, and the 3px Archive Ochre rule on the left of an evidence quote. The only floating layers are Quartz's link-preview popovers and the search overlay, which inherit Quartz's defaults.
+ChronoLog is strictly flat by default. Rather than lifting panels with drop shadows, hierarchy is conveyed through ink weight, rule thickness (`2px` strong top rules vs `1px` hairline dividers), generous whitespace, and subtle warm-paper tonal washes (`paper-surface` and `ultramarine-wash`).
 
 ### Named Rules
-**The Flat-Paper Rule.** Surfaces do not lift. If something needs separating, use a hairline rule or a change of tone, never a shadow or a card container.
+**The No-Shadow Rule.** Never add `box-shadow` elevation to cards, containers, editorial boxes, or navigation bars. Structural separation comes from hairline rules (`1px solid`), double top-and-bottom rules (`2px` / `1px`), and surface tint shifts.
 
 ## Shapes
 
-Barely softened corners on small inline objects, square everything else. Internal-link pills, tag pills, code spans and callouts use a 5px radius, the search field 4px and small form controls 3px. Blocks of content such as sections, tables and lists have no container and no radius; they sit directly on the paper. The only recurring line shapes are the vertical ochre rule of the evidence quote and the horizontal rules of tables.
+The form language is sharp and typographic, echoing printed journals and engineering specifications. Structural containers (masthead, editorial box, tables, fact rows) use square `0px` corners bounded solely by top and bottom horizontal rules rather than enclosed boxes. Interactive controls and inline pills use minimal micro-radii: `2px` (`xs`) on matrix first-appearance badges and focus outlines, `3px` (`pill`) on inline code spans and product line bars (`14px × 5px`), and `4px` (`sm`) on form filter buttons and anchor-highlighted rows. SVG diffusion charts use `3.5px` round-capped strokes with `4.5px`-radius hollow white-filled circles (`paper-ground` fill, `2.2px` product-color stroke) to mark exact announcement dates, and dashed lines (`1.5 7`) to indicate pre-coverage records.
 
 ## Components
 
-### Links
-Quiet, catalogue-tab feel.
-- **Internal (vault) link:** Archive Ochre text, weight 600, on an Ochre Wash background, 5px radius, with 0.1rem horizontal padding. Reads as a filed reference.
-- **External (official source) link:** Archive Ochre text, weight 600, no background, followed by a small outbound-arrow glyph.
-- **Hover:** text shifts to Patina Teal over 0.2s ease; the wash stays.
-- **Broken link:** Archive Ochre at 50% opacity, rising to 80% on hover.
+### Masthead & Primary Navigation
+Clean editorial header anchored by a double-ruled running head.
+- **Wordmark:** `26px` semibold Latin serif (`Iowan Old Style`) paired inline with a `14px` muted Chinese subtitle.
+- **Navigation:** Four top-level links (`周报`, `能力`, `产品`, `方法论`) at `15px` sans-serif spaced `24px` apart; active route marked with `ink-primary`, semibold weight, and a `2px` underline offset `5px`.
+- **Running Head:** `2px` top ink rule + `1px` bottom ink rule displaying issue number/date range on the left and publication/archive status on the right in `13px` tabular numerals.
 
-### Tag pills
-- **Style:** the internal-link pill with a leading `#` (`#theme`, `#product`). They currently appear above every page title. They are taxonomy labels rather than reader navigation, which the 2026-10-31 review flagged.
+### Filter Buttons (Matrix Form Filter)
+Restrained outline toggles used above the full 60×22 capability matrix.
+- **Shape:** Subtle rounded rectangle (`4px`).
+- **Default:** `paper-ground` fill, `ink-secondary` text, `1px solid hairline-rule` border, `5px 12px` padding, `13px` sans-serif.
+- **Hover / Focus:** Border darkens to `ink-primary` with `2px` solid `ultramarine-ink` focus-visible ring offset `2px`.
+- **Active:** `ink-primary` fill with `paper-ground` text and matching `ink-primary` border.
 
-### Evidence quote
-The card's core: the official source text, quoted.
-- **Style:** a blockquote with a 3px Archive Ochre left rule, 1rem left padding and no background, in Carbon Ink body text. It ends with a "Source:" line linking to the official URL.
+### Fact Item & Verbatim Sidenote Pair
+The core factual unit on weekly, capability, product, and release pages.
+- **Structure:** Two-column grid (`minmax(0, 620px) 270px`, `44px` gap) separated by `1px solid hairline-rule` top dividers (`13px 0 14px` padding).
+- **Left Column:** `18px` semibold title linked to internal release anchor + ultramarine superscript index; single-line `13px` metadata strip with `14px × 5px` product line-color bar, tabular date, capability links, level, and kind; optional one-sentence factual note.
+- **Right Column (Sidenote):** `14px` Latin serif verbatim excerpt wrapped in smart quotes, followed by `12.5px` external official link (with 11px diagonal arrow icon) and internal "归档锚点" link.
+- **Anchor State (`:target`):** Highlighted with `ultramarine-wash` background and `4px` radius when jumped to via `#<change_id>`.
 
-### Tables (Key moments)
-- **Style:** a borderless table on paper, aligned with the text column (no inset). The header row is in body weight 700 with a 2px Graphite rule beneath; body rows are separated by Paper Rule hairlines. Cells are top-aligned with 0.45rem × 0.7rem padding and a 1.5 line height, and the first column never wraps on wide screens.
-- **Key moments** is the signature use. Each cell stacks a `<time>` date and an internal link per entry, and dates never break at their hyphens. The rows are:
-  - a bold **First in archive** row leading the table, with each product's earliest tracked card in the theme;
-  - one row per quarter (newest first);
-  - a range row (`2023 Q4 → 2024 Q4`) for quarters skipped between two rows.
-- **Coverage states:** an empty cell says why it is empty. A middle dot (·) means no key moment inside the product's archive. `not archived` (Graphite) means the quarter is wholly before the product's archive begins. `archive begins YYYY-MM-DD` marks the quarter or range where it does. A one-line legend under the table lists each product's archive start. An empty cell must never read as "this product was later".
-- **Phones (< 800px):** the table takes its natural width and scrolls inside its container. Product columns are about 9rem wide, and the quarter column (4.5rem, allowed to wrap) stays pinned on paper with a hairline edge painted by the cell itself.
+### Signed Kaiti Editorial Box
+Visually distinct commentary block honoring the fact-vs-opinion separation commitment.
+- **Framing:** `620px` max width, `2px` solid `ink-primary` top border, `1px` solid `ink-primary` bottom border, transparent `paper-ground` background, `16px 0 18px` padding (no side borders, no card fill).
+- **Header:** `15px` bold tracked sans-serif "编者按" on the left paired with `12.5px` muted disclaimer ("个人观点，不属于事实记录") on the right.
+- **Body & Signature:** `21px` bold Kaiti heading, `18px/1.9` Kaiti paragraphs (with inline code spans supported), and right-aligned `14px` Kaiti signature.
 
-### Cadence bars
-- **Style:** inline block-character bars (█) in Carbon Ink, each followed by its number, in a plain list labelled by `YYYY-MM` (product pages) or theme name and card count (theme rankings). Typographic and copy-pasteable. They render the same in Obsidian, RSS and the site.
+### Three-Line Capability Matrix
+Academic three-line table comparing 60 capabilities across 22 products.
+- **Rules:** `2px` solid `ink-primary` top rule, `1px` solid `ink-primary` header divider, subtle `hairline-rule` row separators, and `2px` solid `ink-primary` bottom rule; zero vertical cell borders.
+- **Column Headers:** Product name topped by a `3px`-tall color bar in each product's unique line color.
+- **Four Cell States:**
+  1. Earliest confirmed month in row: solid product-color badge (`2px` radius, `2px 6px` padding, auto-adjusted WCAG AA ink).
+  2. Subsequent confirmed month: plain `13px` tabular `YYYY-MM` link in `ink-primary` (hover `ultramarine-ink`).
+  3. Pre-coverage: subtle muted "覆盖前" link in `ink-muted`.
+  4. Applicable unannounced / Not applicable: `cell-muted` em-dash ("—") vs blank cell.
+- **Full Matrix Behavior:** Core 30 capabilities expanded by default with sticky first column inside `.table-wrap`; extended 30 capabilities tucked inside a native zero-JS `<details>` drawer.
 
-### Disclosures
-A ruled list of folds, not boxes. Used for theme timeline years, "How to read this timeline", and the product page's release archive and change list.
-- **Markup:** native `<details class="disclosure">` emitted by `writer.py`, with Markdown inside, so the summary is keyboard-operable and folded links leave the tab order. Never use Quartz callouts for collapsible content.
-- **Style:** no background or box. A Paper Rule hairline sits above each disclosure, and consecutive disclosures share their rules and close with one below the last. The summary line is Heading Ink at weight 600 with 0.65rem vertical padding, led by a small Archive Ochre chevron drawn in CSS (2px strokes). The chevron points right when closed and down when open, and turns Patina Teal on hover. It rotates over 0.2s only when the reader allows motion.
-- **Default state:** a theme with ≤ 12 entries shows its years open, and so does any year with ≤ 5 entries; other years and product archives start folded.
-- **Nested fold:** inside a timeline year, a second disclosure holds the routine entries. Its summary is set one step down (weight 400, Carbon Ink), and its content indents 1.35rem to the summary text so the end of the fold stays visible. Never nest deeper than this.
-
-### Theme timeline
-Signal first, volume on request.
-- **Order:** a one-sentence lead, the product filter, then one disclosure per year (newest first). Inside a year, signal entries (launch, expansion, pricing, policy and standalone announcements) are listed by month, newest first. Below them, a nested fold titled `Fixes, digests and other changes · N (Product n · …)` holds everything else.
-- **Entries:** `YYYY-MM-DD · **Product** · [[card]] · Kind`. Every entry names its kind, and the product name carries a `tl-p<n>` marker for the filter.
-- **Product filter:** a native radio group (`fieldset.timeline-filter`) reading "Show: All · ChatGPT · Claude Code · Cursor". The legend is in Graphite, and the chosen option is in Heading Ink at weight 600 with an ink `accent-color`, not ochre, because it is a control rather than a citation. CSS `:has()` rules in `site_title.tsx` hide the other products' entries, along with any month, fold or year left empty, so filtering needs no script. The rules cover up to 8 products by position, so no product name is hard-coded. The filter appears only when a theme has more than one product.
-
-### Focus
-- Every focusable element shows a 2px Patina Teal outline with a 2px offset when focused from the keyboard (`:focus-visible`): 5.3:1 on paper and 6.9:1 on carbon. The browser's default blue ring never ships.
-
-### Navigation
-- **Left rail:** the wordmark (Archive Ochre, 1.75rem, 700) over the tagline (Label, Graphite), then a search field (paper background, 1px Paper Rule border, 4px radius, magnifier icon and placeholder "Search"), the sun or moon theme toggle, and the Explorer tree (bold folder labels with a chevron).
-- **Breadcrumbs:** Archive Ochre links separated by a dark chevron (❯), followed by the page date in body text.
-- **Right rail:** "Table of Contents" (weight 700, collapsible) with entries in Graphite at reduced opacity, and "Backlinks" as an internal-link list.
-- **Mobile:** the rails collapse, and search and the theme toggle move into the header row beside the wordmark.
-
-### Site title (signature)
-The wordmark plus the one-line tagline "Tracked changes in ChatGPT, Claude Code and Cursor" (Label, Graphite). It appears on every page and is also where the site-wide CSS lives (`_scripts/site_title.tsx`), because the Quartz runtime is re-copied on every install.
+### SVG Diffusion Chart ("图 N")
+Inline server-rendered vector timeline showing when products first announced a capability.
+- **Anatomy:** Bold Songti figure number ("图 1") + capability title and "查看全部 N 个产品 →" link above; `934px` viewBox SVG with faint vertical month gridlines (`#e6e5df`), product names on the left (`152px` column), `3.5px` product-colored horizontal lines starting from a hollow circle node at the first announcement date, tabular `YYYY-MM-DD` labels positioned to the left of each node (or cleanly above if near the left axis), and dashed lines for pre-coverage entries.
+- **Footer:** `13px` muted source attribution and date-methodology disclaimer.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** keep Archive Ochre for followable things only (links, tags, breadcrumbs, source rules, wordmark); see The Ochre-Means-Citable Rule.
-- **Do** separate content with Paper Rule hairlines and tone, keeping every surface flat.
-- **Do** draw data with type: block-character bars, quarter × product tables, and middle-dot placeholders for quarters without a moment, kept distinct from `not archived`.
-- **Do** set dates as `YYYY-MM-DD` and join metadata with middle dots (`2026-10-30 · Memory and Personalization: …`).
-- **Do** verify that every new color pairing meets WCAG AA in both modes; the incumbent text colors measure 5.0–11.8:1 in light mode and 6.4–13:1 in dark mode.
-- **Do** keep every page free of horizontal scroll at 390px, breaking long identifiers anywhere.
-- **Do** put site-wide CSS in a component under `_scripts/` (currently `site_title.tsx`), never in `quartz/`, which is overwritten on install.
+- **Do** keep every factual claim paired with a verbatim quote, official release link, and internal release anchor (`#<change_id>`).
+- **Do** render every date, month badge, and count with `font-variant-numeric: tabular-nums`.
+- **Do** frame personal commentary strictly inside the double-ruled Kaiti editorial box with the disclaimer and author signature.
+- **Do** confine product line colors to the four indexed slots (product bar, matrix header bar, earliest-month badge, diffusion chart line) and verify `≥ 4.5:1` contrast via `badgeColors`.
+- **Do** wrap wide tables and SVG charts inside horizontally scrollable `.table-wrap` / `.chart-wrap` containers so document-level horizontal overflow stays strictly zero at `390px` and `1440px`.
 
 ### Don't:
-- **Don't** introduce colors from outside the palette, including stock Quartz component colors such as the cyan callout.
-- **Don't** use shadows, raised cards or boxed containers for content blocks.
-- **Don't** color headings with the accent or use color alone to rank importance.
-- **Don't** show Patina Teal at rest; it belongs to hover and selection.
-- **Don't** use the reserved product colors decoratively; their first real use defines their rules.
-- **Don't** add a second typeface for display; Inter carries every role except quoted code.
+- **Don't** add drop shadows, dark-mode surfaces, glassmorphism, or decorative hero cards to ChronoLog v2.0.
+- **Don't** use Kaiti outside signed editorial commentary or mix editorial opinions into factual item notes.
+- **Don't** render raw `candidate` first-appearance records or unverified dates in charts or matrices—only audited `confirmed` and `pre_coverage` records may appear.
+- **Don't** use product colors as section accents, page backgrounds, or link colors.
+- **Don't** let the homepage exceed 3 desktop screens (`~2,700px` at `1440×900`) by expanding full-length tables or uncapped charts directly on `/`.

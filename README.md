@@ -1,366 +1,120 @@
-# ChronoLog
+# ChronoLog (v2)
 
-ChronoLog turns official product release histories into an Obsidian/Quartz vault of
-Release pages, normalized Change Cards, product timelines, and cross-product themes.
+ChronoLog 追踪 AI 编程工具、Agent 编排层与通用 AI 助手的官方更新日志，沉淀为每周一期的中文周报与“能力 × 产品”矩阵。
 
-Current implementation status, priorities, and acceptance criteria are tracked in the
-[development plan (2026-10-13)](docs/development-plan-2026-10-13.md). Product, UI and
-content design recommendations for the reader-facing site are in the
-[design review (2026-10-15)](docs/design-review-2026-10-15.md); delivery progress is
-summarised in the [progress record (2026-10-17)](docs/progress-2026-10-17.md). The
-[project review (2026-10-31)](docs/review-2026-10-31.md) covers product, content, code
-and operations together and sets the current priorities.
-The pipeline merges historical Markdown with each new batch, validates a staged vault,
-and publishes through a recoverable transaction. Content-quality and public-release
-acceptance remain separate milestones.
+- 产品定位与原则：[PRODUCT.md](PRODUCT.md)
+- 重构决策日志：[docs/redesign-2026-12/decisions.md](docs/redesign-2026-12/decisions.md)
+- v2.0 实施计划：[docs/redesign-2026-12/implementation-plan.md](docs/redesign-2026-12/implementation-plan.md)
+- 优化版种子能力清单：[docs/redesign-2026-12/capabilities.md](docs/redesign-2026-12/capabilities.md)（注册表：[data/capabilities.yaml](data/capabilities.yaml)）
+- M2 模型评测与成本报告：[docs/redesign-2026-12/m2-eval-report.md](docs/redesign-2026-12/m2-eval-report.md)
+- M3 全量回填与冷启动审校报告：[docs/redesign-2026-12/m3-backfill-report.md](docs/redesign-2026-12/m3-backfill-report.md)（全量台账：[firsts-audit.md](docs/redesign-2026-12/firsts-audit.md)）
+- 视觉样张：[docs/redesign-2026-12/samples/a2-journal-lines.html](docs/redesign-2026-12/samples/a2-journal-lines.html)
+- 视觉设计系统规范：[DESIGN.md](DESIGN.md)（机器可读扩展：[`.impeccable/design.json`](.impeccable/design.json)）
 
-## Setup
+> v1（Quartz / Obsidian、45 个产品、按主题组织）完整冻结在 git tag `v1-quartz-final`。
 
-Python 3.11+ and a POSIX environment (macOS/Linux) are required; the pipeline uses a
-filesystem lock to serialize writes. Install the Python dependencies and run tests:
+## 当前进度
+
+- **M0 清理与骨架**：完成。v1 产物与旧管道已移除，采集器迁至 `pipeline/collect/`，测试与 CI 已切换至 v2。
+- **M1 数据层**：完成。22 个产品的目录与覆盖说明见 [data/products.yaml](data/products.yaml)，原始发布记录存于 `data/releases/*.jsonl`（3,919 条），60 条能力全部审定为 `active`。
+- **M2 处理层与评测**：完成。实现 OpenAI 封装、磁盘缓存、Stage 1 抽取与硬约束守卫，在 50 条分层金标准上评测 5 组模型配置并定型为 `gpt-6-luna@medium`（能力精确率 98.9%、召回率 97.7%、语义陷阱 16/16、硬约束 100%）。详见 [m2-eval-report.md](docs/redesign-2026-12/m2-eval-report.md)。
+- **M3 全量回填与首次出现审核**：完成。3,919 条发布全量回填产出 **24,500 条变化**（`data/changes/*.jsonl`，0 报错，实测花费 $3.91），Stage 2（`gpt-6.2-sol@low`，实测 $3.05）结合冷启动审校定稿 **759 格** 首次出现矩阵（`data/firsts.yaml`：443 `confirmed` + 316 `pre_coverage`，0 未审候选）。详见 [m3-backfill-report.md](docs/redesign-2026-12/m3-backfill-report.md)。
+- **M4 Astro 站点与 A2 视觉系统**：完成。在 `site/` 构建零客户端 JS 为主的静态站（4,087 页，含 `/` 周报优先首页、`/weekly`、`/capabilities` 60×22 能力矩阵与形态筛选、60 个能力详情页、22 个产品页、3,919 个发布页 `#<change_id>` 锚点、`/about`、`/rss.xml`、`404.html` 及 v1 旧链接重定向）；产出设计系统规范 [DESIGN.md](DESIGN.md) 与 [.impeccable/design.json](.impeccable/design.json)；双视口（390px / 1440px）0 横向溢出，首页 2,686px（2.98 屏 ≤ 3 屏），全站 22 产品徽章及正文通过 WCAG AA（≥ 4.5:1），最大单文件 277.5 KB（< 1 MB）。
+- **M5 周报流水线与内测就绪**：工程设施已完成（`pipeline/weekly/` Stage ③ 新能力提议、Stage ④ 周报草稿与单产品限额硬约束、Buttondown 安全门控邮件渲染与发送器、`daily.yml` / `weekly.yml` / `deploy.yml` 工作流、`content/weekly/*.md` 校验）；接下来进入**连续 3 期仅发给自己的周报内测**（记录每期人工用时 ≤ 60 分钟）。
+- **M6 公开**：待 3 期内测达标后推进（GitHub Pages 切换、放开公开邮件发送、对外发布）。
+
+## 本地开发
+
+需要 Python 3.11+（数据管道）与 Node.js 22+（静态站点）。安装依赖并运行测试、数据校验与站点构建：
 
 ```bash
+# Python 数据层测试与校验
 python -m pip install -e '.[dev]'
 python -m pytest -q
+python -m pipeline.validate
+
+# Astro 静态站点开发、构建与本地预览
+npm --prefix site ci
+npm --prefix site run dev
+npm --prefix site run build
+npm --prefix site run preview
 ```
 
-## Official sources
-
-- ChatGPT: [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
-- Claude Code: [anthropics/claude-code releases](https://github.com/anthropics/claude-code/releases)
-- Cursor: [Cursor changelog](https://cursor.com/changelog)
-- Codex CLI: [openai/codex releases](https://github.com/openai/codex/releases)
-- Gemini CLI: [google-gemini/gemini-cli releases](https://github.com/google-gemini/gemini-cli/releases)
-- GitHub Copilot CLI: [github/copilot-cli releases](https://github.com/github/copilot-cli/releases)
-- Windsurf (now Devin Desktop): [stable desktop changelog](https://docs.devin.ai/desktop/changelog)
-- Cline: [cline/cline releases](https://github.com/cline/cline/releases)
-- Aider: [Aider-AI/aider releases](https://github.com/Aider-AI/aider/releases)
-- OpenHands: [OpenHands/OpenHands releases](https://github.com/OpenHands/OpenHands/releases)
-- Claude: [Claude app release notes](https://support.claude.com/en/articles/12138966-release-notes)
-- Gemini: [Gemini Apps release notes](https://gemini.google/us/release-notes/?hl=en)
-- DeepSeek API: [official API change log](https://api-docs.deepseek.com/updates/)
-- ElevenLabs: [official changelog](https://elevenlabs.io/docs/changelog)
-- Lovable: [official product changelog](https://docs.lovable.dev/changelog)
-- v0: [official product changelog](https://v0.app/changelog)
-- Replit: [official weekly updates](https://docs.replit.com/updates)
-- Ollama: [ollama/ollama releases](https://github.com/ollama/ollama/releases)
-- Dify: [langgenius/dify releases](https://github.com/langgenius/dify/releases)
-- Open WebUI: [open-webui/open-webui releases](https://github.com/open-webui/open-webui/releases)
-- Suno: [official release notes](https://suno.com/release-notes)
-- Runway: [official changelog](https://runway.com/changelog)
-- Midjourney: [official updates](https://updates.midjourney.com/)
-- Gamma: [official public changelog](https://ideas.gamma.app/changelog)
-- Granola: [official update summaries](https://www.granola.ai/updates)
-- Google Antigravity: [App and original IDE releases](https://antigravity.google/docs/changelog)
-- Manus: [official public updates](https://www.manus.im/updates)
-- OpenClaw: [official curated release summaries](https://docs.openclaw.ai/releases)
-- OpenCode: [official paginated changelog](https://opencode.ai/changelog)
-- Descript: [official public changelog](https://feedback.descript.com/changelog)
-- HeyGen: [official public updates](https://heygen.noticeable.news/)
-- Synthesia: [official product updates](https://www.synthesia.io/updates)
-- Qoder: [unified app changelog](https://changelog.qoder.com/app)
-- Kimi Code: [official English changelog](https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md)
-- Microsoft 365 Copilot: [official release notes](https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes)
-- Notion: [official release archive](https://www.notion.com/releases)
-- Z.ai API: [official model announcements](https://docs.z.ai/release-notes/new-released)
-- Krea: [official changelog](https://www.krea.ai/docs/changelog)
-- Recraft: [official public changelog](https://feedback.recraft.ai/changelog)
-- Raycast: [official platform changelogs](https://www.raycast.com/changelog)
-- Devin: [official annual release archives](https://docs.devin.ai/release-notes/overview)
-- LM Studio: [official stable changelog](https://lmstudio.ai/changelog/lmstudio)
-- AnythingLLM: [official application releases](https://github.com/Mintplex-Labs/anything-llm/releases)
-- Superwhisper: [official platform changelogs](https://superwhisper.com/changelog)
-- Wispr Flow: [official What's New archive](https://wisprflow.ai/whats-new)
-
-`_scripts/sources.yaml` is the shared product catalog for collection, public pages,
-search, graph and timeline filters. It now tracks 45 products across consumer
-assistants, music, image and video generation, presentations, meeting notes,
-agents, app building, dictation, local-model tools and developer tools.
-GitHub sources use `include_prereleases: false` and `tag_pattern` to exclude preview
-builds, separately tagged packages and temporary CI uploads. Larger asset feeds use
-smaller API pages to avoid timeouts.
-
-The app collectors preserve explicit publication dates from official HTML and
-Markdown. ElevenLabs traverses its full changelog index instead of the 20-entry
-Markdown window; Replit traverses dated update URLs in its official sitemap and
-verifies each page's heading against that date. Missing pages, malformed dates and
-duplicate identities fail the source, so a partial archive cannot be reconciled as
-complete. Navigation, hosting widgets and code examples are excluded.
-
-Midjourney traverses its posts sitemap and uses each article's publication date.
-Gamma traverses cumulative published-entry pages; Manus follows the public update
-cursor and checks the reported total. OpenCode follows every older-updates page.
-OpenClaw collects the curated documentation index and dates each version from the
-matching stable GitHub release, rather than interpreting its version as a date.
-Granola records the dated summaries on its update index. Antigravity covers its
-App and original IDE; separately versioned CLI, SDK and editor extensions are excluded.
-
-Descript, Recraft, HeyGen, Synthesia and Notion traverse their public archives;
-title-only or summary-only coverage is labeled per source. Notion's explicit
-coming-soon blocks are excluded from shipped-change cards. Microsoft 365 Copilot
-uses the all-features tab and preserves app scope. Qoder covers its unified app;
-Kimi Code and Z.ai API use their dated official notes.
-
-Krea preserves same-day announcements separately. Raycast and Superwhisper retain
-platform-qualified versions across all configured platform archives. Devin reads
-the annual archives and verifies that they cover every recent overview date;
-Desktop remains under the existing Windsurf entry. LM Studio checks its stable
-API's pagination and reported total, retaining builds under their version date.
-Wispr Flow uses visible publication dates and preserves platform scope.
-
-Coverage limits are carried into each product page and About. Claude and Gemini
-app histories are distinct from their coding tools; DeepSeek API represents its API
-change log; Replit includes related development-platform changes. Available-endpoint
-coverage does not establish a product's launch date or lifetime history. Continue
-and Tabby remain disabled.
-
-## Daily incremental updates
-
-The scheduled GitHub workflow runs `python -m _scripts.operations --mode generate`
-(see [M3 operations](#m3-operations)): a full collection of every source with
-reconciliation, `--allow-partial` so one failed source keeps its archive while the
-others update, and every test and build gate in an isolated copy. The local CLI below
-is the strict variant for development and replays:
+## 采集命令
 
 ```bash
-python _scripts/run_pipeline.py
+# 增量采集全部 22 个产品（默认每源最近 30 条）
+python -m pipeline.collect
+
+# 指定产品全量采集
+python -m pipeline.collect --products cursor,orca --full
+
+# 仅拉取并报告，不写盘
+python -m pipeline.collect --products claude --dry-run
+
+# ChatGPT 遇到 403 时使用浏览器保存的官方页面快照
+python -m pipeline.collect --products chatgpt --snapshot chatgpt=/abs/path/chatgpt.html
 ```
 
-By default each source collects its recent window (up to 30 releases). The pipeline
-merges that batch with historical Release and Change records read directly from
-Markdown, then rebuilds the full managed product/theme indexes and relations.
-Missing items in a recent window are not retired. A successful identical run reports
-`no-change`; an HTTP error or unexpected empty source response reports failure and
-leaves the vault unchanged.
-
-Dates default to the execution day in `Asia/Shanghai`. Use `--timezone UTC` to change
-the clock or `--today YYYY-MM-DD` for a historical replay. Source fetch timestamps
-are recorded separately in UTC. Silence analysis uses merged history only for
-sources successfully observed in this run.
-
-Run IDs are generated automatically. An explicit `--run-id NAME` must be unused;
-retry with a fresh ID to preserve previous diagnostics. `--root /path/to/vault`
-selects another vault containing `_scripts` configuration, independently of the
-shell's current directory.
-
-## Full historical backfill and reconciliation
+为避免 GitHub API 匿名限流（每小时 60 次），采集 GitHub Releases 来源时建议设置只读令牌：
 
 ```bash
-python _scripts/run_pipeline.py \
-  --backfill chatgpt,claude-code,cursor \
-  --reconcile
+export CHRONOLOG_GITHUB_READ_TOKEN=...
 ```
 
-`--backfill` without a product list selects all enabled sources. `--reconcile`
-requires a successful, unlimited full collection for every selected source. Only
-that selected scope is reconciled: missing identities are preserved as
-`superseded: true`, while unselected sources and pending-review records are protected.
-An RSS feed window is not proof of complete history and cannot authorize reconciliation.
-“Complete” means the available endpoint was traversed, not proof of lifetime coverage.
+## LLM 处理与评测命令
 
-Without `--reconcile`, even a full collection only adds or updates identities. Use a
-rehearsal copy to inspect the effect of a first migration or intentional retirement
-of records before applying it to your working archive.
-
-The ChatGPT Help Center may return a Cloudflare `403`. Save a browser-rendered copy
-of the official page outside the new run directory, then supply it explicitly:
+复制 `.env.example` 为 `.env` 并填入 `OPENAI_API_KEY` 后即可运行：
 
 ```bash
-python _scripts/run_pipeline.py \
-  --backfill chatgpt,claude-code,cursor \
-  --snapshot chatgpt=/absolute/path/chatgpt-release-notes.html \
-  --reconcile
+# 对指定产品最近 N 条发布试跑 Stage 1 抽取（不写盘）
+python -m pipeline.process --products claude-code,cursor --limit 3 --dry-run
+
+# 运行 50 条分层金标准评测并打印误差诊断
+python -m pipeline.eval.benchmark --models gpt-6-luna@medium gpt-6-luna@low --workers 8 --show-errors
+
+# 运行 Stage 2 首次出现候选裁定并生成审校清单
+python -m pipeline.firsts --model gpt-6.2-sol --reasoning-effort low --audit-md docs/redesign-2026-12/firsts-audit.md
+
+# 运行 Stage 3（新能力提议）+ Stage 4（周报草稿与 PR 审阅包）
+python -m pipeline.weekly run --week 2026-w50 --pr-body _runs/weekly-2026-w50-pr.md
+
+# 本地预览 Buttondown 邮件排版（不发网络请求）
+python -m pipeline.weekly buttondown --week 2026-w49 --dry-run --md-out _runs/email-2026-w49.md
+
+# M5 内测：仅发送草稿预览邮件给自己（需设置 BUTTONDOWN_API_KEY 与 BUTTONDOWN_TEST_EMAIL）
+python -m pipeline.weekly buttondown --week 2026-w49 --mode test
 ```
 
-The pipeline copies this input to the run's `00-snapshots/` directory and records its
-hash, original path and file modification time. The modification time is not proof
-of when the browser fetched the page; retain that provenance with the original input.
-The override affects only ChatGPT; the other selected sources still use live endpoints.
-A historical snapshot is not a fresh observation of the upstream site.
+## 目录结构
 
-## Failure gates, review and recovery
-
-Any requested source failure (unless `--allow-partial` is given, as in the daily
-workflow), invalid extracted card (Round 1 DLQ), machine-region conflict, broken link
-or failed publication-set check blocks publication. Pending theme candidates are
-normal review work, not validation failures.
-
-Theme classification is local and reproducible. `_scripts/themes.yaml` defines the
-vocabulary; its `context_aliases` (plan, platform and audience names such as Team,
-Enterprise or iOS) decide a theme only when nothing else in the line matches.
-`_scripts/backfill_review.yaml` records stable-ID decisions. The pipeline
-does not call an external LLM API. Pending records persist as draft Markdown under
-`_review/`, excluded from Quartz. Successful re-extraction after a vocabulary or
-review-decision update promotes them; resolved review records and notes remain under
-`_review/resolved/`. Published facts also persist in machine-owned `record` frontmatter,
-so deleting completed run JSON does not remove historical inputs. Human regions,
-custom frontmatter and `human_overrides` remain preserved; `human_overrides` is not
-yet applied to titles or themes (review 2026-10-31, item 8), so correct a card's theme
-with a decision in `_scripts/backfill_review.yaml`.
-
-Inspect `_pipeline/<run-id>/` for:
-
-- `manifest.json`: source status, scope/completeness, evaluation date, phase and outcome.
-- `01-collected/` and `02-extracted/`: the current batch and theme candidates.
-- `03-merged/`: reconstructed historical inputs plus the new batch.
-- `03a-analyzed-per/`, `03b-analyzed-cross/`, `03c-silence/`: merged analyses.
-- `04-validated/`: full-vault link checks and any writer conflicts.
-- `stage/`: unpublished or successfully verified staging output.
-
-Invalid extracted cards are retained at `_pipeline/dlq/<run-id>-failed.json`.
-On failure, fix the source/input or restore the intended machine-owned region and
-rerun with a new run ID. Put editorial changes outside machine regions or in
-`human_overrides` rather than removing `machine_hash` to bypass a conflict.
-
-Publication journals `_pipeline/transaction.json` and its backup before replacing
-files. Ordinary exceptions and handled interrupts trigger rollback. After process
-termination, the next run recovers the unfinished transaction first. To recover
-without collecting new data:
-
-```bash
-python _scripts/run_pipeline.py --recover-only
 ```
-
-A journal already marked committed is cleaned up without reverting its content.
-If a file was edited after interruption or a backup is corrupt, recovery stops and
-identifies the conflict; preserve the journal and backups, save the conflicting edit,
-and resolve it before retrying. Never delete `_pipeline/` while a run or transaction
-is active. Keep acceptance evidence elsewhere before deleting completed runs.
-
-Each file replacement is atomic; the entire multi-file vault is not a filesystem
-snapshot. Run builds after the pipeline exits successfully. A second pipeline is
-blocked by the vault lock, and edits detected during preparation prevent publication.
-
-## Isolated fixture development
-
-Fixture data must use a separate, initially empty vault. For example, from the
-repository root:
-
-```bash
-fixture_root="$(mktemp -d /tmp/chronolog-fixture.XXXXXX)"
-mkdir -p "$fixture_root/_scripts" "$fixture_root/tests"
-cp _scripts/*.yaml "$fixture_root/_scripts/"
-cp -R tests/fixtures "$fixture_root/tests/fixtures"
-python _scripts/run_pipeline.py --root "$fixture_root" --fixture \
-  --today 2026-06-26 --reconcile
+data/
+  products.yaml         22 个产品的元数据、形态、线路色、覆盖说明与来源配置
+  capabilities.yaml     能力注册表（60 条已审定能力：30 核心 + 30 扩展）
+  releases/*.jsonl      各产品的原始发布记录（按 date, id 排序，幂等合并）
+  changes/*.jsonl       LLM 拆分后的 24,500 条变化记录（硬约束守卫通过）
+  eval/                 M2 50 条分层评测样本与人工审定金标准（sample_50.yaml / gold_50.yaml）
+  firsts.yaml           759 格已审定的能力 × 产品首次出现记录（443 confirmed + 316 pre_coverage）
+  overrides.yaml        人工更正（LLM 重跑不覆盖）
+content/
+  weekly/               人写的周报 Markdown（含创刊样刊 2026-w49.md）
+  capabilities/         可选的能力综述
+  products/             可选的产品简介
+site/
+  src/pages/            Astro 静态路由（首页、周报、能力矩阵与详情、产品、发布锚点、方法论、RSS、v1 重定向、404）
+  src/components/       A2 视觉组件（DiffusionChart、MatrixTable、ChangeItem、RedirectPage）
+  src/lib/              构建期数据加载、WCAG 对比度计算与 v1 重定向映射
+  src/styles/a2.css     A2 期刊排印 + 产品线路色样式表
+DESIGN.md               ChronoLog v2 视觉设计系统规范（配 .impeccable/design.json）
+pipeline/
+  collect/              官方来源采集器、目录校验、JSONL 存储与 CLI
+  llm/                  OpenAI Provider、结构化输出、磁盘缓存与价格估算
+  process/              Stage 1 提示词与 Schema、硬约束守卫、分块抽取与合并存储
+  firsts/               Stage 2 首次出现证据汇集、强模型裁定与审校台账
+  weekly/               Stage 3 新能力提议、Stage 4 周报草稿、Buttondown 邮件发送器
+  eval/                 分层抽样脚本与多模型基准评测框架
+  migrate/              v1 原始归档导入脚本
+  validate.py           数据层结构与一致性校验（含 changes 逐字引文与能力守卫）
+tests/                  单元测试与仓库数据校验测试
 ```
-
-The main pipeline rejects a fixture run against an archive containing live releases.
-Individual stage scripts are debugging tools; calling `writer.py` directly bypasses
-the transactional orchestrator and should only be done in disposable vaults.
-
-## Offline replay and M1 verification
-
-A saved collection from the new collector can be replayed without network access:
-
-```bash
-python _scripts/run_pipeline.py --root /absolute/path/to/disposable-vault \
-  --collection /absolute/path/to/releases.json --today 2026-08-01
-```
-
-The file must include `mode`, per-source status, count, timestamp and completeness.
-Old JSON without that metadata is rejected; it cannot silently authorize full
-reconciliation. Replay source metadata is an explicit input contract, not an
-independent audit of the upstream site's completeness.
-
-For the M1 full → incremental → repeat → failure/recovery rehearsal on the historical
-648-release snapshot, use the dedicated verification script. It copies the real
-vault, removes prior run JSON between steps, and checks that source files stay unchanged:
-
-```bash
-python tests/manual/verify_m1_replay.py \
-  --collection _pipeline/full-backfill-2026-08-01/01-collected/releases.json \
-  --output /tmp/chronolog-m1-replay
-```
-
-The output directory must not exist. This historical input is ignored by Git and must
-be supplied separately in another checkout; unit regressions remain fully offline.
-Results and reports are saved under the output directory.
-
-## Quartz site
-
-```bash
-npm install
-npx quartz build
-```
-
-Quartz reads the repository-root vault. `content/` is an ignored, disposable artifact
-from older builds. `_pipeline/`, `_review/`, `_scripts/`, tests and docs are not published.
-The source-catalog filter excludes disabled products, fixture records and superseded
-records from HTML, search, explorer and graph. Historical Markdown
-remains available locally; there is no public archive route for retired records.
-
-Preview locally:
-
-```bash
-npx quartz build --serve
-```
-
-## M2 content verification
-
-The 2026-10-13 refresh contains 787 releases from ChatGPT, Claude Code and Cursor.
-Source acquisition time and release date are separate on the home and product pages.
-ChatGPT uses a dated official browser snapshot; Claude Code Releases starts at
-v2.0.73 and is not a complete lifetime history. Since W2 a release yields one card per
-feature section and theme digests for long lists, without a per-release cap (About
-page, "How cards are made"); pending themes stay in `_review/`.
-
-[Acceptance evidence](docs/acceptance/m2-2026-10-13.md) includes the compressed
-source corpus, golden samples, actual publication checks and reproduction commands.
-The user accepted the [human review packet](docs/acceptance/m2-review-packet.md) on
-2026-10-13. M2 is complete; M3 operations remain pending. This acceptance covers
-the fixed samples and three narratives, not every candidate in `_review/`.
-
-Cited narratives live in `_scripts/editorial.yaml`; evidence IDs must exist in the
-merged release set before product eras render. `m2_review.yaml` records specific
-semantic corrections. Chronology does not automatically create `evolves_from` or
-claim that one product adopted another's capability. Theme timelines are navigable
-year lists, with two curated research summaries.
-
-
-## M3 operations
-
-[M3 runbook](docs/m3-operations.md) covers repository setup, the daily review PR,
-ChatGPT snapshots, source failure isolation, the pipeline health issue, reviewed-commit
-deployment and evidence retention. [Implementation evidence](docs/acceptance/m3-2026-10-13.md)
-separates local checks from real daily runs; continuous runs (C1), failure-recovery
-drills (C3) and handoff (C5) remain open.
-
-The `Quality` workflow runs tests, golden samples, Vault validation, Quartz and
-actual publication/RSS checks on every PR. `Generate review candidate` works in an
-isolated copy and updates `codex/chronolog-updates` only after its gates pass.
-Generation has read-only repository permissions. A separate publisher uses the
-job-scoped `GITHUB_TOKEN` to push content, maintain a bot-authored PR and explicitly
-dispatch Quality for its exact head. No bot account or long-lived PAT is required.
-Timestamp-only acquisition changes produce a run report without opening a PR;
-an existing PR still gets Quality dispatched to recover a previous trigger failure.
-`Deploy reviewed site` accepts merged commits whose PR final head received human
-approval; direct pushes do not deploy.
-
-Local validation without changing the Vault:
-
-```bash
-.venv/bin/python -m _scripts.operations --mode check \
-  --run-id local-quality-001 --output _pipeline/local-quality-001
-```
-
-Set `CHRONOLOG_BASE_URL=host/path` for the intended deployment. RSS is enabled and
-checked against the active search index. The reviewed Pages deployment is live at
-https://wang-shuo.github.io/chronolog/; repository permissions and branch protection
-are configured, and daily generation uses job-scoped temporary credentials.
-
-The ChatGPT Help Center answers automated requests with HTTP 403. Daily generation no
-longer works around that by default: ChatGPT keeps its reviewed archive, is marked
-delayed, and is refreshed from a manual browser snapshot (runbook section 3). Setting
-the repository variable `CHRONOLOG_BROWSER_FALLBACK=true` re-enables the automatic
-headed-Chrome capture. A source that fails keeps its archive while complete healthy
-sources continue; all-source failure or a missing historical baseline still blocks
-generation. Content changes retain human review.
-
-After each scheduled generation a `notify` job maintains one issue, "ChronoLog
-pipeline health": it opens (assigned to the repository owner) or comments while a run
-failed, a source's reviewed data is older than its `max_staleness_days` in
-`_scripts/sources.yaml`, or the review PR has waited three days, and closes on
-recovery. Failed runs and stale sources also turn the run red. Page views are counted
-with GoatCounter only when the repository variable `CHRONOLOG_GOATCOUNTER_CODE` is set.
-See the [M3 operations runbook](docs/m3-operations.md).

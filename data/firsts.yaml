@@ -1,0 +1,5321 @@
+# 能力 × 产品的首次出现记录（由 Stage 2 候选生成与人工确认维护）
+#
+# 状态说明：
+#   - confirmed:    已人工确认的首次出现（矩阵展示 date，必须指向有效 change_id 与原文）
+#   - pre_coverage: 能力早于该产品 coverage.start 已存在（矩阵展示“覆盖前”）
+#   - candidate:    Stage 2 待人工审核的候选（不展示在公开矩阵中）
+#
+firsts:
+- capability: agent-teams
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-07-30-c2f262d2
+  date: '2026-07-30'
+  note: 最早记录是 SSH 远端 Codex 会话接入既有的 Orca 多 Agent 协同，并非首次推出团队协作。
+  evidence_count: 26
+- capability: agent-teams
+  product: claude-code
+  status: confirmed
+  change_id: claude-code-2026-02-05-a2cfefc7
+  date: '2026-02-05'
+  note: 更早记录仅调整队友消息格式，v2.1.32 首次明确推出可启用的 Agent teams 研究预览版。
+  evidence_count: 44
+- capability: agent-teams
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2026-02-12-328b9f51
+  date: '2026-02-12'
+  note: 2.50.0 首次明确支持多 Agent 协作，并提供团队创建、删除和消息发送工具。
+  evidence_count: 137
+- capability: agent-teams
+  product: codex-cli
+  status: confirmed
+  change_id: codex-cli-2026-03-26-dda6fe46
+  date: '2026-03-26'
+  note: 此前仅记录跨会话控制和角色预设，这条首次明确支持子 Agent 之间的结构化通信。
+  evidence_count: 5
+- capability: agent-teams
+  product: devin
+  status: confirmed
+  change_id: devin-2024-09-03-568df3c3
+  date: '2024-09-03'
+  note: MultiDevin 首次上线时，负责人 Devin 向各成员分派任务，并将成功结果合并到同一分支或拉取请求。
+  evidence_count: 3
+- capability: agent-teams
+  product: google-antigravity
+  status: confirmed
+  change_id: google-antigravity-2026-11-09-ee7c0d40
+  date: '2026-11-09'
+  note: 官方首次宣布可使用 /swarm，通过共享消息板协调多个子 Agent 完成长周期任务。
+  evidence_count: 4
+- capability: agent-teams
+  product: kimi-code
+  status: confirmed
+  change_id: kimi-code-2026-06-09-7eb67836
+  date: '2026-06-09'
+  note: 覆盖期内最早的记录明确新增 `/swarm` 命令，可运行 Agent 团队并实时查看进度。
+  evidence_count: 15
+- capability: agent-teams
+  product: orca
+  status: confirmed
+  change_id: orca-2026-04-29-cc1802e1
+  date: '2026-04-29'
+  note: 最早的稳定版记录明确新增“Agent 间编排系统”，早于 Claude Agent Teams 原生面板入口。
+  evidence_count: 69
+- capability: agent-teams
+  product: qoder
+  status: confirmed
+  change_id: qoder-2026-09-23-15e3df6d
+  date: '2026-09-23'
+  note: 首条记录面向企业与团队版推出 Agent Teams，支持由团队负责人分派任务并协调成员。
+  evidence_count: 7
+- capability: apps-connectors
+  product: chatgpt
+  status: confirmed
+  change_id: chatgpt-2025-05-08-f19752e0
+  date: '2025-05-08'
+  note: 最早明确可用的连接器是向 Team 用户全球开放的 GitHub 深度研究接入，更早条目仅描述文件上传。
+  evidence_count: 53
+- capability: apps-connectors
+  product: claude
+  status: confirmed
+  change_id: claude-2025-09-03-9126c4f9
+  date: '2025-09-03'
+  note: 最早记录以“can now connect”宣布移动端可连接应用并起草日历事件，属于新增应用操作。
+  evidence_count: 49
+- capability: apps-connectors
+  product: devin
+  status: pre_coverage
+  change_id: devin-2025-03-19-f089e3cf
+  date: '2025-03-19'
+  note: 最早记录仅将 GitHub 连接扩展至同一账户下的多个组织，未记录连接器能力的首次推出。
+  evidence_count: 26
+- capability: apps-connectors
+  product: gemini
+  status: confirmed
+  change_id: gemini-2023-05-10-2a442215
+  date: '2023-05-10'
+  note: Bard 首次新增一键将生成内容直接写入 Google Docs 和 Gmail 的选项，符合应用写入动作的计入标准。
+  evidence_count: 22
+- capability: apps-connectors
+  product: microsoft-365-copilot
+  status: pre_coverage
+  change_id: microsoft-365-copilot-2026-01-13-32aad1a8
+  date: '2026-01-13'
+  note: 首条记录扩展至 Dropbox，同批次改进既有 ServiceNow 连接器的模板摄取，表明连接器能力在覆盖前已存在。
+  evidence_count: 50
+- capability: apps-connectors
+  product: openhands
+  status: pre_coverage
+  change_id: openhands-2026-10-08-570b3bc0
+  date: '2026-10-08'
+  note: 最早记录仅修复应用安装或更新失败时的提示，后续仅扩展托管应用授权和分发，未记录首次推出。
+  evidence_count: 3
+- capability: auto-model
+  product: chatgpt
+  status: confirmed
+  change_id: chatgpt-2025-08-07-f3b868a5
+  date: '2025-08-07'
+  note: GPT-5 上线时即为登录用户启用「auto-switching system」，早于 Auto 模式选项的推出。
+  evidence_count: 12
+- capability: auto-model
+  product: claude-code
+  status: confirmed
+  change_id: claude-code-2026-05-27-c41a20f9
+  date: '2026-05-27'
+  note: 此前的 auto mode 指审批自动化，此条首次宣布主模型找不到时自动切换到配置的备用模型。
+  evidence_count: 21
+- capability: auto-model
+  product: codebuddy-code
+  status: pre_coverage
+  change_id: codebuddy-code-2026-05-24-ae87fbb8
+  date: '2026-05-24'
+  note: 最早记录已在修复 auto 模型的 thinking 字段被过早清理的问题，后续仅见路由与回退改进，未见首次推出记录。
+  evidence_count: 4
+- capability: auto-model
+  product: codex-cli
+  status: pre_coverage
+  change_id: codex-cli-2026-02-17-79c84ac5
+  date: '2026-02-17'
+  note: 最早记录仅为已有的模型重路由事件新增客户端通知，未记录路由能力本身的推出。
+  evidence_count: 1
+- capability: auto-model
+  product: cursor
+  status: confirmed
+  change_id: cursor-2025-03-11-005a7dac
+  date: '2025-03-11'
+  note: 0.47.x 首次介绍 Auto select model，按任务及模型性能、速度和可用性自动选模。
+  evidence_count: 10
+- capability: auto-model
+  product: gemini-cli
+  status: confirmed
+  change_id: gemini-cli-2025-09-24-0fc0b4e7
+  date: '2025-09-24'
+  note: v0.6.0 首次宣布引入基于分类器的模型路由策略，后续记录才宣布启用模型路由。
+  evidence_count: 27
+- capability: auto-model
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2026-04-17-adfaba75
+  date: '2026-04-17'
+  note: 最早记录宣布可选择 `auto`，由 Copilot 为每个会话自动挑选最佳可用模型。
+  evidence_count: 21
+- capability: auto-model
+  product: microsoft-365-copilot
+  status: confirmed
+  change_id: microsoft-365-copilot-2026-02-24-571a0c49
+  date: '2026-02-24'
+  note: 官方宣布声明式代理现已支持自动选择模型，而非仅升级至 GPT-5.1。
+  evidence_count: 1
+- capability: auto-model
+  product: opencode
+  status: confirmed
+  change_id: opencode-2026-11-10-ec432b9b
+  date: '2026-11-10'
+  note: 此前仅提及回退时查找近期模型，此条首次明确可选择 Auto，由 Copilot 路由器按会话选模。
+  evidence_count: 2
+- capability: auto-model
+  product: openhands
+  status: confirmed
+  change_id: openhands-2025-09-09-d0616883
+  date: '2025-09-09'
+  note: 最早记录明确宣布新增在同一智能体运行轨迹中跨不同大语言模型路由的支持。
+  evidence_count: 6
+- capability: auto-model
+  product: qoder
+  status: confirmed
+  change_id: qoder-2026-08-27-2c424cf4
+  date: '2026-08-27'
+  note: 覆盖首日的 0.1.0 版已推出可自动平衡质量、速度和成本的模型路由。
+  evidence_count: 2
+- capability: auto-model
+  product: qoder-cn
+  status: pre_coverage
+  change_id: qoder-cn-2026-07-10-370f211f
+  date: '2026-07-10'
+  note: 唯一记录是“修复多模态输入自动转 Auto 模型的问题”，表明 Auto 模式已存在，但未记录其首次推出。
+  evidence_count: 1
+- capability: auto-model
+  product: windsurf
+  status: confirmed
+  change_id: windsurf-2026-04-06-d1eb346d
+  date: '2026-04-06'
+  note: 首条记录推出动态模型选择，明确说明系统会按任务自动选择底层模型。
+  evidence_count: 3
+- capability: autonomy-modes
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-08-05-cf15aef1
+  date: '2026-08-05'
+  note: 最早记录仅将已有 Full Access 的授权说明改为分类权限清单，未记录该模式的推出。
+  evidence_count: 1
+- capability: autonomy-modes
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-01-09-4ad6678f
+  date: '2026-01-09'
+  note: 最早记录仅新增 Shift+Tab 快捷键来选择既有的自动接受编辑档位，归档未记录该能力首次推出。
+  evidence_count: 115
+- capability: autonomy-modes
+  product: cline
+  status: confirmed
+  change_id: cline-2025-05-18-2efc2573
+  date: '2025-05-18'
+  note: 首次新增可随时开关的自动批准档位，关闭时保留操作设置；更早的选项仅针对命令。
+  evidence_count: 10
+- capability: autonomy-modes
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2025-12-19-8da213ca
+  date: '2025-12-19'
+  note: 归档最早记录明确新增 `-y` 参数，可跳过所有工具执行确认提示。
+  evidence_count: 32
+- capability: autonomy-modes
+  product: codex-cli
+  status: pre_coverage
+  change_id: codex-cli-2025-09-05-644caa09
+  date: '2025-09-05'
+  note: 最早记录仅修复 Windows 下 Full Access 模式仍要求审批的问题，后续新增项并非自主级别的首次推出。
+  evidence_count: 15
+- capability: autonomy-modes
+  product: cursor
+  status: confirmed
+  change_id: cursor-2024-12-17-a8471a7d
+  date: '2024-12-17'
+  note: 归档首次推出 Yolo Mode，明确说明该模式可让 Agent 自动运行终端命令。
+  evidence_count: 12
+- capability: autonomy-modes
+  product: gemini-cli
+  status: confirmed
+  change_id: gemini-cli-2025-08-13-0571d226
+  date: '2025-08-13'
+  note: v0.1.20 首次明确记录新增 --approval-mode 启动参数，用于选择审批模式。
+  evidence_count: 16
+- capability: autonomy-modes
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2026-01-13-9ba0926e
+  date: '2026-01-13'
+  note: 最早记录明确新增 --allow-all 和 --yolo 启动参数，可一次性启用全部权限。
+  evidence_count: 63
+- capability: autonomy-modes
+  product: google-antigravity
+  status: confirmed
+  change_id: google-antigravity-2025-12-08-5fdde324
+  date: '2025-12-08'
+  note: 最早记录明确新增 Secure mode，要求所有 Agent 操作均经人工审核，属于命名的审批档位。
+  evidence_count: 6
+- capability: autonomy-modes
+  product: kimi-code
+  status: pre_coverage
+  change_id: kimi-code-2026-05-28-171597fe
+  date: '2026-05-28'
+  note: 最早记录只为自动权限模式新增命令和启动参数，同版修复还提到旧版 YOLO 设置，表明该能力早于归档覆盖。
+  evidence_count: 15
+- capability: autonomy-modes
+  product: opencode
+  status: confirmed
+  change_id: opencode-2025-12-29-1530e05b
+  date: '2025-12-29'
+  note: 归档最早记录明确新增桌面端 auto-accept edits 开关，让用户可切换至自动接受编辑模式。
+  evidence_count: 7
+- capability: autonomy-modes
+  product: orca
+  status: confirmed
+  change_id: orca-2026-06-17-03246a17
+  date: '2026-06-17'
+  note: 早期记录仅将 YOLO 设为启动默认值，v1.4.73 首次明确新增可切换的 Agent 权限模式控制。
+  evidence_count: 13
+- capability: autonomy-modes
+  product: qoder
+  status: pre_coverage
+  change_id: qoder-2026-09-23-7c914f34
+  date: '2026-09-23'
+  note: 最早记录仅修复任务运行中切换到 Full Access 时的卡顿，归档未记录该模式首次推出。
+  evidence_count: 2
+- capability: autonomy-modes
+  product: qoder-cn
+  status: confirmed
+  change_id: qoder-cn-2025-09-22-4471a7a8
+  date: '2025-09-22'
+  note: 最早候选明确宣布“新增全自动执行模式”，首次为编程智能体提供可开启的自动执行档位。
+  evidence_count: 2
+- capability: autonomy-modes
+  product: t3-code
+  status: confirmed
+  change_id: t3-code-2026-07-27-8c98bf12
+  date: '2026-07-27'
+  note: v0.0.29 明确为 Codex 和 Claude 新增 Auto 运行模式，由 AI 审核审批请求。
+  evidence_count: 19
+- capability: autonomy-modes
+  product: windsurf
+  status: pre_coverage
+  change_id: windsurf-2025-11-13-b365d72f
+  date: '2025-11-13'
+  note: 最早记录已在修复启用 Turbo Mode 后 PowerShell 无法执行命令的问题，归档未见该模式的推出记录。
+  evidence_count: 3
+- capability: background-agents
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-01-13-0f3f43c5
+  date: '2026-01-13'
+  note: 最早记录仅改进单个后台任务运行时的详情入口，后续推出的是动态工作流，而非后台 Agent 本身。
+  evidence_count: 207
+- capability: background-agents
+  product: cline
+  status: confirmed
+  change_id: cline-2026-10-16-71184c0c
+  date: '2026-10-16'
+  note: 官方首次逐步推出可在设置中启用的云端会话，任务在编辑器关闭后仍继续运行，完成时会发送通知。
+  evidence_count: 3
+- capability: background-agents
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2026-04-07-8d5e464d
+  date: '2026-04-07'
+  note: 此前仅记录后台子任务向主 Agent 回传结果，此条首次明确支持用 `--bg` 启动并独立管理后台任务会话。
+  evidence_count: 38
+- capability: background-agents
+  product: codex-cli
+  status: confirmed
+  change_id: codex-cli-2025-10-03-ef553b48
+  date: '2025-10-03'
+  note: 覆盖范围内首次推出实验性的 `codex cloud` 命令，可用于管理云端任务。
+  evidence_count: 11
+- capability: background-agents
+  product: cursor
+  status: confirmed
+  change_id: cursor-2025-05-15-3541b3f4
+  date: '2025-05-15'
+  note: Cursor 0.50 首次推出可在独立远程环境中并行运行的后台 Agent，随后 1.0 才向所有用户开放。
+  evidence_count: 67
+- capability: background-agents
+  product: devin
+  status: pre_coverage
+  change_id: devin-2024-11-22-7c2fced1
+  date: '2024-11-22'
+  note: 最早记录已可从 IDE 交付异步任务并稍后审核，后续才向所有工程团队开放，未记录异步能力本身的首发。
+  evidence_count: 5
+- capability: background-agents
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2025-10-28-6dc17cb3
+  date: '2025-10-28'
+  note: 官方首次在 CLI 中新增 `/delegate`，可将任务异步委派给 Copilot coding agent，由其在后台完成并自动创建 PR。
+  evidence_count: 37
+- capability: background-agents
+  product: google-antigravity
+  status: confirmed
+  change_id: google-antigravity-2026-11-03-6dbf02bd
+  date: '2026-11-03'
+  note: 官方开始向订阅用户推出在云端而非本机运行对话的 Remote agents，更早的后台任务修复未证实此能力。
+  evidence_count: 6
+- capability: background-agents
+  product: kimi-code
+  status: pre_coverage
+  change_id: kimi-code-2026-05-29-05594628
+  date: '2026-05-29'
+  note: 最早记录已在修复后台 Agent 的终止状态与恢复通知，后续也只有改进，表明该能力在覆盖前已存在。
+  evidence_count: 11
+- capability: background-agents
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2026-05-27-676009ed
+  date: '2026-05-27'
+  note: 最早记录仅称实验性后台 Agent 改为主动推送更新，后续也只是扩展既有能力，未见首发记录。
+  evidence_count: 5
+- capability: background-agents
+  product: openhands
+  status: pre_coverage
+  change_id: openhands-2026-10-22-840afa64
+  date: '2026-10-22'
+  note: 唯一记录仅修复云端启动任务就绪后的会话列表刷新，证明该能力已存在，但未记录其首次上线。
+  evidence_count: 1
+- capability: background-agents
+  product: qoder
+  status: confirmed
+  change_id: qoder-2026-11-25-c3c610e5
+  date: '2026-11-25'
+  note: 首条仅涉及云端 Agent 管理，随后才明确支持在桌面端创建或继续云端任务并查看生成文件。
+  evidence_count: 3
+- capability: background-agents
+  product: windsurf
+  status: confirmed
+  change_id: windsurf-2026-04-15-621821ff
+  date: '2026-04-15'
+  note: 该版本首次宣布 Devin 云端 Agent 可直接在 Windsurf 内使用，并在独立虚拟机上执行委派任务。
+  evidence_count: 6
+- capability: browser-use
+  product: chatgpt
+  status: confirmed
+  change_id: chatgpt-2026-07-09-c28fdcc2
+  date: '2026-07-09'
+  note: 新版桌面应用推出内置浏览器，明确支持 ChatGPT 从网站收集信息并操作受支持的网页工具。
+  evidence_count: 12
+- capability: browser-use
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-07-27-03935881
+  date: '2026-07-27'
+  note: 最早记录已称 Claude 模式使用浏览器工具时不再逐项确认权限，随后新增的是内嵌浏览器的自动化操作。
+  evidence_count: 21
+- capability: browser-use
+  product: claude
+  status: confirmed
+  change_id: claude-2025-08-26-e55df970
+  date: '2025-08-26'
+  note: 归档中最早的上线记录推出了实验性 Chrome 扩展，使 Claude 能读取、点击和浏览网站。
+  evidence_count: 30
+- capability: browser-use
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-01-07-d16791be
+  date: '2026-01-07'
+  note: 最早记录已在修复 Claude in Chrome 集成的 macOS 签名警告，后续仅扩展至 VSCode，未记录首次推出。
+  evidence_count: 33
+- capability: browser-use
+  product: cline
+  status: confirmed
+  change_id: cline-2024-09-21-086f9d35
+  date: '2024-09-21'
+  note: 官方首次推出 inspect_site 工具，让 Claude 自主获取网页截图和控制台日志以排查问题。
+  evidence_count: 9
+- capability: browser-use
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2026-04-28-ac4ba470
+  date: '2026-04-28'
+  note: 2.94.0 首次新增实验性 ComputerUse 工具，启用后可在 macOS 上截图、点击和输入。
+  evidence_count: 6
+- capability: browser-use
+  product: cursor
+  status: confirmed
+  change_id: cursor-2025-09-29-7a97bb1e
+  date: '2025-09-29'
+  note: 1.7 已支持 Agent 通过浏览器截图，2.0 公告明确确认该能力在 1.7 首次以 Beta 版推出。
+  evidence_count: 11
+- capability: browser-use
+  product: devin
+  status: pre_coverage
+  change_id: devin-2024-05-13-4efa53fe
+  date: '2024-05-13'
+  note: 覆盖首日仅新增站点 Cookie，让 Devin 无需自行登录即可使用网站，并非首次推出浏览器操作能力。
+  evidence_count: 14
+- capability: browser-use
+  product: gemini
+  status: confirmed
+  change_id: gemini-2025-11-18-39f94d0a
+  date: '2025-11-18'
+  note: 官方首次开放实验性 Gemini Agent，明确称其能从头到尾完成多步骤任务，符合助手的 Agent 操作模式。
+  evidence_count: 2
+- capability: browser-use
+  product: gemini-cli
+  status: confirmed
+  change_id: gemini-cli-2026-02-27-858f0d42
+  date: '2026-02-27'
+  note: 覆盖范围内最早的记录明确宣布在 v0.31.0 中引入实验性浏览器 Agent。
+  evidence_count: 10
+- capability: browser-use
+  product: github-copilot-cli
+  status: pre_coverage
+  change_id: github-copilot-cli-2026-11-06-86a49710
+  date: '2026-11-06'
+  note: 最早版本仅新增通过注册表策略禁用已有 Computer Use 的选项，归档未记录该能力的首次推出。
+  evidence_count: 4
+- capability: browser-use
+  product: google-antigravity
+  status: pre_coverage
+  change_id: google-antigravity-2025-12-17-c41f281b
+  date: '2025-12-17'
+  note: 最早记录仅将浏览器操作的默认模型切换为 Gemini 3 Flash，后续推出的侧栏浏览器也并非首次引入自主操作。
+  evidence_count: 17
+- capability: browser-use
+  product: kimi-code
+  status: confirmed
+  change_id: kimi-code-2026-08-05-445379af
+  date: '2026-08-05'
+  note: 首条记录将 Kimi Computer Use 加入官方插件市场，用户可通过 /plugins 安装插件及其运行时。
+  evidence_count: 2
+- capability: browser-use
+  product: microsoft-365-copilot
+  status: confirmed
+  change_id: microsoft-365-copilot-2026-11-04-24565c2b
+  date: '2026-11-04'
+  note: 归档首次确认 Cowork 可在独立的 Edge 标签页中代用户完成网页步骤，而非仅预览页面。
+  evidence_count: 1
+- capability: browser-use
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2026-11-23-757078f0
+  date: '2026-11-23'
+  note: 首条仅修复浏览器面板；次条确认 Agent 可读取和操控页面，但宣布的是配置导入，并非首次推出浏览器操控。
+  evidence_count: 2
+- capability: browser-use
+  product: openhands
+  status: pre_coverage
+  change_id: openhands-2024-07-13-8e796922
+  date: '2024-07-13'
+  note: 最早记录仅为 EventStreamRuntime 增加浏览器支持，后续修复既有浏览 Agent，未见产品首次推出该能力。
+  evidence_count: 13
+- capability: browser-use
+  product: orca
+  status: confirmed
+  change_id: orca-2026-04-21-b304675c
+  date: '2026-04-21'
+  note: 此前仅涉及浏览器会话管理，v1.3.8首次推出通过 agent-browser CDP 桥接的电脑操作能力。
+  evidence_count: 150
+- capability: browser-use
+  product: qoder
+  status: confirmed
+  change_id: qoder-2026-08-27-0f2d6f87
+  date: '2026-08-27'
+  note: 覆盖起点的 0.1.0 版已明确介绍 Qoder 可通过 Browser Use 和 Computer Use 操作网站与桌面应用。
+  evidence_count: 12
+- capability: browser-use
+  product: qoder-cn
+  status: confirmed
+  change_id: qoder-cn-2026-08-14-2007e48a
+  date: '2026-08-14'
+  note: 归档最早明确宣布支持内置智能体「桌面操控 Computer Use」，已符合该能力定义。
+  evidence_count: 2
+- capability: browser-use
+  product: t3-code
+  status: confirmed
+  change_id: t3-code-2026-06-29-8028fecf
+  date: '2026-06-29'
+  note: v0.0.28 明确宣布新增集成浏览器预览与 Agent 自动化，排在前面的稳定性修复也属于同一版本。
+  evidence_count: 26
+- capability: browser-use
+  product: windsurf
+  status: confirmed
+  change_id: windsurf-2026-11-25-4f58830a
+  date: '2026-11-25'
+  note: 该条首次明确推出“agent browser control”，此前的记录仅涉及弃用、页面读取或预览。
+  evidence_count: 5
+- capability: byok
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-07-27-21a5ac0a
+  date: '2026-07-27'
+  note: 最早记录仅统一模型选择面板，同版又称支持“更多自定义 AI 供应商”，表明接入能力早于归档覆盖。
+  evidence_count: 34
+- capability: byok
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-01-29-126c46b1
+  date: '2026-01-29'
+  note: 最早记录已在修复 Bedrock 用户的模型选项区域显示，结合早期归档缺口，判断该能力在覆盖前已存在。
+  evidence_count: 63
+- capability: byok
+  product: cline
+  status: confirmed
+  change_id: cline-2024-08-03-c2a86fc4
+  date: '2024-08-03'
+  note: 归档最早一条记录明确宣布新增 OpenRouter 和 AWS Bedrock 支持，已符合自带模型的定义。
+  evidence_count: 245
+- capability: byok
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2026-01-14-0aa2541a
+  date: '2026-01-14'
+  note: 最早记录明确新增第三方模型 API Key 支持，配合自定义 base URL 即可接入第三方模型。
+  evidence_count: 44
+- capability: byok
+  product: codex-cli
+  status: confirmed
+  change_id: codex-cli-2025-07-09-366fa426
+  date: '2025-07-09'
+  note: 首条仅新增自定义请求标头，随后首次明确支持通过 OPENAI_BASE_URL 指定自定义 API 地址。
+  evidence_count: 51
+- capability: byok
+  product: cursor
+  status: confirmed
+  change_id: cursor-2023-03-30-6704f728
+  date: '2023-03-30'
+  note: 0.1.12 首次宣布可用自有 OpenAI API 密钥按成本发起不限次数的请求。
+  evidence_count: 7
+- capability: byok
+  product: gemini-cli
+  status: pre_coverage
+  change_id: gemini-cli-2025-07-25-44c03494
+  date: '2025-07-25'
+  note: 最早记录仅将 Gemini API 密钥和 Vertex 认证扩展到非交互模式，并非首次引入自带模型能力。
+  evidence_count: 16
+- capability: byok
+  product: github-copilot-cli
+  status: pre_coverage
+  change_id: github-copilot-cli-2026-03-30-34ad0cf9
+  date: '2026-03-30'
+  note: 最早明确提及 BYOM 的记录仅修复推理强度设置，先前的 Copilot API URL 修复不足以证明支持自带模型。
+  evidence_count: 19
+- capability: byok
+  product: google-antigravity
+  status: pre_coverage
+  change_id: google-antigravity-2026-09-03-f2ac5c81
+  date: '2026-09-03'
+  note: 最早记录仅为企业用户通过 ADC 新增 Gemini 3.8 Flash，后续也只是改进既有的自有 Vertex AI 项目接入和自定义网关。
+  evidence_count: 4
+- capability: byok
+  product: kimi-code
+  status: confirmed
+  change_id: kimi-code-2026-05-26-950de9e4
+  date: '2026-05-26'
+  note: 0.2.0 新增 `/connect` 配置提供商和模型，0.3.0 的修复证实该命令可配置 OpenAI 兼容模型。
+  evidence_count: 31
+- capability: byok
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2025-12-29-b294e86d
+  date: '2025-12-29'
+  note: 最早记录仅为已有的 Bedrock 接入新增区域和持有者令牌配置，并非首次推出自带模型能力。
+  evidence_count: 109
+- capability: byok
+  product: openhands
+  status: confirmed
+  change_id: openhands-2024-07-05-eddc01db
+  date: '2024-07-05'
+  note: 0.7.1 版明确记录“Added local ollama models”，在覆盖期内首次推出符合定义的本地模型支持。
+  evidence_count: 27
+- capability: byok
+  product: orca
+  status: pre_coverage
+  change_id: orca-2026-05-24-cccbe4b8
+  date: '2026-05-24'
+  note: 最早记录已在修复 WSL 下的 AI 提供商账户崩溃，后续仅扩展 Grok 支持和 GLM 账户关联，未见首次推出记录。
+  evidence_count: 12
+- capability: byok
+  product: qoder
+  status: pre_coverage
+  change_id: qoder-2026-08-31-d59cbf5b
+  date: '2026-08-31'
+  note: 最早记录已在修复自定义视觉模型无法处理图片的问题，后续仅为既有 BYOK 增加自定义 Base URL。
+  evidence_count: 6
+- capability: byok
+  product: qoder-cn
+  status: confirmed
+  change_id: qoder-cn-2026-03-20-544b9137
+  date: '2026-03-20'
+  note: 归档最早在 2.10.0 宣布个人专业版支持通过 API 密钥接入第三方 Coding Plan 模型。
+  evidence_count: 6
+- capability: byok
+  product: t3-code
+  status: pre_coverage
+  change_id: t3-code-2026-04-10-79e88007
+  date: '2026-04-10'
+  note: 最早记录仅为已有的 Codex 自定义模型分配默认能力，归档未记录该能力的首次推出。
+  evidence_count: 13
+- capability: byok
+  product: windsurf
+  status: confirmed
+  change_id: windsurf-2025-05-22-ab483d3a
+  date: '2025-05-22'
+  note: 官方首次宣布用户可在 Cascade 中使用自带的 Anthropic API Key 接入 Claude 4 模型。
+  evidence_count: 1
+- capability: canvas-artifacts
+  product: chatgpt
+  status: pre_coverage
+  change_id: chatgpt-2024-11-22-3da7c978
+  date: '2024-11-22'
+  note: 最早记录仅称固定侧栏可在 Canvas 活跃时保持打开，证明功能当时已存在，但无法确认其早于覆盖起点。
+  evidence_count: 21
+- capability: canvas-artifacts
+  product: claude
+  status: pre_coverage
+  change_id: claude-2025-08-21-30df9f1a
+  date: '2025-08-21'
+  note: 最早记录仅为“已发布的 Artifacts”新增嵌入代码生成功能，并非首次推出 Artifacts。
+  evidence_count: 21
+- capability: canvas-artifacts
+  product: gemini
+  status: confirmed
+  change_id: gemini-2025-03-18-37defc74
+  date: '2025-03-18'
+  note: 早期记录仅称可在界面内编辑运行 Python 片段，未明确有独立面板；此条首次推出可协作编辑文档和代码的 Canvas。
+  evidence_count: 8
+- capability: canvas-artifacts
+  product: microsoft-365-copilot
+  status: confirmed
+  change_id: microsoft-365-copilot-2026-07-01-5b4f39e1
+  date: '2026-07-01'
+  note: 最早记录新增 Copilot Notebooks 思维导图，原文明确定义其为可交互的可视化工件。
+  evidence_count: 2
+- capability: chat-integration
+  product: chatgpt
+  status: confirmed
+  change_id: chatgpt-2025-10-13-4ce848b2
+  date: '2025-10-13'
+  note: 归档中最早的推出记录明确说明，用户可在 Slack 专用侧栏与 ChatGPT 一对一对话。
+  evidence_count: 6
+- capability: chat-integration
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-07-28-16589c7e
+  date: '2026-07-28'
+  note: 最早记录已在修复 Slack/Telegram 对话移动后的会话绑定，后续新增微信只是扩展既有即时通讯入口。
+  evidence_count: 51
+- capability: chat-integration
+  product: claude
+  status: pre_coverage
+  change_id: claude-2026-06-23-a74a9528
+  date: '2026-06-23'
+  note: Claude Tag 的测试版公告明确称将替代已有的 Claude in Slack 应用，并非首次推出即时通讯入口。
+  evidence_count: 9
+- capability: chat-integration
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-09-11-861b5d1b
+  date: '2026-09-11'
+  note: 最早明确证据是修复「从 Slack 启动的会话」的分享提示，候选中没有入口上线记录。
+  evidence_count: 39
+- capability: chat-integration
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2026-03-05-9626d3b7
+  date: '2026-03-05'
+  note: 最早记录宣布支持通过企业微信远程控制 CLI，实现任务下发和结果推送，并非单向通知。
+  evidence_count: 68
+- capability: chat-integration
+  product: cursor
+  status: confirmed
+  change_id: cursor-2025-06-12-f578af5d
+  date: '2025-06-12'
+  note: 最早公告明确推出 Slack 对话入口，用户可在会话中提及 @Cursor 直接启动后台 Agent 并创建 GitHub PR。
+  evidence_count: 14
+- capability: chat-integration
+  product: devin
+  status: confirmed
+  change_id: devin-2024-05-13-36986135
+  date: '2024-05-13'
+  note: 覆盖起点的官方记录推出了 Slack 对话入口，用户可标记 @Devin 启动会话并在线程中收到回复。
+  evidence_count: 125
+- capability: chat-integration
+  product: gemini
+  status: confirmed
+  change_id: gemini-2024-05-14-1036a673
+  date: '2024-05-14'
+  note: 官方首次宣布用户可在部分设备上用英语直接在 Google Messages 中与 Gemini 对话。
+  evidence_count: 4
+- capability: chat-integration
+  product: microsoft-365-copilot
+  status: pre_coverage
+  change_id: microsoft-365-copilot-2026-04-07-51cfabad
+  date: '2026-04-07'
+  note: 最早记录称现有 Copilot Chat 集成正扩展至 Teams 聊天、频道和会议，并非首次推出即时通讯入口。
+  evidence_count: 1
+- capability: chat-integration
+  product: openhands
+  status: confirmed
+  change_id: openhands-2025-06-20-874ad8aa
+  date: '2025-06-20'
+  note: 0.43.0 首次推出 Slack 集成（Beta），0.44.0 新增从设置页安装该集成的方式。
+  evidence_count: 3
+- capability: chat-integration
+  product: orca
+  status: confirmed
+  change_id: orca-2026-11-19-3bcb2ec1
+  date: '2026-11-19'
+  note: 最早的 Orca Bots（Beta）发布记录介绍了跟进 Slack 线程的机器人，同版记录确认机器人可在线程内回复。
+  evidence_count: 23
+- capability: chat-integration
+  product: qoder
+  status: confirmed
+  change_id: qoder-2026-10-22-c36eb4d3
+  date: '2026-10-22'
+  note: 官方首次推出企业微信集成，配置插件后即可与 Qoder 对话、启动任务并接收回复。
+  evidence_count: 2
+- capability: checkpoints
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-08-04-b153abe9
+  date: '2026-08-04'
+  note: 最早记录仅称“Git 保存点改为隐藏引用”，表明保存点已存在，后续按轮撤销属于能力扩展。
+  evidence_count: 3
+- capability: checkpoints
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-01-23-e0a088d9
+  date: '2026-01-23'
+  note: 最早记录仅将既有回滚功能开放给所有 VSCode 用户，并非首次推出。
+  evidence_count: 31
+- capability: checkpoints
+  product: cline
+  status: confirmed
+  change_id: cline-2025-01-06-9b577640
+  date: '2025-01-06'
+  note: 更早的 Timeline 记录仅支持查看差异，v3.1.0 首次支持在工具调用时创建工作区快照并恢复到该时点。
+  evidence_count: 29
+- capability: checkpoints
+  product: codebuddy-code
+  status: pre_coverage
+  change_id: codebuddy-code-2026-01-25-764411ad
+  date: '2026-01-25'
+  note: 最早记录仅优化 Checkpoint 的文件变更统计，随后 Rewind 修复已明确使用修改前的文件状态恢复，早于三种回退模式上线。
+  evidence_count: 29
+- capability: checkpoints
+  product: codex-cli
+  status: confirmed
+  change_id: codex-cli-2025-10-30-fe52342a
+  date: '2025-10-30'
+  note: '最早的稳定版记录以「feat: TUI undo op」宣布新增撤销操作，可回退代码改动。'
+  evidence_count: 10
+- capability: checkpoints
+  product: cursor
+  status: confirmed
+  change_id: cursor-2023-04-16-ac28cf5a
+  date: '2023-04-16'
+  note: 最早记录称聊天中的编辑“now work with cmd-Z”，表明当时新增了撤销聊天代码改动的能力。
+  evidence_count: 6
+- capability: checkpoints
+  product: gemini-cli
+  status: pre_coverage
+  change_id: gemini-cli-2025-07-19-609ac40c
+  date: '2025-07-19'
+  note: 最早的“fix(checkpoint)”已在修复静默失败并扩展至非 Git 项目，后续新增 /rewind 并非首次引入检查点。
+  evidence_count: 12
+- capability: checkpoints
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2026-01-23-a156c219
+  date: '2026-01-23'
+  note: 最早的发布记录明确新增双击 Esc 功能，可将文件改动回滚到任意历史快照。
+  evidence_count: 25
+- capability: checkpoints
+  product: google-antigravity
+  status: pre_coverage
+  change_id: google-antigravity-2026-02-19-ac484793
+  date: '2026-02-19'
+  note: 最早记录仅修复回滚偶尔删除 Agent 已编辑文件的问题，后续也未记录该能力首次上线。
+  evidence_count: 6
+- capability: checkpoints
+  product: kimi-code
+  status: pre_coverage
+  change_id: kimi-code-2026-06-10-c47759ad
+  date: '2026-06-10'
+  note: 最早记录仅新增交互式撤销选择器并改进撤销上限提示，表明撤销已存在，归档未记录其首次推出。
+  evidence_count: 4
+- capability: checkpoints
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2026-01-21-576ee3c5
+  date: '2026-01-21'
+  note: 最早记录已在修复核心快照回归，同版明确提及回滚后的文件变更，六月新增的会话回滚控件并非能力首发。
+  evidence_count: 12
+- capability: checkpoints
+  product: orca
+  status: confirmed
+  change_id: orca-2026-09-09-f782f605
+  date: '2026-09-09'
+  note: 更早的记录仅修复终端滚动历史恢复，此条首次明确新增结构化会话回滚后端。
+  evidence_count: 11
+- capability: checkpoints
+  product: qoder
+  status: pre_coverage
+  change_id: qoder-2026-09-08-ffd5d5c9
+  date: '2026-09-08'
+  note: 最早记录已在修复“撤销并重新发送”时的消息显示问题，后续也仅修复恢复到指定消息的问题，未见推出记录。
+  evidence_count: 2
+- capability: checkpoints
+  product: qoder-cn
+  status: confirmed
+  change_id: qoder-cn-2025-04-30-ce9afafa
+  date: '2025-04-30'
+  note: 2.5.0 首次介绍工程级变更，并明确支持对 Agent 的多文件修改进行“快照回滚”。
+  evidence_count: 1
+- capability: checkpoints
+  product: t3-code
+  status: pre_coverage
+  change_id: t3-code-2026-03-11-0a63a456
+  date: '2026-03-11'
+  note: 最早记录已在修复检查点差异无法加载的问题，后续仅修复或扩展既有回溯能力，未见首次推出记录。
+  evidence_count: 30
+- capability: checkpoints
+  product: windsurf
+  status: pre_coverage
+  change_id: windsurf-2025-04-02-6cec7d56
+  date: '2025-04-02'
+  note: 覆盖起点的记录仅扩展了回滚入口，让用户可从目录还原到历史消息，未宣布首次推出回滚。
+  evidence_count: 2
+- capability: ci-integration
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-06-23-c06e8a48
+  date: '2026-06-23'
+  note: 最早记录仅将既有的 GitHub Actions 工作流配置改为可选，归档未记录该集成的首次推出。
+  evidence_count: 3
+- capability: ci-integration
+  product: codebuddy-code
+  status: pre_coverage
+  change_id: codebuddy-code-2026-02-11-33808afe
+  date: '2026-02-11'
+  note: 唯一记录仅称“为 bot 配置添加 npcName 参数支持”，表明 CI 集成已存在，但未记录其首次推出。
+  evidence_count: 1
+- capability: ci-integration
+  product: codex-cli
+  status: pre_coverage
+  change_id: codex-cli-2025-08-27-ec77a557
+  date: '2025-08-27'
+  note: 唯一记录称“Remove the Codex GitHub Action for now”，证实该集成此前已存在，但未记载其推出时间。
+  evidence_count: 1
+- capability: ci-integration
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2026-01-13-040f8fbf
+  date: '2026-01-13'
+  note: '最早记录仅为既有工作流模板加入 persist-credentials: false，归档未记录集成首次推出。'
+  evidence_count: 3
+- capability: ci-integration
+  product: openhands
+  status: pre_coverage
+  change_id: openhands-2024-11-19-b6e4cc4f
+  date: '2024-11-19'
+  note: 最早记录仅为既有 GitHub Action 新增聊天触发按钮，后续也仅扩展兼容性和修复令牌验证，未记录集成首发。
+  evidence_count: 3
+- capability: code-review
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-07-31-b0647058
+  date: '2026-07-31'
+  note: 最早记录已将 Auto-review 从模型裁判改为确定性规则审查，随后新增的独立本地审阅器并非代码审查能力的首次推出。
+  evidence_count: 13
+- capability: code-review
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-03-06-755ca6c8
+  date: '2026-03-06'
+  note: 最早记录已在修复旧版 Git 上的 `/security-review`，后续新增 `/ultrareview` 并非首次引入代码审查。
+  evidence_count: 72
+- capability: code-review
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2026-02-28-d8c1b7a2
+  date: '2026-02-28'
+  note: 最早记录明确称“启用 PR 审查工具集”，早于后来新增的 `/code-review` 命令。
+  evidence_count: 4
+- capability: code-review
+  product: codex-cli
+  status: confirmed
+  change_id: codex-cli-2025-09-18-5d040e84
+  date: '2025-09-18'
+  note: 归档最早记录明确写道“new `/review` command introduced”，表明该版本首次推出代码审查命令。
+  evidence_count: 17
+- capability: code-review
+  product: cursor
+  status: confirmed
+  change_id: cursor-2023-06-01-5c5b128b
+  date: '2023-06-01'
+  note: 最早记录已指引用户在“more”标签页使用 GPT-3.5 或 GPT-4 定期审查代码并查找问题。
+  evidence_count: 27
+- capability: code-review
+  product: devin
+  status: confirmed
+  change_id: devin-2026-01-22-f2269d94
+  date: '2026-01-22'
+  note: 归档首条记录推出 Devin Review，可主动检测 PR 中的缺陷和安全问题，而非仅展示差异。
+  evidence_count: 168
+- capability: code-review
+  product: gemini-cli
+  status: confirmed
+  change_id: gemini-cli-2025-09-17-b2c69916
+  date: '2025-09-17'
+  note: 最早的候选记录明确宣布新增 PR review 命令，已在稳定版归档覆盖期内引入代码审查能力。
+  evidence_count: 2
+- capability: code-review
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2026-01-20-ed5ce1dd
+  date: '2026-01-20'
+  note: 归档中最早的记录明确宣布新增 `/review` 命令，用于分析代码变更。
+  evidence_count: 7
+- capability: code-review
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2026-02-11-70e6ca8b
+  date: '2026-02-11'
+  note: 最早记录仅改进既有 /review 提示词以更明确地检测行为变化，归档未记录该命令的推出。
+  evidence_count: 2
+- capability: code-review
+  product: openhands
+  status: confirmed
+  change_id: openhands-2024-08-23-b8ec2ddc
+  date: '2024-08-23'
+  note: 0.9.0 明确新增安全分析器（“Add Security Analyzer functionality”），属于计入范围的安全审查能力。
+  evidence_count: 3
+- capability: code-review
+  product: orca
+  status: confirmed
+  change_id: orca-2026-04-28-f2e0d86a
+  date: '2026-04-28'
+  note: 最早记录明确在任务中新增 GitHub PR 审查工作流，后续才扩展到其他托管平台。
+  evidence_count: 14
+- capability: code-review
+  product: qoder
+  status: confirmed
+  change_id: qoder-2026-12-01-e852f102
+  date: '2026-12-01'
+  note: 早期记录仅描述主动提示问题，Forge（Beta）首次明确推出由 Agent 执行的代码审查阶段。
+  evidence_count: 2
+- capability: code-review
+  product: qoder-cn
+  status: confirmed
+  change_id: qoder-cn-2023-12-11-1f8d822f
+  date: '2023-12-11'
+  note: 最早记录明确新增“代码优化”，可识别代码问题并给出优化建议，符合代码审查定义。
+  evidence_count: 3
+- capability: code-review
+  product: t3-code
+  status: confirmed
+  change_id: t3-code-2026-10-15-b0ce5e8a
+  date: '2026-10-15'
+  note: 官方首次明确新增 Agent 通过 MCP 编写 PR 审查指南；此前仅有行级请求、离线查看或导览。
+  evidence_count: 16
+- capability: code-review
+  product: windsurf
+  status: confirmed
+  change_id: windsurf-2025-05-06-ecb82ae3
+  date: '2025-05-06'
+  note: 归档首次宣布团队管理员可安装 GitHub 应用进行代码审查，而非仅展示差异。
+  evidence_count: 3
+- capability: codebase-index
+  product: cursor
+  status: confirmed
+  change_id: cursor-2023-06-06-b1a95ad5
+  date: '2023-06-06'
+  note: 早期 Alpha 仅提及搜索文件，0.2.26 首次推出可在搜索面板和聊天中使用的全库上下文。
+  evidence_count: 38
+- capability: codebase-index
+  product: devin
+  status: confirmed
+  change_id: devin-2024-11-01-7e1a3d30
+  date: '2024-11-01'
+  note: 最早公告明确表示 Devin 现已自动扫描代码仓库并生成 Repo Knowledge，符合自动生成仓库知识文档的定义。
+  evidence_count: 25
+- capability: codebase-index
+  product: qoder
+  status: pre_coverage
+  change_id: qoder-2026-09-23-9cbf4d2e
+  date: '2026-09-23'
+  note: 最早记录仅新增创建本地工作区时是否建索引的选项，后续也只是改进 Repo Wiki，未记录能力首次推出。
+  evidence_count: 2
+- capability: codebase-index
+  product: qoder-cn
+  status: confirmed
+  change_id: qoder-cn-2024-06-06-32eb40c8
+  date: '2024-06-06'
+  note: 归档中最早的记录明确宣布支持 @workspace，可基于当前代码库进行需求理解和问答。
+  evidence_count: 5
+- capability: codebase-index
+  product: windsurf
+  status: pre_coverage
+  change_id: windsurf-2025-09-29-68ae5bf8
+  date: '2025-09-29'
+  note: 最早记录仅为已有的 DeepWiki 文档新增代码符号悬停入口，候选中没有代码库索引能力的首发记录。
+  evidence_count: 14
+- capability: context-compaction
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-08-05-e4279ae8
+  date: '2026-08-05'
+  note: 首条明确提及压缩的记录是修复“切模型后上下文反复压缩”，而非推出该能力。
+  evidence_count: 6
+- capability: context-compaction
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-01-09-25097283
+  date: '2026-01-09'
+  note: 最早记录已在修复对话压缩期间子 Agent 使用错误模型的问题，后续仅扩展既有压缩能力。
+  evidence_count: 120
+- capability: context-compaction
+  product: cline
+  status: confirmed
+  change_id: cline-2024-08-26-fd4d1441
+  date: '2024-08-26'
+  note: v1.4.0 首次实现滑动窗口上下文管理，通过裁剪历史让任务超过 20 万 token 后仍可继续。
+  evidence_count: 25
+- capability: context-compaction
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2026-01-20-10339b36
+  date: '2026-01-20'
+  note: 更早记录仅调整历史消息裁剪阈值，此条首次明确引入达到临界阈值时自动触发的后台压缩。
+  evidence_count: 97
+- capability: context-compaction
+  product: codex-cli
+  status: confirmed
+  change_id: codex-cli-2025-08-02-1b447fdd
+  date: '2025-08-02'
+  note: 最早的稳定版记录明确宣布新增 `/compact` 命令，首次提供手动上下文压缩。
+  evidence_count: 44
+- capability: context-compaction
+  product: cursor
+  status: confirmed
+  change_id: cursor-2025-09-12-82a2fc57
+  date: '2025-09-12'
+  note: 官方首次宣布可通过 /summarize 命令按需摘要对话上下文，符合手动上下文压缩的定义。
+  evidence_count: 1
+- capability: context-compaction
+  product: gemini-cli
+  status: pre_coverage
+  change_id: gemini-cli-2025-07-11-19543591
+  date: '2025-07-11'
+  note: 最早记录仅改进压缩时保留最近对话的行为，后续也只是调整阈值或修复问题，未记录首次推出。
+  evidence_count: 24
+- capability: context-compaction
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2026-01-02-e87039e2
+  date: '2026-01-02'
+  note: 该版本明确新增在令牌用量达到上限的 95% 时自动压缩及 `/compact` 命令，更早的记录仅修复截断状态跟踪。
+  evidence_count: 43
+- capability: context-compaction
+  product: google-antigravity
+  status: confirmed
+  change_id: google-antigravity-2026-10-15-8340b4d8
+  date: '2026-10-15'
+  note: 官方首次宣布可用 /compact 总结长对话，释放上下文空间，让代理继续工作。
+  evidence_count: 1
+- capability: context-compaction
+  product: kimi-code
+  status: pre_coverage
+  change_id: kimi-code-2026-05-26-eb96b80c
+  date: '2026-05-26'
+  note: 覆盖首日最早版本 0.2.0 已修复压缩未生成摘要时的重试逻辑，表明该能力早已存在，归档未记录首次推出。
+  evidence_count: 34
+- capability: context-compaction
+  product: opencode
+  status: confirmed
+  change_id: opencode-2026-01-04-61ec90fc
+  date: '2026-01-04'
+  note: 归档最早记录明确宣布桌面端新增 /compact 会话命令，用于压缩对话历史。
+  evidence_count: 33
+- capability: context-compaction
+  product: orca
+  status: confirmed
+  change_id: orca-2026-09-09-95c998fd
+  date: '2026-09-09'
+  note: 归档最早记录明确新增 Structured Chat 对 `/compact` 命令的支持，可手动压缩上下文。
+  evidence_count: 11
+- capability: context-compaction
+  product: qoder
+  status: pre_coverage
+  change_id: qoder-2026-09-05-9a1c1c3d
+  date: '2026-09-05'
+  note: 最早记录即修复多次上下文压缩后消息丢失的问题，后续也均为修复，未见首次推出记录。
+  evidence_count: 3
+- capability: context-compaction
+  product: qoder-cn
+  status: confirmed
+  change_id: qoder-cn-2026-05-19-967233c5
+  date: '2026-05-19'
+  note: 3.0.0 首次宣布支持“主动压缩能力”，后续版本仅优化长会话压缩体验。
+  evidence_count: 2
+- capability: context-compaction
+  product: t3-code
+  status: confirmed
+  change_id: t3-code-2026-08-26-9efc21e8
+  date: '2026-08-26'
+  note: 最早的稳定版记录已为 Claude 旧线程加入自动压缩，早于手动压缩命令的推出。
+  evidence_count: 37
+- capability: context-compaction
+  product: windsurf
+  status: pre_coverage
+  change_id: windsurf-2025-11-04-e7d29381
+  date: '2025-11-04'
+  note: 最早记录仅改进既有的 Cascade 摘要，修复摘要过度导致的上下文丢失，未记录首次推出。
+  evidence_count: 1
+- capability: custom-agents
+  product: chatgpt
+  status: confirmed
+  change_id: chatgpt-2023-11-06-afa498b1
+  date: '2023-11-06'
+  note: 官方首次推出 GPTs，明确表示用户现可创建结合指令、额外知识与技能的自定义 ChatGPT 版本。
+  evidence_count: 7
+- capability: custom-agents
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-09-28-9a99ae14
+  date: '2026-09-28'
+  note: 最早记录仅扩展既有 Agent 的配置导入，后续新增的是内置伙伴包发现入口，均非首次推出自定义 Agent。
+  evidence_count: 2
+- capability: custom-agents
+  product: claude
+  status: confirmed
+  change_id: claude-2026-05-05-8f256823
+  date: '2026-05-05'
+  note: 官方宣布企业现可从十款可运行的金融服务 Agent 模板起步，表明模板已正式可用。
+  evidence_count: 1
+- capability: custom-agents
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-02-06-600efa2f
+  date: '2026-02-06'
+  note: 最早记录仅为既有 Agent 新增 `memory` 配置字段，后续也未记录自定义 Agent 本身的推出。
+  evidence_count: 33
+- capability: custom-agents
+  product: cline
+  status: confirmed
+  change_id: cline-2026-02-24-a3ddd805
+  date: '2026-02-24'
+  note: 官方首次记录新增 AgentConfigLoader，支持加载基于文件定义的自定义 Agent。
+  evidence_count: 1
+- capability: custom-agents
+  product: codebuddy-code
+  status: pre_coverage
+  change_id: codebuddy-code-2026-01-22-d4a3d76b
+  date: '2026-01-22'
+  note: 最早记录仅将自定义 Agent 的加载改为异步并行，后续也只是修复或扩展，未记录该能力首次推出。
+  evidence_count: 31
+- capability: custom-agents
+  product: codex-cli
+  status: confirmed
+  change_id: codex-cli-2026-02-17-25ce1f2b
+  date: '2026-02-17'
+  note: 最早的稳定版记录明确宣布新增通过配置定义自定义多 Agent 角色的支持。
+  evidence_count: 3
+- capability: custom-agents
+  product: cursor
+  status: confirmed
+  change_id: cursor-2025-03-23-2283a1e1
+  date: '2025-03-23'
+  note: 官方首次宣布用户现可添加自定义模式，符合自定义 Agent 的计入标准。
+  evidence_count: 4
+- capability: custom-agents
+  product: gemini
+  status: confirmed
+  change_id: gemini-2024-08-28-5901b997
+  date: '2024-08-28'
+  note: 官方首次推出可复用的 Gems，让用户按特定目标定制 Gemini。
+  evidence_count: 8
+- capability: custom-agents
+  product: gemini-cli
+  status: confirmed
+  change_id: gemini-cli-2026-01-14-75a25d43
+  date: '2026-01-14'
+  note: 此前仅新增 TOML 解析器，v0.24.0 首次明确宣布支持通过多 Agent TOML 文件配置 Agent。
+  evidence_count: 9
+- capability: custom-agents
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2025-10-28-c9de22ea
+  date: '2025-10-28'
+  note: v0.0.353 首次宣布新增自定义 Agent 支持，可从定义文件加载并通过 /agent 调用。
+  evidence_count: 81
+- capability: custom-agents
+  product: google-antigravity
+  status: pre_coverage
+  change_id: google-antigravity-2026-07-31-161498ac
+  date: '2026-07-31'
+  note: 最早记录已在修复自定义 Agent 的删除、切换和打开问题，后续仅见修复与扩展，未见首次推出记录。
+  evidence_count: 12
+- capability: custom-agents
+  product: kimi-code
+  status: confirmed
+  change_id: kimi-code-2026-07-22-75555b8f
+  date: '2026-07-22'
+  note: 最早一条更新明确宣布 Web 端支持通过 Markdown 文件定义具名 Agent，并可指定系统提示词和工具权限。
+  evidence_count: 3
+- capability: custom-agents
+  product: microsoft-365-copilot
+  status: pre_coverage
+  change_id: microsoft-365-copilot-2026-01-13-5adb404e
+  date: '2026-01-13'
+  note: 覆盖首日仅记录既有声明式 Agent 新增邮件、Teams 聊天等数据接入，并非首次推出自定义 Agent。
+  evidence_count: 19
+- capability: custom-agents
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2026-02-03-5f0739d8
+  date: '2026-02-03'
+  note: 最早记录仅将 Codex 订阅下已有的自定义 Agent 提示词改用 developer 消息发送，归档未记录该能力的推出。
+  evidence_count: 8
+- capability: custom-agents
+  product: openhands
+  status: confirmed
+  change_id: openhands-2025-05-12-163a7c0d
+  date: '2025-05-12'
+  note: 该记录首次明确支持通过 config.toml 接入自定义 Agent 实现；此前仅涉及模型配置或 MicroAgent 指令模板。
+  evidence_count: 25
+- capability: custom-agents
+  product: orca
+  status: pre_coverage
+  change_id: orca-2026-10-08-b407e16a
+  date: '2026-10-08'
+  note: 最早记录已在修复「saved agent」的命令与参数处理，后续仅见扩展，未见首次推出记录。
+  evidence_count: 8
+- capability: custom-agents
+  product: qoder
+  status: confirmed
+  change_id: qoder-2026-08-27-663d3bc1
+  date: '2026-08-27'
+  note: 覆盖首版 0.1.1 宣布在设置中新增工作角色编辑，符合自定义角色的计入标准。
+  evidence_count: 3
+- capability: custom-agents
+  product: qoder-cn
+  status: confirmed
+  change_id: qoder-cn-2026-08-14-856b31c9
+  date: '2026-08-14'
+  note: 早期记录仅提及智能体数据迁移，此条首次明确支持在插件中创建、配置和调用自定义智能体。
+  evidence_count: 3
+- capability: custom-agents
+  product: windsurf
+  status: pre_coverage
+  change_id: windsurf-2026-07-29-00a4220b
+  date: '2026-07-29'
+  note: 最早记录仅为既有自定义子 Agent 增加扁平 Markdown 定义格式，未记录该能力首次推出。
+  evidence_count: 2
+- capability: custom-commands
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-01-09-cf35ffc3
+  date: '2026-01-09'
+  note: 最早记录仅称斜杠命令与技能合并且行为不变，后续仅调整自定义命令参数语法，表明该能力在覆盖前已存在。
+  evidence_count: 21
+- capability: custom-commands
+  product: cline
+  status: confirmed
+  change_id: cline-2025-05-16-9018410f
+  date: '2025-05-16'
+  note: 官方新增工作流功能，允许用户创建和管理可通过斜杠命令注入对话的工作流文件。
+  evidence_count: 2
+- capability: custom-commands
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2025-12-19-1713bb46
+  date: '2025-12-19'
+  note: 2.21.0 首次明确宣布支持在 `.codebuddy/commands/` 目录下创建自定义斜杠命令。
+  evidence_count: 22
+- capability: custom-commands
+  product: codex-cli
+  status: confirmed
+  change_id: codex-cli-2025-08-29-9ee96670
+  date: '2025-08-29'
+  note: 归档首次推出从 ~/.codex/prompts 加载的自定义 /prompts，符合提示词文件的定义。
+  evidence_count: 3
+- capability: custom-commands
+  product: cursor
+  status: confirmed
+  change_id: cursor-2025-09-12-c933b37c
+  date: '2025-09-12'
+  note: Cursor 1.6 首次宣布用户现可创建可复用提示词，并快速与团队共享。
+  evidence_count: 6
+- capability: custom-commands
+  product: gemini-cli
+  status: confirmed
+  change_id: gemini-cli-2025-07-25-168b9747
+  date: '2025-07-25'
+  note: 归档中最早的稳定版记录在 v0.1.14 明确发布了“Initial Version of Custom Commands”。
+  evidence_count: 24
+- capability: custom-commands
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2026-01-29-56f08bbf
+  date: '2026-01-29'
+  note: 最早记录明确新增对 `.claude/commands/` 单文件命令的支持，并将其作为 Skills 的简化替代。
+  evidence_count: 7
+- capability: custom-commands
+  product: kimi-code
+  status: confirmed
+  change_id: kimi-code-2026-07-01-89ae3f22
+  date: '2026-07-01'
+  note: 官方首次宣布插件可通过清单的 `commands` 字段注册自定义斜杠命令，并支持参数展开。
+  evidence_count: 1
+- capability: custom-commands
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2026-01-05-67db3dd2
+  date: '2026-01-05'
+  note: 首条记录仅为已有自定义命令增加图像输入支持，其余记录也未宣布首次推出该能力。
+  evidence_count: 5
+- capability: custom-commands
+  product: qoder
+  status: pre_coverage
+  change_id: qoder-2026-10-30-dcc37fbc
+  date: '2026-10-30'
+  note: 最早记录仅修复子目录命令的发现与调用名称不一致，表明该能力已存在，但归档未记录其推出。
+  evidence_count: 1
+- capability: custom-commands
+  product: windsurf
+  status: confirmed
+  change_id: windsurf-2025-05-07-61c5bc18
+  date: '2025-05-07'
+  note: 首条记录宣布用户可创建 Workflows，即 Cascade 可执行的已保存提示词。
+  evidence_count: 3
+- capability: custom-instructions
+  product: chatgpt
+  status: confirmed
+  change_id: chatgpt-2023-07-20-0e65ffe2
+  date: '2023-07-20'
+  note: 官方于2023年7月20日宣布开始推出自定义指令测试版，后续记录只是扩大开放范围。
+  evidence_count: 17
+- capability: custom-instructions
+  product: cindy
+  status: confirmed
+  change_id: cindy-2026-11-16-87237fea
+  date: '2026-11-16'
+  note: 该版本在语言设置中新增「文言」等作答文风选项，使回答按用户所选文风书写。
+  evidence_count: 1
+- capability: custom-instructions
+  product: claude
+  status: pre_coverage
+  change_id: claude-2026-08-13-9389412d
+  date: '2026-08-13'
+  note: 最早记录仅称 Claude Tag 开始参考“your standing instructions”，并未推出常驻指令本身。
+  evidence_count: 1
+- capability: custom-instructions
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-08-20-68ded2f0
+  date: '2026-08-20'
+  note: 最早记录只为已有的 /config 输出风格选项新增 Concise 预设，并未首次推出个人风格设置。
+  evidence_count: 2
+- capability: custom-instructions
+  product: cline
+  status: confirmed
+  change_id: cline-2024-08-11-33c20de9
+  date: '2024-08-11'
+  note: 最早记录明确新增了将自定义指令附加到系统提示词末尾的选项。
+  evidence_count: 4
+- capability: custom-instructions
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2026-02-04-c8ef5862
+  date: '2026-02-04'
+  note: 最早记录明确宣布在 `/config` 中新增 Language 选项，让用户设置首选回复语言。
+  evidence_count: 3
+- capability: custom-instructions
+  product: codex-cli
+  status: pre_coverage
+  change_id: codex-cli-2026-02-02-d90b759c
+  date: '2026-02-02'
+  note: 首条记录仅宣布 Personality 配置转为稳定并迁移旧设置，证明偏好此前已存在，但未记录首次推出。
+  evidence_count: 1
+- capability: custom-instructions
+  product: cursor
+  status: confirmed
+  change_id: cursor-2025-11-21-dfcbaff0
+  date: '2025-11-21'
+  note: 该条首次宣布将用户主目录（~/.cursor/rules）中的规则纳入上下文，而非修复既有规则。
+  evidence_count: 1
+- capability: custom-instructions
+  product: gemini
+  status: confirmed
+  change_id: gemini-2026-10-13-e65a0995
+  date: '2026-10-13'
+  note: 官方推出 Customize 入口，可设置个人写作风格和格式规则，但未明确说明是否对所有会话生效。
+  evidence_count: 1
+- capability: custom-instructions
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2026-02-19-2e63954c
+  date: '2026-02-19'
+  note: v0.0.412 首次宣布支持跨所有仓库生效的用户级指令文件，而非仅支持仓库内指令。
+  evidence_count: 8
+- capability: custom-instructions
+  product: google-antigravity
+  status: pre_coverage
+  change_id: google-antigravity-2026-09-30-d3f5d275
+  date: '2026-09-30'
+  note: 唯一记录修复了自定义 Agent 忽略用户全局规则的问题，证明该能力已存在，但未记录首次推出。
+  evidence_count: 1
+- capability: custom-instructions
+  product: kimi-code
+  status: pre_coverage
+  change_id: kimi-code-2026-06-09-6050524a
+  date: '2026-06-09'
+  note: 最早记录仅新增从 KIMI_CODE_HOME 加载全局 Agent 指令的方式，未宣布首次推出用户级指令。
+  evidence_count: 1
+- capability: custom-instructions
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2026-04-29-4995e7f0
+  date: '2026-04-29'
+  note: 最早记录仅将全局指令排在项目和技能指令之前，说明该能力已存在，未见首次推出记录。
+  evidence_count: 1
+- capability: custom-instructions
+  product: qoder
+  status: confirmed
+  change_id: qoder-2026-12-01-ea5e0f3d
+  date: '2026-12-01'
+  note: 该记录首次推出回复风格设置，可为内置 Qoder Agent 的所有新聊天设定默认详略程度和语气。
+  evidence_count: 1
+- capability: custom-instructions
+  product: qoder-cn
+  status: confirmed
+  change_id: qoder-cn-2026-09-10-0288ac9e
+  date: '2026-09-10'
+  note: 早期记录仅修复自定义指令执行异常，未明确作用范围；后续首次明确宣布“规则管理新增用户级规则”。
+  evidence_count: 2
+- capability: deep-research
+  product: chatgpt
+  status: pre_coverage
+  change_id: chatgpt-2025-05-08-f19752e0
+  date: '2025-05-08'
+  note: 最早记录仅宣布深度研究的 GitHub 连接器开放，未记录能力首发，也无法证明其早于覆盖起点。
+  evidence_count: 15
+- capability: deep-research
+  product: gemini
+  status: confirmed
+  change_id: gemini-2024-12-11-fbb57ac6
+  date: '2024-12-11'
+  note: 归档首条记录即宣布 Gemini Advanced 推出 Deep Research，可拆解研究问题、分析网页并生成多页报告。
+  evidence_count: 5
+- capability: deep-research
+  product: microsoft-365-copilot
+  status: pre_coverage
+  change_id: microsoft-365-copilot-2026-08-25-acca3ad7
+  date: '2026-08-25'
+  note: 最早记录仅新增在 Chat 中选择 Researcher 模型和模式的选项，未记录 Researcher 本身的推出。
+  evidence_count: 1
+- capability: design-mode
+  product: cursor
+  status: confirmed
+  change_id: cursor-2025-10-29-c592b3d7
+  date: '2025-10-29'
+  note: Cursor 2.0 首次推出在编辑器内嵌浏览器中点选元素并将 DOM 信息发送给 Agent 的工具。
+  evidence_count: 7
+- capability: design-mode
+  product: devin
+  status: pre_coverage
+  change_id: devin-2026-10-05-d14a4240
+  date: '2026-10-05'
+  note: 最早记录仅修复预览中已选元素的高亮与引文框定位，后续也只是扩展既有能力，归档未记录首次推出。
+  evidence_count: 3
+- capability: design-mode
+  product: orca
+  status: pre_coverage
+  change_id: orca-2026-07-09-468f5a0a
+  date: '2026-07-09'
+  note: 抓取模式未明确涉及元素标注，最早明确记录仅为已有浏览器标注新增指定 Agent 的选项，未见该能力的推出记录。
+  evidence_count: 13
+- capability: design-mode
+  product: qoder
+  status: confirmed
+  change_id: qoder-2026-11-05-54e27125
+  date: '2026-11-05'
+  note: 官方首次推出 Sites 设计画布，支持可视化调整页面内容和布局，并通过批注请求修改。
+  evidence_count: 1
+- capability: design-mode
+  product: t3-code
+  status: confirmed
+  change_id: t3-code-2026-06-29-8028fecf
+  date: '2026-06-29'
+  note: v0.0.28 首次新增集成浏览器预览与页面标注，同版记录也确认支持元素点选。
+  evidence_count: 5
+- capability: design-mode
+  product: windsurf
+  status: confirmed
+  change_id: windsurf-2026-10-23-baa86bab
+  date: '2026-10-23'
+  note: 最早的更新为应用预览新增了元素选择器，符合可视化点选能力的计入标准。
+  evidence_count: 3
+- capability: diff-review-ui
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2026-01-26-32c90927
+  date: '2026-01-26'
+  note: v0.0.395 首次为 /diff 模式新增评论功能，支持针对具体代码行提供反馈。
+  evidence_count: 4
+- capability: diff-review-ui
+  product: google-antigravity
+  status: pre_coverage
+  change_id: google-antigravity-2026-08-20-c22cbbf4
+  date: '2026-08-20'
+  note: 最早明确提及 Diff 行内评论的记录仅新增按行号预览和跳转，未记录批注能力首次推出。
+  evidence_count: 20
+- capability: diff-review-ui
+  product: kimi-code
+  status: confirmed
+  change_id: kimi-code-2026-09-04-c649edd6
+  date: '2026-09-04'
+  note: 官方首次新增选区批注，支持在 Diff 和按轮次查看改动的面板中选中文本添加评论或引用到聊天。
+  evidence_count: 1
+- capability: diff-review-ui
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2026-01-25-0c549ff1
+  date: '2026-01-25'
+  note: 最早记录仅新增点击评论后滚动定位，后续也只是改进评审评论或恢复行内评论，未见首次推出记录。
+  evidence_count: 9
+- capability: diff-review-ui
+  product: orca
+  status: pre_coverage
+  change_id: orca-2026-05-09-4e006a8b
+  date: '2026-05-09'
+  note: 此前仅提及差异视图，首条批注记录是从差异卡片和侧栏直接编辑已有批注，并非首次推出批注。
+  evidence_count: 43
+- capability: fast-mode
+  product: chatgpt
+  status: confirmed
+  change_id: chatgpt-2026-09-29-1a8e78cf
+  date: '2026-09-29'
+  note: 早期仅列出 Fast 选项，未说明额外价格或额度；后续首次推出每月 500 美元且提供 Astra Ultrafast 的档位。
+  evidence_count: 2
+- capability: fast-mode
+  product: claude-code
+  status: confirmed
+  change_id: claude-code-2026-02-07-0ff45f31
+  date: '2026-02-07'
+  note: 最早记录宣布 Fast mode 已可在 Opus 4.6 上使用，未见更早的可用记录。
+  evidence_count: 20
+- capability: fast-mode
+  product: cline
+  status: confirmed
+  change_id: cline-2026-03-12-37a1284a
+  date: '2026-03-12'
+  note: 发布说明明确新增 Opus 4.6 快速模式变体，是归档中首次引入快速模式的记录。
+  evidence_count: 1
+- capability: fast-mode
+  product: codex-cli
+  status: confirmed
+  change_id: codex-cli-2026-03-05-5ebc2c04
+  date: '2026-03-05'
+  note: 最早的稳定版记录明确新增持久化 `/fast` 开关，并加入对 `fast` 服务等级的支持。
+  evidence_count: 8
+- capability: fast-mode
+  product: cursor
+  status: confirmed
+  change_id: cursor-2023-08-10-9089bead
+  date: '2023-08-10'
+  note: 官方在 0.7.1-nightly 宣布 Cmd-K 新增快速模式，响应约快 1 秒；同日另一条仅为空行修复。
+  evidence_count: 3
+- capability: fast-mode
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2026-04-10-d01fed93
+  date: '2026-04-10'
+  note: 唯一记录称为受支持的 Claude 和 GPT 模型新增快速模式变体，属于扩展而非首次推出。
+  evidence_count: 1
+- capability: fast-mode
+  product: windsurf
+  status: confirmed
+  change_id: windsurf-2026-02-05-6914fabd
+  date: '2026-02-05'
+  note: 官方首次宣布 Claude Opus 4.6 的快速模式在 Windsurf 中以研究预览形式开放，并提供限时优惠。
+  evidence_count: 2
+- capability: goal-mode
+  product: claude-code
+  status: confirmed
+  change_id: claude-code-2026-05-11-9dee9bb2
+  date: '2026-05-11'
+  note: 官方新增 `/goal`，让 Claude 跨轮持续工作直至满足完成条件；此前 `/loop` 仅按固定间隔重复运行。
+  evidence_count: 34
+- capability: goal-mode
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2026-05-27-8a63bd3a
+  date: '2026-05-27'
+  note: 最早记录明确写明“新增 `/goal` 斜杠命令”，让 CodeBuddy Code 持续工作直到达成设定条件。
+  evidence_count: 17
+- capability: goal-mode
+  product: codex-cli
+  status: confirmed
+  change_id: codex-cli-2026-04-30-fa38197a
+  date: '2026-04-30'
+  note: 该版本明确新增支持自动续跑的持久化 `/goal` 工作流，同版另一条仅说明如何恢复暂停的目标。
+  evidence_count: 15
+- capability: goal-mode
+  product: cursor
+  status: confirmed
+  change_id: cursor-2026-02-12-d2b68ab7
+  date: '2026-02-12'
+  note: 官方首次以研究预览推出长时运行 Agent，可先制定计划，再无需人工干预地完成复杂任务。
+  evidence_count: 3
+- capability: goal-mode
+  product: devin
+  status: confirmed
+  change_id: devin-2026-11-19-19ae6516
+  date: '2026-11-19'
+  note: 官方推出 Devin Bots，用户设定目标后，Bot 并行执行任务，直到 PR 可合并。
+  evidence_count: 1
+- capability: goal-mode
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2026-05-28-c65a56bf
+  date: '2026-05-28'
+  note: v1.0.55 明确新增可指定目标的 /autopilot 命令，并提供 /goal 别名。
+  evidence_count: 7
+- capability: goal-mode
+  product: google-antigravity
+  status: pre_coverage
+  change_id: google-antigravity-2026-08-24-460ea791
+  date: '2026-08-24'
+  note: 唯一记录仅修复 /goal 执行时聊天界面缺少进度和摘要的问题，证明该能力已存在，但未记录首次推出。
+  evidence_count: 1
+- capability: goal-mode
+  product: kimi-code
+  status: confirmed
+  change_id: kimi-code-2026-06-02-5147ec01
+  date: '2026-06-02'
+  note: 官方在 0.8.0 首次新增可通过环境变量启用的实验性目标模式，用于跨轮执行任务。
+  evidence_count: 37
+- capability: goal-mode
+  product: opencode
+  status: confirmed
+  change_id: opencode-2026-10-29-54624189
+  date: '2026-10-29'
+  note: 首条记录宣布可用 `/goal` 让会话持续运行，直至审阅者确认目标达成。
+  evidence_count: 2
+- capability: goal-mode
+  product: qoder
+  status: pre_coverage
+  change_id: qoder-2026-09-09-a302a8da
+  date: '2026-09-09'
+  note: 最早记录仅为已有 Goal 模式增加最大轮数限制及停止时暂停计时，后续也未记录该模式首次推出。
+  evidence_count: 3
+- capability: goal-mode
+  product: windsurf
+  status: confirmed
+  change_id: windsurf-2026-11-17-b829709a
+  date: '2026-11-17'
+  note: 官方以“are now available”宣布推出 Devin Bots，可按用户设定的目标规划并持续运行会话直至完成。
+  evidence_count: 1
+- capability: headless-sdk
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-01-23-7efe0104
+  date: '2026-01-23'
+  note: 最早记录仅为既有 SDK 增加排队命令附件的重放支持，并非推出 SDK，表明该能力在归档覆盖前已存在。
+  evidence_count: 122
+- capability: headless-sdk
+  product: cline
+  status: confirmed
+  change_id: cline-2025-10-08-a72e3341
+  date: '2025-10-08'
+  note: 同版的 CLI Alpha 公告仅表明命令行入口亮相，新增 oneshot 命令才明确引入非交互运行。
+  evidence_count: 8
+- capability: headless-sdk
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2025-12-19-d3784dd0
+  date: '2025-12-19'
+  note: 2.20.0 明确宣布“新增 `-p` 参数，支持非交互式输出”，早于 2.20.1 的格式修复。
+  evidence_count: 184
+- capability: headless-sdk
+  product: codex-cli
+  status: pre_coverage
+  change_id: codex-cli-2025-07-19-918307cb
+  date: '2025-07-19'
+  note: 最早记录仅为已有的 `codex exec` 增加流式输出，随后新增的 `--json` 也并非首次推出无头模式。
+  evidence_count: 75
+- capability: headless-sdk
+  product: cursor
+  status: pre_coverage
+  change_id: cursor-2026-02-18-38f7ddc0
+  date: '2026-02-18'
+  note: 最早记录仅为既有无头模式新增 JSONL 会话记录，后续推出 SDK 并非该能力首次出现。
+  evidence_count: 14
+- capability: headless-sdk
+  product: devin
+  status: confirmed
+  change_id: devin-2024-10-10-7ff61d74
+  date: '2024-10-10'
+  note: 最早记录明确说明企业用户已可通过 Beta API 以编程方式启动 Devin 会话，而非仅管理会话。
+  evidence_count: 19
+- capability: headless-sdk
+  product: gemini-cli
+  status: pre_coverage
+  change_id: gemini-cli-2025-07-19-c31aec86
+  date: '2025-07-19'
+  note: 最早有效记录仅为既有非交互运行增加手动代码认证回退，后续新增 JSON 输出并非首次引入该能力。
+  evidence_count: 32
+- capability: headless-sdk
+  product: github-copilot-cli
+  status: pre_coverage
+  change_id: github-copilot-cli-2025-10-13-f1134897
+  date: '2025-10-13'
+  note: 最早记录仅为既有的 -p 模式新增路径审批提示，后续推出的 --acp 并非该能力首次出现。
+  evidence_count: 57
+- capability: headless-sdk
+  product: kimi-code
+  status: pre_coverage
+  change_id: kimi-code-2026-05-26-2700868c
+  date: '2026-05-26'
+  note: 覆盖首条仅为既有 stream-json 输出添加结构化会话恢复提示，后续新增 ACP 并非该能力首次推出。
+  evidence_count: 18
+- capability: headless-sdk
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2025-12-31-d01e170a
+  date: '2025-12-31'
+  note: 最早记录仅为既有服务端新增可配置的 CORS 主机，随后仅调整 SDK 事件名，未见能力首发。
+  evidence_count: 75
+- capability: headless-sdk
+  product: openhands
+  status: confirmed
+  change_id: openhands-2024-07-27-6f42378b
+  date: '2024-07-27'
+  note: 归档最早记录明确为 Controller 新增 headless_mode，首次引入无头运行支持。
+  evidence_count: 15
+- capability: headless-sdk
+  product: orca
+  status: confirmed
+  change_id: orca-2026-04-04-b3031d65
+  date: '2026-04-04'
+  note: 最早记录明确新增 Orca 运行时 CLI 和捆绑安装支持，后续记录才补充自动化命令。
+  evidence_count: 29
+- capability: headless-sdk
+  product: t3-code
+  status: pre_coverage
+  change_id: t3-code-2026-04-10-889b1f98
+  date: '2026-04-10'
+  note: 最早记录仅为已有的无头 `t3 serve` 新增配对信息输出，归档未记录该服务模式的首次推出。
+  evidence_count: 4
+- capability: hooks
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-07-31-bf0ecfe4
+  date: '2026-07-31'
+  note: 最早记录已为 Hook 重连加入随机退避，后续仅新增 X 接入，并非首次推出 Hook。
+  evidence_count: 4
+- capability: hooks
+  product: claude
+  status: confirmed
+  change_id: claude-2026-08-05-c411664b
+  date: '2026-08-05'
+  note: 最早记录宣布企业版推理钩子已开放 Beta，可由组织安全服务器在推理前放行或拦截受管提示。
+  evidence_count: 3
+- capability: hooks
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-01-09-5237eb47
+  date: '2026-01-09'
+  note: 最早记录已在修复接受信任后 Hooks 未启用的问题，后续新增 HTTP Hooks 只是扩展既有能力。
+  evidence_count: 189
+- capability: hooks
+  product: cline
+  status: confirmed
+  change_id: cline-2025-10-16-341ff299
+  date: '2025-10-16'
+  note: v3.33.0 首次上线 UserPromptSubmit 生命周期钩子，同版更早的条目仅涉及全局配置目录。
+  evidence_count: 28
+- capability: hooks
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2025-12-22-36f16a35
+  date: '2025-12-22'
+  note: 2.23.0 首次推出 Hooks 系统，支持在工具执行前后运行用户自定义脚本。
+  evidence_count: 109
+- capability: hooks
+  product: codex-cli
+  status: confirmed
+  change_id: codex-cli-2026-03-11-b868127a
+  date: '2026-03-11'
+  note: 此前仅提到允许钩子返回错误，此条首次明确推出支持 SessionStart 和 Stop 事件的实验性钩子引擎。
+  evidence_count: 35
+- capability: hooks
+  product: cursor
+  status: confirmed
+  change_id: cursor-2025-09-29-cd9ddedd
+  date: '2025-09-29'
+  note: Cursor 1.7 首次宣布可用自定义脚本观察、控制和扩展 Agent 循环。
+  evidence_count: 12
+- capability: hooks
+  product: devin
+  status: pre_coverage
+  change_id: devin-2026-10-21-45d87079
+  date: '2026-10-21'
+  note: 最早记录仅修正 Hook 匹配器从只匹配首项改为匹配任一项，证明 Hooks 已存在，但归档未记录其首次推出。
+  evidence_count: 2
+- capability: hooks
+  product: gemini-cli
+  status: confirmed
+  change_id: gemini-cli-2025-11-14-65fc9448
+  date: '2025-11-14'
+  note: 此前仅记录执行规划和输入输出契约，v0.15.0 首次加入 Hooks 执行引擎。
+  evidence_count: 33
+- capability: hooks
+  product: github-copilot-cli
+  status: pre_coverage
+  change_id: github-copilot-cli-2026-01-27-c70c9872
+  date: '2026-01-27'
+  note: 最早记录已在扩展 preToolUse 钩子以拒绝工具执行和修改参数，后续实验性上线的是扩展机制，而非钩子本身。
+  evidence_count: 92
+- capability: hooks
+  product: google-antigravity
+  status: pre_coverage
+  change_id: google-antigravity-2026-08-07-0a66da11
+  date: '2026-08-07'
+  note: 最早记录将无效 Hook 配置从静默忽略改为加载时报错，表明功能此前已存在，但归档未记录首次推出。
+  evidence_count: 7
+- capability: hooks
+  product: kimi-code
+  status: pre_coverage
+  change_id: kimi-code-2026-05-29-0f5fba93
+  date: '2026-05-29'
+  note: 最早记录已在修复被拦截提示的 Hook 对话保留问题，后续仅新增事件和插件声明方式。
+  evidence_count: 12
+- capability: hooks
+  product: opencode
+  status: confirmed
+  change_id: opencode-2026-01-19-a0a94142
+  date: '2026-01-19'
+  note: 归档最早记录明确新增命令执行前的钩子，而非修复既有钩子。
+  evidence_count: 12
+- capability: hooks
+  product: openhands
+  status: confirmed
+  change_id: openhands-2026-03-30-9bba1b71
+  date: '2026-03-30'
+  note: 1.6.0 版发布说明明确写明“Added support for hooks”，是覆盖范围内首次推出记录。
+  evidence_count: 4
+- capability: hooks
+  product: orca
+  status: pre_coverage
+  change_id: orca-2026-04-28-7db94922
+  date: '2026-04-28'
+  note: 最早记录仅为既有 Agent Hooks 增加存活 PTY 的磁盘端点发现，后续也无钩子本身的首发记录。
+  evidence_count: 71
+- capability: hooks
+  product: qoder-cn
+  status: pre_coverage
+  change_id: qoder-cn-2026-09-17-6ba96b32
+  date: '2026-09-17'
+  note: 唯一记录新增的是复用 ~/.qoder 中的用户级 Hooks 配置，并未宣布首次推出 Hooks。
+  evidence_count: 1
+- capability: hooks
+  product: t3-code
+  status: pre_coverage
+  change_id: t3-code-2026-10-21-bb488041
+  date: '2026-10-21'
+  note: 最早记录仅修复 Claude Hook 丢弃提示时的原因显示，证明该能力已存在，但归档未记录其首次推出。
+  evidence_count: 3
+- capability: hooks
+  product: windsurf
+  status: confirmed
+  change_id: windsurf-2025-11-13-37b8c65a
+  date: '2025-11-13'
+  note: 稳定版归档最早明确宣布推出新的 Cascade Hooks 功能，并向所有套餐开放。
+  evidence_count: 20
+- capability: ide-integration
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-01-22-ac3718c4
+  date: '2026-01-22'
+  note: 最早记录已在修复 Windows 上 IDE 侧边栏启动时不显示的问题，结合早期版本归档缺口，判定联动能力在覆盖前已存在。
+  evidence_count: 13
+- capability: ide-integration
+  product: codebuddy-code
+  status: pre_coverage
+  change_id: codebuddy-code-2026-02-02-50900c64
+  date: '2026-02-02'
+  note: 最早记录仅新增通过 ACP 向 IDE 同步会话标题，后续也只是修复命令推送或扩展既有 /ide，未记录联动能力本身的推出。
+  evidence_count: 5
+- capability: ide-integration
+  product: codex-cli
+  status: confirmed
+  change_id: codex-cli-2026-05-07-a6dcc5fc
+  date: '2026-05-07'
+  note: 该版本将 `/ide` 上下文注入列为 TUI 新增能力，但未明确称其为首次推出。
+  evidence_count: 1
+- capability: ide-integration
+  product: gemini-cli
+  status: confirmed
+  change_id: gemini-cli-2025-07-19-5950389d
+  date: '2025-07-19'
+  note: v0.1.13 首次明确推出 VS Code 伴随扩展，此前仅新增编辑器支持，未明确引入 IDE 上下文联动。
+  evidence_count: 56
+- capability: ide-integration
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2026-02-12-2ba73aa8
+  date: '2026-02-12'
+  note: 归档首条记录明确宣布 CLI 已支持与 VS Code 集成，并指引用户通过 /ide 了解详情。
+  evidence_count: 8
+- capability: ide-integration
+  product: kimi-code
+  status: pre_coverage
+  change_id: kimi-code-2026-06-23-2942cc30
+  date: '2026-06-23'
+  note: 最早且唯一的记录是修复 Zed 等 ACP 编辑器无法启动新线程的问题，说明联动已存在，但未记录其首次推出。
+  evidence_count: 1
+- capability: ide-integration
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2026-04-26-7919f95d
+  date: '2026-04-26'
+  note: 最早记录仅为既有编辑器上下文新增 Zed 选区支持，并非首次推出编辑器联动。
+  evidence_count: 5
+- capability: image-generation
+  product: chatgpt
+  status: confirmed
+  change_id: chatgpt-2023-10-16-4fe94647
+  date: '2023-10-16'
+  note: 归档中最早的记录宣布以 Beta 形式推出 DALL·E 3 集成，使 ChatGPT 能直接按用户请求生成图像。
+  evidence_count: 23
+- capability: image-generation
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2026-01-26-91644aa1
+  date: '2026-01-26'
+  note: 2.39.0 明确宣布“新增 ImageGen 工具”，首次支持根据文本描述直接生成图片。
+  evidence_count: 11
+- capability: image-generation
+  product: codex-cli
+  status: pre_coverage
+  change_id: codex-cli-2026-03-05-1f8a2606
+  date: '2026-03-05'
+  note: 最早记录已扩展图像生成事件处理，后续仅改为默认启用或新增独立扩展，未记录能力首发。
+  evidence_count: 11
+- capability: image-generation
+  product: gemini
+  status: confirmed
+  change_id: gemini-2024-02-01-21db9fd8
+  date: '2024-02-01'
+  note: 官方首次宣布 Bard 新增图像生成功能，用户可用英文提示词直接生成并下载图片。
+  evidence_count: 6
+- capability: image-generation
+  product: github-copilot-cli
+  status: pre_coverage
+  change_id: github-copilot-cli-2026-11-13-3e1eb9dd
+  date: '2026-11-13'
+  note: 唯一记录仅修复 settings.json 为空或仅含空白时的图像生成，证明功能已存在，但未记录首次推出。
+  evidence_count: 1
+- capability: image-generation
+  product: microsoft-365-copilot
+  status: confirmed
+  change_id: microsoft-365-copilot-2026-01-27-051f37fc
+  date: '2026-01-27'
+  note: 最早的上线记录明确说明，用户可在内置的 Agent Builder 中用自定义提示词生成图标。
+  evidence_count: 7
+- capability: image-generation
+  product: opencode
+  status: confirmed
+  change_id: opencode-2026-10-29-d4a18f9b
+  date: '2026-10-29'
+  note: 此前仅新增插件与 SDK 的实验性 API，此版首次让代理在连接支持图像模型的提供商后无需额外配置即可生图。
+  evidence_count: 2
+- capability: image-input
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-07-27-0f26bca1
+  date: '2026-07-27'
+  note: 最早记录已在修复图片上传问题，后续新增的是特定模型的图片输入支持，而非首次推出该能力。
+  evidence_count: 19
+- capability: image-input
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2025-12-19-aa190841
+  date: '2025-12-19'
+  note: 覆盖首日仅为已附加的图片新增可点击链接，说明图片输入在覆盖前已存在。
+  evidence_count: 28
+- capability: image-input
+  product: cline
+  status: confirmed
+  change_id: cline-2024-08-08-88800952
+  date: '2024-08-08'
+  note: 归档中最早的记录明确宣布新增在消息中附加图片的能力。
+  evidence_count: 11
+- capability: image-input
+  product: codebuddy-code
+  status: pre_coverage
+  change_id: codebuddy-code-2026-02-03-7b68311c
+  date: '2026-02-03'
+  note: 最早的对话图片记录是修复图片过大等导致的请求失败，随后仅改进图片粘贴，未记录首次推出。
+  evidence_count: 40
+- capability: image-input
+  product: codex-cli
+  status: confirmed
+  change_id: codex-cli-2025-08-26-41382268
+  date: '2025-08-26'
+  note: 归档中首条记录宣布支持粘贴和拖放图片文件，符合图片输入的定义。
+  evidence_count: 38
+- capability: image-input
+  product: cursor
+  status: confirmed
+  change_id: cursor-2023-11-21-c233ab0c
+  date: '2023-11-21'
+  note: 官方最早在夜间版聊天中接入 GPT-V，明确支持将截图或图片拖入输入框作为上下文。
+  evidence_count: 13
+- capability: image-input
+  product: gemini-cli
+  status: pre_coverage
+  change_id: gemini-cli-2025-07-11-5e92d194
+  date: '2025-07-11'
+  note: 最早记录仅新增 .svg 格式支持，后续扩展至多图拖放和平台粘贴，未见图片输入本身的首发记录。
+  evidence_count: 4
+- capability: image-input
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2025-10-02-44c15be6
+  date: '2025-10-02'
+  note: v0.0.333 首次宣布新增图片支持，可用 @ 引用图片文件作为模型输入。
+  evidence_count: 25
+- capability: image-input
+  product: google-antigravity
+  status: pre_coverage
+  change_id: google-antigravity-2026-08-13-182be851
+  date: '2026-08-13'
+  note: 最早记录已在修复 Windows 上附加图片失败的问题，后续新增的只是 WebP 格式支持，未见图片输入首发记录。
+  evidence_count: 9
+- capability: image-input
+  product: kimi-code
+  status: pre_coverage
+  change_id: kimi-code-2026-06-22-271cbfe8
+  date: '2026-06-22'
+  note: 最早记录已在修复图片扩展名不符导致的模型请求失败，后续也只有修复或改进，未见首次推出记录。
+  evidence_count: 16
+- capability: image-input
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2025-12-29-faeb1afc
+  date: '2025-12-29'
+  note: 最早记录新增的是图片预览而非图片输入，后续也仅涉及附件存储和粘贴修复，表明输入能力很可能早于覆盖起点。
+  evidence_count: 19
+- capability: image-input
+  product: orca
+  status: pre_coverage
+  change_id: orca-2026-04-11-7d877957
+  date: '2026-04-11'
+  note: 最早记录已是修复终端 Cmd+V 粘贴图片，后续 Web 远程终端支持仅是扩展，归档未记录首次推出。
+  evidence_count: 44
+- capability: image-input
+  product: qoder
+  status: pre_coverage
+  change_id: qoder-2026-08-31-d59cbf5b
+  date: '2026-08-31'
+  note: 最早记录已在修复视觉模型无法处理图片输入的问题，后续轻触分享只是新增传图方式。
+  evidence_count: 3
+- capability: image-input
+  product: qoder-cn
+  status: confirmed
+  change_id: qoder-cn-2024-11-14-2cf9e839
+  date: '2024-11-14'
+  note: 1.4.9 新增多模态问答模式，用户可选择图片作为代码生成和问题分析的上下文。
+  evidence_count: 5
+- capability: image-input
+  product: t3-code
+  status: pre_coverage
+  change_id: t3-code-2026-08-07-0182b0fe
+  date: '2026-08-07'
+  note: 最早记录是移动端拖图支持修复，同版已改进既有的截图粘贴流程，未见图片输入本身的首发记录。
+  evidence_count: 22
+- capability: image-input
+  product: windsurf
+  status: confirmed
+  change_id: windsurf-2025-05-20-b967dc66
+  date: '2025-05-20'
+  note: 最早候选明确宣布为 SWE-1 新增多模态图片输入支持，但未说明桌面端的粘贴或附件入口是否同期推出。
+  evidence_count: 8
+- capability: issue-tracker
+  product: cursor
+  status: confirmed
+  change_id: cursor-2025-08-21-a5d2d2fb
+  date: '2025-08-21'
+  note: 最早记录以“can now”宣布可直接从 Linear issue 启动后台 Agent 并委派任务。
+  evidence_count: 3
+- capability: issue-tracker
+  product: devin
+  status: confirmed
+  change_id: devin-2025-04-08-3c750d58
+  date: '2025-04-08'
+  note: 官方宣布原生 Linear 集成正式上线，可直接从 Linear 工单启动 Devin 会话。
+  evidence_count: 35
+- capability: issue-tracker
+  product: openhands
+  status: pre_coverage
+  change_id: openhands-2024-12-04-8a7d6f08
+  date: '2024-12-04'
+  note: 最早记录仅修复 Resolver 找不到空描述 issue 的问题，后续 GitLab 支持和首页任务入口均属扩展。
+  evidence_count: 13
+- capability: issue-tracker
+  product: orca
+  status: confirmed
+  change_id: orca-2026-04-10-aca3c12b
+  date: '2026-04-10'
+  note: 归档最早的功能发布记录明确新增了通过 GitHub Issue 命令自动创建 worktree 的能力。
+  evidence_count: 144
+- capability: issue-tracker
+  product: qoder
+  status: confirmed
+  change_id: qoder-2026-11-13-c0c3103e
+  date: '2026-11-13'
+  note: 首条更新宣布已启用项目协作的账户可将 Issue 指派给可用的 Agent，后续才扩展至 Agent Teams。
+  evidence_count: 2
+- capability: issue-tracker
+  product: t3-code
+  status: confirmed
+  change_id: t3-code-2026-11-20-927f60a6
+  date: '2026-11-20'
+  note: 新增 Issues 页面首次明确支持将 issue 交给 Agent，更早的命令面板记录仅提到分流。
+  evidence_count: 25
+- capability: lsp
+  product: claude-code
+  status: confirmed
+  change_id: claude-code-2025-12-19-fe9acdc7
+  date: '2025-12-19'
+  note: 覆盖起点的 v2.0.74 明确宣布新增 LSP 工具，支持跳转定义、查找引用和悬停文档。
+  evidence_count: 20
+- capability: lsp
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2026-01-13-f132eb4e
+  date: '2026-01-13'
+  note: 归档最早记录明确写明“新增 LSP 工具，提供语言服务器协议支持”，是该能力的首次推出。
+  evidence_count: 2
+- capability: lsp
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2026-01-29-e8d86665
+  date: '2026-01-29'
+  note: v0.0.399 首次新增用于代码智能的 LSP 工具，启用需员工专用开关。
+  evidence_count: 23
+- capability: lsp
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2025-12-19-61b73d95
+  date: '2025-12-19'
+  note: '覆盖首日的“Terminal LSP: add oxlint server”是在扩展已有的 LSP 能力，并非首次推出。'
+  evidence_count: 18
+- capability: managed-settings
+  product: chatgpt
+  status: confirmed
+  change_id: chatgpt-2026-06-04-0a32a7c5
+  date: '2026-06-04'
+  note: 锁定模式开放时首次明确记录管理员可通过工作区设置管控成员访问，更早条目未明确组织策略。
+  evidence_count: 8
+- capability: managed-settings
+  product: cindy
+  status: confirmed
+  change_id: cindy-2026-09-24-4016c23d
+  date: '2026-09-24'
+  note: 此前仅提及可关闭的默认 Beta 渠道，此条首次记录企业统一下发模型、凭证与技能，且个人配置不能覆盖。
+  evidence_count: 4
+- capability: managed-settings
+  product: claude
+  status: confirmed
+  change_id: claude-2025-08-21-ba9a49a2
+  date: '2025-08-21'
+  note: 最早记录宣布团队和企业可启停公开桌面扩展并上传自定义扩展，属于组织级工具管控。
+  evidence_count: 81
+- capability: managed-settings
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-01-09-5e7b6fe4
+  date: '2026-01-09'
+  note: 最早记录已弃用旧版 Windows 托管设置路径并要求管理员迁移，表明该能力在归档覆盖前已存在。
+  evidence_count: 182
+- capability: managed-settings
+  product: cline
+  status: pre_coverage
+  change_id: cline-2025-10-16-1571cbfc
+  date: '2025-10-16'
+  note: 最早记录仅在检测到既有远程配置时锁定组织切换，后续均为扩展，未见首次推出记录。
+  evidence_count: 12
+- capability: managed-settings
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2026-01-15-3c0745b8
+  date: '2026-01-15'
+  note: 2.36.0 新增系统级配置目录，首次支持 IT 管理员统一部署权限规则和配置策略。
+  evidence_count: 13
+- capability: managed-settings
+  product: codex-cli
+  status: confirmed
+  change_id: codex-cli-2025-10-23-ff83261c
+  date: '2025-10-23'
+  note: 最早记录新增强制登录方式和工作区配置，可配合托管配置实施组织级访问管控。
+  evidence_count: 32
+- capability: managed-settings
+  product: cursor
+  status: pre_coverage
+  change_id: cursor-2025-03-23-2f617bae
+  date: '2025-03-23'
+  note: 最早符合定义的记录仅改善团队管理员已配置的自动运行控件的状态显示，未记录该能力的首次推出。
+  evidence_count: 36
+- capability: managed-settings
+  product: devin
+  status: confirmed
+  change_id: devin-2024-09-03-63f06002
+  date: '2024-09-03'
+  note: 归档最早公布的企业部署选项支持在企业自有 VPC 中部署 DevBox 并在自有云中存储数据，符合专属域部署定义。
+  evidence_count: 137
+- capability: managed-settings
+  product: gemini
+  status: confirmed
+  change_id: gemini-2023-05-05-c6b83641
+  date: '2023-05-05'
+  note: 官方首次宣布 Workspace 管理员可为整个网域启用 Bard，属于组织级访问管控。
+  evidence_count: 7
+- capability: managed-settings
+  product: gemini-cli
+  status: confirmed
+  change_id: gemini-cli-2025-07-11-8258e7cd
+  date: '2025-07-11'
+  note: v0.1.10 明确新增供管理员配置的系统级设置文件，是归档内首次引入托管设置。
+  evidence_count: 11
+- capability: managed-settings
+  product: github-copilot-cli
+  status: pre_coverage
+  change_id: github-copilot-cli-2026-03-23-172dcd49
+  date: '2026-03-23'
+  note: 最早记录仅将第三方 MCP 服务器的既有组织策略扩大至所有用户，后续也未记录该能力的首次推出。
+  evidence_count: 60
+- capability: managed-settings
+  product: google-antigravity
+  status: confirmed
+  change_id: google-antigravity-2026-07-31-dca40498
+  date: '2026-07-31'
+  note: 归档最早记录明确宣布新增涵盖浏览器功能、MCP 白名单和权限阈值的企业管理员策略。
+  evidence_count: 11
+- capability: managed-settings
+  product: microsoft-365-copilot
+  status: confirmed
+  change_id: microsoft-365-copilot-2026-01-13-01fe8357
+  date: '2026-01-13'
+  note: 覆盖首日的记录明确宣布推出管理员控件，让组织自定义 Copilot Chat 中免责声明的显示方式。
+  evidence_count: 13
+- capability: managed-settings
+  product: opencode
+  status: confirmed
+  change_id: opencode-2026-04-04-357353bc
+  date: '2026-04-04'
+  note: 最早记录明确新增 macOS 托管设置，支持管理员通过 MDM 强制下发配置。
+  evidence_count: 4
+- capability: managed-settings
+  product: openhands
+  status: pre_coverage
+  change_id: openhands-2026-07-06-24c312c7
+  date: '2026-07-06'
+  note: 最早记录已在恢复托管成员密钥的回退机制，后续条目均为既有组织管控的扩展。
+  evidence_count: 9
+- capability: managed-settings
+  product: orca
+  status: confirmed
+  change_id: orca-2026-11-23-303a660c
+  date: '2026-11-23'
+  note: 首条发布记录宣布在 Orca 中应用团队策略，后续记录才将策略管控扩展至具体功能。
+  evidence_count: 11
+- capability: managed-settings
+  product: qoder
+  status: confirmed
+  change_id: qoder-2026-08-28-11eb6953
+  date: '2026-08-28'
+  note: 覆盖起点次日的官方更新明确新增了针对扩展和 MCP 服务器的企业策略管控。
+  evidence_count: 3
+- capability: managed-settings
+  product: qoder-cn
+  status: confirmed
+  change_id: qoder-cn-2024-07-13-876a4a4f
+  date: '2024-07-13'
+  note: 最早记录明确称“新增支持企业级知识库按部门配置可见开发者范围”，属于组织级访问权限管控。
+  evidence_count: 7
+- capability: managed-settings
+  product: t3-code
+  status: confirmed
+  change_id: t3-code-2026-11-04-646604e1
+  date: '2026-11-04'
+  note: 此前仅修复 Claude 托管策略的取值，v0.1.7 首次明确新增 T3 Code 组织级托管配置。
+  evidence_count: 8
+- capability: managed-settings
+  product: windsurf
+  status: confirmed
+  change_id: windsurf-2025-05-06-2878610e
+  date: '2025-05-06'
+  note: 最早记录宣布团队管理员可统一管理团队的 Deploy 权限和设置，属于组织级管控。
+  evidence_count: 17
+- capability: mcp
+  product: chatgpt
+  status: confirmed
+  change_id: chatgpt-2025-06-04-ad9e9b69
+  date: '2025-06-04'
+  note: 最早记录明确宣布管理员和用户现可通过 MCP 构建并部署自定义连接器，接入专有系统。
+  evidence_count: 3
+- capability: mcp
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-07-30-c2f262d2
+  date: '2026-07-30'
+  note: 最早记录将已有的 MCP 工具桥接扩展至 SSH 远端 Codex 会话，并非首次推出 MCP 接入。
+  evidence_count: 12
+- capability: mcp
+  product: claude
+  status: pre_coverage
+  change_id: claude-2026-05-12-0721b3ad
+  date: '2026-05-12'
+  note: 最早记录称新增逾20个MCP连接器，是对既有接入能力的扩展，候选中未见该能力的首发记录。
+  evidence_count: 18
+- capability: mcp
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-01-09-2fe60549
+  date: '2026-01-09'
+  note: 最早记录仅调整 `/plugins` 已安装标签页中 MCP 的分组展示，表明接入能力在归档覆盖前已存在。
+  evidence_count: 312
+- capability: mcp
+  product: cline
+  status: confirmed
+  change_id: cline-2024-12-12-da66da6d
+  date: '2024-12-12'
+  note: v2.2.0 首次明确宣布可通过菜单栏的新服务器图标添加并配置 MCP 服务器。
+  evidence_count: 67
+- capability: mcp
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2025-12-20-206c6de4
+  date: '2025-12-20'
+  note: 2.22.0 首次明确宣布「新增 MCP 服务器集成」，可连接外部工具提供商。
+  evidence_count: 161
+- capability: mcp
+  product: codex-cli
+  status: pre_coverage
+  change_id: codex-cli-2025-07-19-bcdf92f1
+  date: '2025-07-19'
+  note: 最早记录修复了 MCP 工具名称过长的长期问题，后续仅扩展接口，未见客户端接入的首发记录。
+  evidence_count: 169
+- capability: mcp
+  product: cursor
+  status: confirmed
+  change_id: cursor-2025-01-23-4935f52f
+  date: '2025-01-23'
+  note: 归档最早记录以“Also adds MCP support”明确宣布 Cursor 0.45.x 新增 MCP 支持。
+  evidence_count: 43
+- capability: mcp
+  product: devin
+  status: pre_coverage
+  change_id: devin-2025-07-28-2ac5e1ec
+  date: '2025-07-28'
+  note: 最早记录仅新增配置 MCP 服务器时直接创建和引用密钥的功能，表明 MCP 接入此前已存在，归档未见首发记录。
+  evidence_count: 118
+- capability: mcp
+  product: gemini-cli
+  status: pre_coverage
+  change_id: gemini-cli-2025-07-01-ddf18e65
+  date: '2025-07-01'
+  note: 最早记录仅为已有的远程 MCP 接入新增自定义 HTTP 请求头，后续也未记录该能力首次推出。
+  evidence_count: 140
+- capability: mcp
+  product: github-copilot-cli
+  status: pre_coverage
+  change_id: github-copilot-cli-2025-10-01-5dd49bef
+  date: '2025-10-01'
+  note: 最早记录已在修复切换用户后 GitHub MCP 服务器仍使用旧身份的问题，后续记录也未宣布首次推出 MCP 接入。
+  evidence_count: 293
+- capability: mcp
+  product: google-antigravity
+  status: pre_coverage
+  change_id: google-antigravity-2026-03-25-fe8710f7
+  date: '2026-03-25'
+  note: 最早记录仅称“改进 MCP 身份验证”，表明接入能力当时已存在，归档未记录其首次上线。
+  evidence_count: 30
+- capability: mcp
+  product: kimi-code
+  status: pre_coverage
+  change_id: kimi-code-2026-05-27-0288c170
+  date: '2026-05-27'
+  note: 最早记录仅新增由插件提供的 MCP 服务器，后续也只是扩展或修复，未记录基础 MCP 接入的首次推出。
+  evidence_count: 20
+- capability: mcp
+  product: microsoft-365-copilot
+  status: confirmed
+  change_id: microsoft-365-copilot-2026-06-02-5439b6fa
+  date: '2026-06-02'
+  note: 最早记录宣布联合连接器正式上线，明确支持 Copilot 通过 MCP 实时读取第三方数据。
+  evidence_count: 5
+- capability: mcp
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2025-12-31-5f376c0e
+  date: '2025-12-31'
+  note: 最早记录仅新增将 MCP 提示词用作斜杠命令的功能，同版已为现有 MCP 工具调用添加可配置超时，并非首次推出 MCP 接入。
+  evidence_count: 93
+- capability: mcp
+  product: openhands
+  status: confirmed
+  change_id: openhands-2025-08-20-5236a8f7
+  date: '2025-08-20'
+  note: 0.54.0 首次明确宣布在 OpenHands Cloud 启用 MCP，较早记录未确认云端可用。
+  evidence_count: 34
+- capability: mcp
+  product: orca
+  status: pre_coverage
+  change_id: orca-2026-05-17-8f752acc
+  date: '2026-05-17'
+  note: 最早仅新增 MCP 配置检查器，后续修复已有服务器登录状态，12 月才新增在 Orca 内直接添加服务器的方式。
+  evidence_count: 26
+- capability: mcp
+  product: qoder
+  status: pre_coverage
+  change_id: qoder-2026-08-27-7ea0ee68
+  date: '2026-08-27'
+  note: 覆盖首日已在改进 MCP 授权、重连和状态同步，次日新增的只是企业管控，并非首次支持 MCP。
+  evidence_count: 13
+- capability: mcp
+  product: qoder-cn
+  status: confirmed
+  change_id: qoder-cn-2025-04-30-e0014943
+  date: '2025-04-30'
+  note: 2.5.0 首次宣布编程智能体支持配置 MCP 工具，并集成魔搭 MCP 广场。
+  evidence_count: 7
+- capability: mcp
+  product: t3-code
+  status: pre_coverage
+  change_id: t3-code-2026-06-29-5626e69e
+  date: '2026-06-29'
+  note: 最早记录仅为既有 MCP 会话新增 DELETE 终止方式，后续线程内登录也并非首次引入 MCP 接入。
+  evidence_count: 55
+- capability: mcp
+  product: windsurf
+  status: pre_coverage
+  change_id: windsurf-2025-04-02-3a3ea5f7
+  date: '2025-04-02'
+  note: 覆盖首条仅宣布 JSON 配置新增对 SSE MCP 服务器的支持，是既有 MCP 接入能力的扩展。
+  evidence_count: 57
+- capability: memory
+  product: chatgpt
+  status: confirmed
+  change_id: chatgpt-2024-02-13-9c4bd97c
+  date: '2024-02-13'
+  note: 官方首次宣布测试可由用户管理的跨对话记忆，随后才扩大至 Plus 用户。
+  evidence_count: 34
+- capability: memory
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-07-30-8d1663b8
+  date: '2026-07-30'
+  note: 最早记录仅扩展既有 Maker Memory 的主机与路径隔离，后续新增的是自带记忆的 Pi 引擎，并非首次推出记忆。
+  evidence_count: 8
+- capability: memory
+  product: claude
+  status: confirmed
+  change_id: claude-2025-08-11-4839802d
+  date: '2025-08-11'
+  note: 8月11日已可提示Claude搜索过往聊天以延续上下文，早于9月推出的自动记忆摘要。
+  evidence_count: 14
+- capability: memory
+  product: claude-code
+  status: confirmed
+  change_id: claude-code-2026-02-05-e5333249
+  date: '2026-02-05'
+  note: 最早记录宣布 Claude 现可在工作中自动记录并调用记忆，表明该能力已上线。
+  evidence_count: 20
+- capability: memory
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2026-02-04-c113328a
+  date: '2026-02-04'
+  note: 此前仅提及记忆热更新，2.47.0 明确新增可启用的实验性跨会话持久记忆。
+  evidence_count: 34
+- capability: memory
+  product: codex-cli
+  status: pre_coverage
+  change_id: codex-cli-2026-02-11-4e201fe7
+  date: '2026-02-11'
+  note: 最早记录已是“mem v2”的整合，后续仅调整记忆处理或新增管理命令，未见首次推出记录。
+  evidence_count: 18
+- capability: memory
+  product: cursor
+  status: confirmed
+  change_id: cursor-2025-06-04-b73022a3
+  date: '2025-06-04'
+  note: 1.0 首次推出 Memories，可跨对话引用记住的事实并在设置中管理；1.2 才转为正式可用。
+  evidence_count: 6
+- capability: memory
+  product: devin
+  status: confirmed
+  change_id: devin-2024-05-29-06218eda
+  date: '2024-05-29'
+  note: 首条记录推出 Knowledge，用户可持续补充知识，Devin 会在后续会话中按需自动回忆相关内容。
+  evidence_count: 14
+- capability: memory
+  product: gemini
+  status: confirmed
+  change_id: gemini-2024-11-19-61e4c2fb
+  date: '2024-11-19'
+  note: 官方以“Starting today”宣布，Gemini Advanced 即日起可按用户要求记住其兴趣与偏好。
+  evidence_count: 5
+- capability: memory
+  product: gemini-cli
+  status: pre_coverage
+  change_id: gemini-cli-2025-08-02-df341be7
+  date: '2025-08-02'
+  note: 更早的目录搜索设置仅涉及指令文件发现，首条有效记录为已有的 save_memory 新增确认和编辑。
+  evidence_count: 26
+- capability: memory
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2026-01-16-9f1af453
+  date: '2026-01-16'
+  note: 最早记录明确新增可跨会话保存事实的记忆工具，并将仓库记忆注入提示。
+  evidence_count: 20
+- capability: memory
+  product: openhands
+  status: pre_coverage
+  change_id: openhands-2024-07-13-ad271354
+  date: '2024-07-13'
+  note: 最早记录已在弃用 recall action 和 search_memory，后续推出的是记忆界面，而非记忆能力本身。
+  evidence_count: 4
+- capability: memory
+  product: orca
+  status: pre_coverage
+  change_id: orca-2026-11-20-45423ea1
+  date: '2026-11-20'
+  note: 最早记录已在修复记忆历史的撤销状态，后续仅重设计编辑器和扩展记忆功能，未见首次推出记录。
+  evidence_count: 4
+- capability: memory
+  product: qoder
+  status: pre_coverage
+  change_id: qoder-2026-10-14-a662bc95
+  date: '2026-10-14'
+  note: 最早记录仅扩展从 SSH 实例导入记忆，后续调整账户记忆管理，均未宣布首次推出记忆。
+  evidence_count: 4
+- capability: memory
+  product: qoder-cn
+  status: confirmed
+  change_id: qoder-cn-2025-04-30-5ae11607
+  date: '2025-04-30'
+  note: 2.5.0 首次宣布“支持基于大模型的自主记忆能力”，可在对话中逐步形成个人与工程记忆。
+  evidence_count: 4
+- capability: memory
+  product: windsurf
+  status: pre_coverage
+  change_id: windsurf-2025-04-02-5fa9e737
+  date: '2025-04-02'
+  note: 归档首条仅新增搜索 Cascade 已生成记忆的功能，表明自动记忆在覆盖起点前已存在。
+  evidence_count: 7
+- capability: mid-turn-steering
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-07-28-69191522
+  date: '2026-07-28'
+  note: 最早记录已在修复转向消息因 Turn ID 失配而无法恢复派发的问题，后续也未见首次推出记录。
+  evidence_count: 15
+- capability: mid-turn-steering
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-01-23-7efe0104
+  date: '2026-01-23'
+  note: 最早记录仅为既有的 queued_command 消息新增 SDK 回放，后续均为修复，未记录排队能力首次上线。
+  evidence_count: 39
+- capability: mid-turn-steering
+  product: cline
+  status: confirmed
+  change_id: cline-2026-06-26-fbc9f196
+  date: '2026-06-26'
+  note: v4.0.0 首次明确新增运行中提交消息并排队的功能，此前仅支持工具反馈或提前输入。
+  evidence_count: 4
+- capability: mid-turn-steering
+  product: codebuddy-code
+  status: pre_coverage
+  change_id: codebuddy-code-2026-02-12-cd5a277d
+  date: '2026-02-12'
+  note: 最早记录仅为「队列消息显示优化」，后续修复确认已有用户消息排队，新增 steer 接口并非该能力首发。
+  evidence_count: 32
+- capability: mid-turn-steering
+  product: codex-cli
+  status: confirmed
+  change_id: codex-cli-2025-08-26-79c47c55
+  date: '2025-08-26'
+  note: 归档中最早的稳定版记录以“Queued messages”推出执行期间的消息排队功能。
+  evidence_count: 29
+- capability: mid-turn-steering
+  product: cursor
+  status: confirmed
+  change_id: cursor-2025-07-03-1b686121
+  date: '2025-07-03'
+  note: Cursor 1.2 首次宣布可在 Agent 执行当前任务时将后续消息加入队列，无需中断任务。
+  evidence_count: 11
+- capability: mid-turn-steering
+  product: gemini-cli
+  status: confirmed
+  change_id: gemini-cli-2025-08-27-6d1b502e
+  date: '2025-08-27'
+  note: v0.2.0 首次实现流式回复期间的消息排队，用户无需中断当前回复即可追加消息。
+  evidence_count: 9
+- capability: mid-turn-steering
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2026-01-13-d2c1cde7
+  date: '2026-01-13'
+  note: 覆盖范围内首条记录即推出在 Copilot 思考期间发送消息以引导或排队的能力。
+  evidence_count: 31
+- capability: mid-turn-steering
+  product: google-antigravity
+  status: confirmed
+  change_id: google-antigravity-2026-07-13-c3e47aba
+  date: '2026-07-13'
+  note: 覆盖范围内，Hub v2.3.0 首次明确宣布新增排队消息支持，并提供执行设置和「立即发送」选项。
+  evidence_count: 14
+- capability: mid-turn-steering
+  product: kimi-code
+  status: confirmed
+  change_id: kimi-code-2026-07-02-d631f057
+  date: '2026-07-02'
+  note: 0.22.0 将停止操作拆为独立按钮，使用户可在当前轮次运行时发送并排队消息而不中断任务。
+  evidence_count: 13
+- capability: mid-turn-steering
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2026-02-05-a7d13b13
+  date: '2026-02-05'
+  note: 最早记录仅修复取消含排队消息的操作时出现的未处理错误，后续也未见该能力的推出记录。
+  evidence_count: 12
+- capability: mid-turn-steering
+  product: orca
+  status: confirmed
+  change_id: orca-2026-06-01-59a6b0d7
+  date: '2026-06-01'
+  note: 最早的更新宣布可向运行中的 Agent 发送备注，已符合执行中追加消息的定义。
+  evidence_count: 35
+- capability: mid-turn-steering
+  product: qoder
+  status: pre_coverage
+  change_id: qoder-2026-09-09-fd3b8cd1
+  date: '2026-09-09'
+  note: 最早记录已修复插话时模型被覆盖的问题，后续也仅修复排队行为，未见首次推出记录。
+  evidence_count: 3
+- capability: mid-turn-steering
+  product: qoder-cn
+  status: confirmed
+  change_id: qoder-cn-2025-09-22-23d48a85
+  date: '2025-09-22'
+  note: 2.6.0 版明确「新增消息排队」，用户可在任务执行中直接发送后续消息，无需等待。
+  evidence_count: 4
+- capability: mid-turn-steering
+  product: t3-code
+  status: pre_coverage
+  change_id: t3-code-2026-07-27-7bea0a7f
+  date: '2026-07-27'
+  note: 最早记录已在修复运行中发送消息，后续新增的是网页端排队，并非该能力首次推出。
+  evidence_count: 67
+- capability: mid-turn-steering
+  product: windsurf
+  status: confirmed
+  change_id: windsurf-2025-09-16-6375cef8
+  date: '2025-09-16'
+  note: v1.12.6 首次宣布可在 Cascade 运行时排队追加消息，当前任务完成后按顺序处理。
+  evidence_count: 8
+- capability: multi-directory
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-10-10-0d893160
+  date: '2026-10-10'
+  note: 最早记录仅将添加目录合并为一个入口并默认授予读写权限，未宣布首次支持多目录。
+  evidence_count: 1
+- capability: multi-directory
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-01-27-85923ae5
+  date: '2026-01-27'
+  note: 最早记录仅新增从既有 `--add-dir` 目录加载 `CLAUDE.md` 的支持，未推出多目录能力本身。
+  evidence_count: 19
+- capability: multi-directory
+  product: cline
+  status: confirmed
+  change_id: cline-2025-09-25-15ff7f85
+  date: '2025-09-25'
+  note: v3.31.0 首次新增可通过功能开关启用的多根工作区设置。
+  evidence_count: 9
+- capability: multi-directory
+  product: codebuddy-code
+  status: pre_coverage
+  change_id: codebuddy-code-2026-06-09-ff395b44
+  date: '2026-06-09'
+  note: 最早记录仅修复既有 `/add-dir` 的目录选择器误触发，后续新增的是管理界面和 API，并非首次推出多目录工作区。
+  evidence_count: 7
+- capability: multi-directory
+  product: codex-cli
+  status: confirmed
+  change_id: codex-cli-2025-10-23-493bd7ae
+  date: '2025-10-23'
+  note: 归档中最早的记录宣布新增 `--add-dir`，让同一会话可访问额外工作目录。
+  evidence_count: 6
+- capability: multi-directory
+  product: cursor
+  status: confirmed
+  change_id: cursor-2025-05-15-cf51837f
+  date: '2025-05-15'
+  note: 0.50 首次宣布可创建多根工作区，让 Cursor 在同一工作区索引并访问多个代码库。
+  evidence_count: 10
+- capability: multi-directory
+  product: gemini-cli
+  status: confirmed
+  change_id: gemini-cli-2025-08-02-7fdaec9c
+  date: '2025-08-02'
+  note: v0.1.16 的 part1 明确新增 `--include-directories` 选项，首次支持多目录工作区。
+  evidence_count: 14
+- capability: multi-directory
+  product: github-copilot-cli
+  status: pre_coverage
+  change_id: github-copilot-cli-2025-12-30-d442f3b9
+  date: '2025-12-30'
+  note: 最早记录仅为已有的 `/add-dir` 命令增加路径参数的 Tab 补全，候选中没有该命令的首次发布记录。
+  evidence_count: 13
+- capability: multi-directory
+  product: google-antigravity
+  status: pre_coverage
+  change_id: google-antigravity-2026-10-15-79c22987
+  date: '2026-10-15'
+  note: 唯一记录仅修复多文件夹项目中 @ 提及搜索漏掉部分文件夹匹配项的问题，未记录该能力的推出。
+  evidence_count: 1
+- capability: multi-directory
+  product: kimi-code
+  status: confirmed
+  change_id: kimi-code-2026-06-22-99f34cc9
+  date: '2026-06-22'
+  note: 0.19.0 首次推出 `/add-dir`，可为当前会话添加额外工作目录。
+  evidence_count: 3
+- capability: multi-directory
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2026-04-16-21080d4f
+  date: '2026-04-16'
+  note: 唯一记录仅修复多个目录同时打开时 TUI 插件加载到错误项目的问题，未记录多目录能力的首次推出。
+  evidence_count: 1
+- capability: multi-directory
+  product: orca
+  status: confirmed
+  change_id: orca-2026-06-11-993895c0
+  date: '2026-06-11'
+  note: 官方明确新增多仓库文件夹工作区（v1），更早的记录仅修复嵌套仓库的项目组导入。
+  evidence_count: 12
+- capability: multi-directory
+  product: qoder
+  status: confirmed
+  change_id: qoder-2026-10-30-35496a05
+  date: '2026-10-30'
+  note: 官方首次宣布一个项目现在可以关联多个代码仓库，符合多仓库项目的计入标准。
+  evidence_count: 1
+- capability: multi-directory
+  product: t3-code
+  status: confirmed
+  change_id: t3-code-2026-11-25-c1d837d0
+  date: '2026-11-25'
+  note: 早期仅修复从 add-dir 参数发现技能的问题，v0.1.12 首次明确推出同一会话跨多个仓库工作。
+  evidence_count: 5
+- capability: multi-directory
+  product: windsurf
+  status: pre_coverage
+  change_id: windsurf-2026-07-17-91cca6d9
+  date: '2026-07-17'
+  note: 最早记录仅将自定义项和技能计数扩展到所有已打开的工作区文件夹，未记录多目录能力的首次推出。
+  evidence_count: 6
+- capability: multi-harness
+  product: cindy
+  status: confirmed
+  change_id: cindy-2026-08-02-5ab619cc
+  date: '2026-08-02'
+  note: 最早记录明确宣布「新增 Pi 代理引擎」，且订阅用户可在新建对话时切换使用，属于代理引擎接入而非模型切换。
+  evidence_count: 8
+- capability: multi-harness
+  product: openhands
+  status: confirmed
+  change_id: openhands-2026-06-10-a0b3e5fb
+  date: '2026-06-10'
+  note: 1.8.0 首次推出通用 ACP Agent 界面，支持接入不同 Agent，而非仅切换底层模型。
+  evidence_count: 6
+- capability: multi-harness
+  product: orca
+  status: pre_coverage
+  change_id: orca-2026-04-12-ee555197
+  date: '2026-04-12'
+  note: 最早记录仅新增 Pi 标题栏状态跟踪，随后修复 Claude CLI 路径解析，表明多 Agent 接入早已存在。
+  evidence_count: 143
+- capability: multi-harness
+  product: t3-code
+  status: confirmed
+  change_id: t3-code-2026-03-20-cea2d487
+  date: '2026-03-20'
+  note: v0.0.12 首次明确记录“add Claude Code adapter”，已推出第三方 Agent 接入。
+  evidence_count: 36
+- capability: next-edit
+  product: cursor
+  status: confirmed
+  change_id: cursor-2023-11-10-f1f4d555
+  date: '2023-11-10'
+  note: 官方首次推出 Copilot++ Beta，根据近期编辑在光标周围建议代码改动，而非仅补全当前行。
+  evidence_count: 38
+- capability: next-edit
+  product: qoder-cn
+  status: pre_coverage
+  change_id: qoder-cn-2024-01-21-ced59a1c
+  date: '2024-01-21'
+  note: 最早记录仅称“优化行间生成触发机制”，表明该能力早已存在，后续新增 NES 并非该能力首发。
+  evidence_count: 10
+- capability: next-edit
+  product: windsurf
+  status: pre_coverage
+  change_id: windsurf-2025-04-02-62e97469
+  date: '2025-04-02'
+  note: 覆盖起点的首条记录仅为既有的 Windsurf Tab 新增 Jupyter Notebook 支持，并非首次推出 Tab。
+  evidence_count: 8
+- capability: parallel-sessions
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-08-07-1555693a
+  date: '2026-08-07'
+  note: 最早记录扩展任务视图至八窗格，同版修复多任务并行阻塞，未记录并行会话首次上线。
+  evidence_count: 6
+- capability: parallel-sessions
+  product: claude-code
+  status: confirmed
+  change_id: claude-code-2026-03-06-3b2182bd
+  date: '2026-03-06'
+  note: 官方首次在 VS Code 活动栏新增全量会话列表，支持将各会话作为独立编辑器打开和切换。
+  evidence_count: 19
+- capability: parallel-sessions
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2026-07-30-c4985239
+  date: '2026-07-30'
+  note: 早期记录仅说明支持多会话切换；全新 Agent View 首次提供独立后台会话的统一列表和派发入口。
+  evidence_count: 9
+- capability: parallel-sessions
+  product: codex-cli
+  status: confirmed
+  change_id: codex-cli-2026-08-20-a686a288
+  date: '2026-08-20'
+  note: 此前仅见程序化派生会话或侧聊改进，此条首次新增可搜索、启动和管理任务的交互式 codex agents 面板。
+  evidence_count: 17
+- capability: parallel-sessions
+  product: cursor
+  status: confirmed
+  change_id: cursor-2024-08-02-723c4991
+  date: '2024-08-02'
+  note: 最早记录同时宣布支持 Composer 并发运行并提供控制面板，已符合并行会话管理定义。
+  evidence_count: 16
+- capability: parallel-sessions
+  product: devin
+  status: confirmed
+  change_id: devin-2025-03-19-241a2d34
+  date: '2025-03-19'
+  note: 更早的复制按钮仅预填新会话，官方随后推出 Session Manager，首次明确支持集中查看和筛选会话。
+  evidence_count: 12
+- capability: parallel-sessions
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2026-03-20-970de9a1
+  date: '2026-03-20'
+  note: 首条记录新增实验性多并发会话支持，后续记录证实可切换会话，Sessions 侧边栏是后续扩展。
+  evidence_count: 9
+- capability: parallel-sessions
+  product: google-antigravity
+  status: pre_coverage
+  change_id: google-antigravity-2026-02-03-23fa7b84
+  date: '2026-02-03'
+  note: 最早记录仅称加快 Agent Manager 的 @-mention 搜索结果加载，证明面板已存在，但未记录其首次推出。
+  evidence_count: 1
+- capability: parallel-sessions
+  product: openhands
+  status: confirmed
+  change_id: openhands-2025-01-07-e7b26e00
+  date: '2025-01-07'
+  note: 更早的记录仅涉及 CLI 并发，此条首次通过功能标志启用多会话功能。
+  evidence_count: 3
+- capability: parallel-sessions
+  product: orca
+  status: pre_coverage
+  change_id: orca-2026-04-15-bdc5eb55
+  date: '2026-04-15'
+  note: 最早记录仅修复分组会话状态恢复，后续 Agent Dashboard v2 也是既有能力的升级。
+  evidence_count: 29
+- capability: parallel-sessions
+  product: t3-code
+  status: confirmed
+  change_id: t3-code-2026-09-29-916f8a70
+  date: '2026-09-29'
+  note: 此前仅新增后台建线程和列表管理操作，v0.0.43 首次明确支持在独立 worktree 中同时启动多个模型会话。
+  evidence_count: 8
+- capability: parallel-sessions
+  product: windsurf
+  status: confirmed
+  change_id: windsurf-2025-12-24-8b00e5c1
+  date: '2025-12-24'
+  note: 此前仅支持切换会话后继续后台运行，此条首次推出同窗格或标签页管理，并支持并排比较会话输出。
+  evidence_count: 15
+- capability: permission-rules
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-07-27-03935881
+  date: '2026-07-27'
+  note: 最早记录称浏览器等内置工具“不再对每个操作逐一弹权限确认窗”，是调整已有的逐操作审批，而非首次推出。
+  evidence_count: 34
+- capability: permission-rules
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2025-12-19-0212d86a
+  date: '2025-12-19'
+  note: 覆盖首日即修复技能的 allowed-tools 未应用于其调用工具的问题，表明工具允许规则在覆盖前已存在。
+  evidence_count: 337
+- capability: permission-rules
+  product: cline
+  status: confirmed
+  change_id: cline-2024-08-26-2fcf57dc
+  date: '2024-08-26'
+  note: v1.4.0 新增“始终允许只读操作”，可单独免除读取文件和查看目录的审批，并非全局自动审批。
+  evidence_count: 21
+- capability: permission-rules
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2025-12-22-39e11458
+  date: '2025-12-22'
+  note: 此前仅增加危险命令的二次确认提示，此条首次明确支持在配置文件中定义工具权限白名单和黑名单。
+  evidence_count: 165
+- capability: permission-rules
+  product: codex-cli
+  status: pre_coverage
+  change_id: codex-cli-2025-07-23-4603d653
+  date: '2025-07-23'
+  note: 最早记录已在收紧既有的命令审批规则，取消对部分 ripgrep 参数的自动批准，并非首次引入权限规则。
+  evidence_count: 126
+- capability: permission-rules
+  product: cursor
+  status: pre_coverage
+  change_id: cursor-2025-07-29-49c2d0a1
+  date: '2025-07-29'
+  note: MCP 的 Yolo 开关仅切换自动运行，最早符合定义的记录是移除既有自动运行拒绝列表，未记载其首次推出。
+  evidence_count: 18
+- capability: permission-rules
+  product: gemini-cli
+  status: confirmed
+  change_id: gemini-cli-2025-07-01-c4d70cd5
+  date: '2025-07-01'
+  note: v0.1.8 首次明确宣布 ShellTool 支持按命令设置限制，前缀匹配仅是校验方式。
+  evidence_count: 100
+- capability: permission-rules
+  product: github-copilot-cli
+  status: pre_coverage
+  change_id: github-copilot-cli-2025-09-29-621137a9
+  date: '2025-09-29'
+  note: 最早记录仅为既有 Shell 权限规则新增 glob 匹配，并未首次引入允许或拒绝规则。
+  evidence_count: 150
+- capability: permission-rules
+  product: google-antigravity
+  status: confirmed
+  change_id: google-antigravity-2026-04-07-37e9ffeb
+  date: '2026-04-07'
+  note: 最早记录宣布设置中新增 Agent 权限系统，后续敏感路径审批和命令放行记录印证其支持细粒度规则。
+  evidence_count: 36
+- capability: permission-rules
+  product: kimi-code
+  status: pre_coverage
+  change_id: kimi-code-2026-05-27-34fb3500
+  date: '2026-05-27'
+  note: 最早记录已在重做工具权限，将路径规则改为不区分大小写，表明该能力在覆盖前已存在。
+  evidence_count: 15
+- capability: permission-rules
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2026-01-05-1782c86b
+  date: '2026-01-05'
+  note: 最早明确涉及规则的记录仅修复配置键顺序以维持用户自定义规则的优先级，未记录该能力的推出。
+  evidence_count: 55
+- capability: permission-rules
+  product: orca
+  status: pre_coverage
+  change_id: orca-2026-05-01-e90ed35f
+  date: '2026-05-01'
+  note: 同版新增的是钩子会话信任，而仓库级“始终信任”选项是恢复而非首推，表明此前已有权限规则。
+  evidence_count: 47
+- capability: permission-rules
+  product: qoder
+  status: pre_coverage
+  change_id: qoder-2026-10-22-22913c0d
+  date: '2026-10-22'
+  note: 最早记录已在修复自定义 Agent 的权限配置不生效问题，后续也仅修复审批策略和权限规则，未记录首次推出。
+  evidence_count: 3
+- capability: permission-rules
+  product: qoder-cn
+  status: pre_coverage
+  change_id: qoder-cn-2025-05-23-77936730
+  date: '2025-05-23'
+  note: 最早明确记录仅优化既有的终端命令自动执行白名单，后续禁止名单属于规则扩展，并非首次推出。
+  evidence_count: 5
+- capability: permission-rules
+  product: t3-code
+  status: confirmed
+  change_id: t3-code-2026-07-27-4874c5ed
+  date: '2026-07-27'
+  note: 最早记录明确新增可配置的源代码管理写入设置，针对特定写入动作而非全局审批档位。
+  evidence_count: 32
+- capability: permission-rules
+  product: windsurf
+  status: pre_coverage
+  change_id: windsurf-2025-10-23-34cdcd03
+  date: '2025-10-23'
+  note: 最早记录修复 MCP 市场未遵守既有团队允许列表的问题，后续条目仅扩展规则适用范围。
+  evidence_count: 20
+- capability: plan-mode
+  product: cindy
+  status: confirmed
+  change_id: cindy-2026-08-02-5ab619cc
+  date: '2026-08-02'
+  note: 归档最早记录宣布新增支持计划模式的 Pi 代理引擎，订阅用户可在新建对话时直接切换使用。
+  evidence_count: 10
+- capability: plan-mode
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-01-09-30ef8327
+  date: '2026-01-09'
+  note: 最早记录仅修复 `/clear` 后计划文件残留，同日也只为既有计划模式新增快捷键，未记录模式上线。
+  evidence_count: 44
+- capability: plan-mode
+  product: cline
+  status: confirmed
+  change_id: cline-2025-01-21-55d61c02
+  date: '2025-01-21'
+  note: v3.2.0 明确宣布新增 Plan/Act 切换，先在 Plan 模式设计方案，再切换到 Act 模式执行。
+  evidence_count: 30
+- capability: plan-mode
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2026-01-06-95966b1a
+  date: '2026-01-06'
+  note: 2.29.0 新增 EnterPlanMode 和 ExitPlanMode 工具，支持在执行复杂任务前先制定计划。
+  evidence_count: 27
+- capability: plan-mode
+  product: codex-cli
+  status: confirmed
+  change_id: codex-cli-2026-01-25-42e87482
+  date: '2026-01-25'
+  note: 此前仅引入规划工具，此条首次在 TUI 推出支持 Coding 与 Plan 切换的测试版协作模式。
+  evidence_count: 15
+- capability: plan-mode
+  product: cursor
+  status: confirmed
+  change_id: cursor-2025-09-29-a90a40f2
+  date: '2025-09-29'
+  note: Cursor 1.7 首次宣布可在复杂任务开始前撰写详细计划，同日的 1.7.14 条目仅记录后续改进。
+  evidence_count: 17
+- capability: plan-mode
+  product: devin
+  status: confirmed
+  change_id: devin-2024-11-05-9895bf84
+  date: '2024-11-05'
+  note: 官方首次宣布 Devin 会自动识别复杂任务，在执行前提出计划并等待用户确认。
+  evidence_count: 7
+- capability: plan-mode
+  product: gemini-cli
+  status: confirmed
+  change_id: gemini-cli-2026-01-28-9e59ed9d
+  date: '2026-01-28'
+  note: v0.26.0 首次明确新增实验性 Plan 模式开关，符合专门规划开关的计入标准。
+  evidence_count: 48
+- capability: plan-mode
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2026-01-20-9e9bc261
+  date: '2026-01-20'
+  note: 归档中最早的稳定版记录明确宣布新增计划模式，并提供查看实施计划的专属面板。
+  evidence_count: 28
+- capability: plan-mode
+  product: google-antigravity
+  status: confirmed
+  change_id: google-antigravity-2026-09-22-0107f543
+  date: '2026-09-22'
+  note: 官方推出专用的 /plan 模式，用户可在 Agent 写入代码前审阅和编辑计划。
+  evidence_count: 1
+- capability: plan-mode
+  product: kimi-code
+  status: pre_coverage
+  change_id: kimi-code-2026-05-26-ec7fc56c
+  date: '2026-05-26'
+  note: 覆盖首日的记录已在修复计划审查被拒后的 Plan mode 会话重置问题，表明该模式在覆盖前已存在。
+  evidence_count: 10
+- capability: plan-mode
+  product: opencode
+  status: confirmed
+  change_id: opencode-2026-01-14-dc07f645
+  date: '2026-01-14'
+  note: 覆盖范围内最早的记录明确宣布新增计划模式，并提供进入和退出工具。
+  evidence_count: 7
+- capability: plan-mode
+  product: openhands
+  status: confirmed
+  change_id: openhands-2026-03-11-309e65cc
+  date: '2026-03-11'
+  note: 最早记录明确写明“Added planning agent”，推出了专门的规划 Agent，但未说明执行前的确认机制。
+  evidence_count: 3
+- capability: plan-mode
+  product: orca
+  status: confirmed
+  change_id: orca-2026-11-19-ba019be3
+  date: '2026-11-19'
+  note: 早期记录仅改进计划审批的呈现与交互，首条明确的模式入口是通过 /plan 或 Plan 标签切换至 OpenCode 的 Plan Agent。
+  evidence_count: 6
+- capability: plan-mode
+  product: qoder
+  status: pre_coverage
+  change_id: qoder-2026-11-05-23f11744
+  date: '2026-11-05'
+  note: 最早记录仅在既有的计划审阅流程中增加 Goal 执行选项，后续也未记录规划能力本身的推出。
+  evidence_count: 3
+- capability: plan-mode
+  product: qoder-cn
+  status: confirmed
+  change_id: qoder-cn-2026-08-14-2007e48a
+  date: '2026-08-14'
+  note: 官方更新首次宣布支持内置的 Plan Mode 计划模式，并可在设置中配置运行策略。
+  evidence_count: 1
+- capability: plan-mode
+  product: t3-code
+  status: pre_coverage
+  change_id: t3-code-2026-03-09-2f7d2598
+  date: '2026-03-09'
+  note: 最早记录是计划模式的界面改版（plan mode ui overhaul），证明该模式已存在，但归档未记录其首次推出。
+  evidence_count: 13
+- capability: plan-mode
+  product: windsurf
+  status: confirmed
+  change_id: windsurf-2025-06-10-2d5eb292
+  date: '2025-06-10'
+  note: v1.10.1 首次推出 Planning Mode 专用设置，让 Cascade 在编辑前先制定计划。
+  evidence_count: 16
+- capability: plugins
+  product: chatgpt
+  status: confirmed
+  change_id: chatgpt-2023-03-23-7142aecd
+  date: '2023-03-23'
+  note: 官方首次宣布在 ChatGPT 中推出对 AI 插件的实验性支持，早于后续 Beta 推广。
+  evidence_count: 19
+- capability: plugins
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-07-27-829bde1a
+  date: '2026-07-27'
+  note: 最早记录称市场插件安装后“不必再手动去插件页点开关”，改进的是启用流程，并非首次推出插件市场。
+  evidence_count: 63
+- capability: plugins
+  product: claude
+  status: confirmed
+  change_id: claude-2026-02-24-ac5e08ab
+  date: '2026-02-24'
+  note: 早期记录仅为既有桌面扩展增加团队管控，随后官方明确宣布推出面向团队和企业的插件市场。
+  evidence_count: 30
+- capability: plugins
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2025-12-19-24ffbb1d
+  date: '2025-12-19'
+  note: 覆盖起点的首条记录仅为已有插件发现页新增按名称、描述或市场筛选，表明插件能力在覆盖前已存在。
+  evidence_count: 229
+- capability: plugins
+  product: cline
+  status: confirmed
+  change_id: cline-2026-06-26-057e4301
+  date: '2026-06-26'
+  note: v4.0.0 首次新增支持安装和管理插件的 Customize 市场，更早的记录仅涉及 MCP 市场筛选。
+  evidence_count: 6
+- capability: plugins
+  product: codebuddy-code
+  status: pre_coverage
+  change_id: codebuddy-code-2026-01-20-79533e49
+  date: '2026-01-20'
+  note: 最早记录已在修复卸载插件后 MCP 配置残留的问题，后续仅优化市场或扩展插件管理，未记录插件能力首发。
+  evidence_count: 105
+- capability: plugins
+  product: codex-cli
+  status: confirmed
+  change_id: codex-cli-2026-03-05-91258425
+  date: '2026-03-05'
+  note: v0.110.0 明确新增插件系统，支持从配置或本地市场加载插件，并提供安装接口。
+  evidence_count: 68
+- capability: plugins
+  product: cursor
+  status: confirmed
+  change_id: cursor-2026-02-17-8e2c4e76
+  date: '2026-02-17'
+  note: 2.5 首次推出可在 Cursor Marketplace 发现并一键安装的插件包，更早记录仅涉及切换上游市场提供方。
+  evidence_count: 17
+- capability: plugins
+  product: devin
+  status: confirmed
+  change_id: devin-2026-07-17-d56cfd58
+  date: '2026-07-17'
+  note: 7 月 17 日已明确宣布 Skills 现可通过集中安装和管理的插件分发，早于 9 月的完整介绍。
+  evidence_count: 46
+- capability: plugins
+  product: gemini-cli
+  status: pre_coverage
+  change_id: gemini-cli-2025-07-11-c22c8577
+  date: '2025-07-11'
+  note: 最早记录仅为已有扩展新增启用和列出的命令行选项，后续也未记录扩展机制的首次推出。
+  evidence_count: 67
+- capability: plugins
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2026-01-22-2865274b
+  date: '2026-01-22'
+  note: 此前仅提到插件可捆绑 MCP 服务器，此条明确新增用于管理插件市场的 `/plugin` 命令。
+  evidence_count: 146
+- capability: plugins
+  product: google-antigravity
+  status: confirmed
+  change_id: google-antigravity-2026-09-28-0631a994
+  date: '2026-09-28'
+  note: 早期记录仅修复外部插件加载问题，随后官方首次宣布可在定制页发现、安装和管理插件。
+  evidence_count: 51
+- capability: plugins
+  product: kimi-code
+  status: confirmed
+  change_id: kimi-code-2026-05-27-0288c170
+  date: '2026-05-27'
+  note: 最早记录明确新增用户级全局插件安装与交互式管理，并支持通过插件分发 Skills 和 MCP 服务。
+  evidence_count: 26
+- capability: plugins
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2025-12-29-787eee11
+  date: '2025-12-29'
+  note: 最早记录仅新增从 package.json 安装本地插件依赖的方式，表明插件机制在归档起点前已存在。
+  evidence_count: 57
+- capability: plugins
+  product: openhands
+  status: pre_coverage
+  change_id: openhands-2024-06-05-3b56b430
+  date: '2024-06-05'
+  note: 覆盖开始次日已修复沙箱插件初始化配置，后续仅为既有插件注册增加动态市场支持。
+  evidence_count: 9
+- capability: plugins
+  product: orca
+  status: confirmed
+  change_id: orca-2026-07-29-f5abe035
+  date: '2026-07-29'
+  note: v1.4.160 的发布记录首次推出 Orca 插件系统，包含内容包和实验性插件市场 v0。
+  evidence_count: 58
+- capability: plugins
+  product: qoder
+  status: confirmed
+  change_id: qoder-2026-08-27-343cb58e
+  date: '2026-08-27'
+  note: 0.1.0 版本亮相时即宣布接入 70 多个插件，后续记录才新增企业管控。
+  evidence_count: 22
+- capability: plugins
+  product: qoder-cn
+  status: confirmed
+  change_id: qoder-cn-2026-09-03-fb1cc1c8
+  date: '2026-09-03'
+  note: 早期记录仅涉及产品自身的自动更新，直到官方宣布“个人设置新增插件管理，支持自定义插件”才符合定义。
+  evidence_count: 2
+- capability: plugins
+  product: windsurf
+  status: confirmed
+  change_id: windsurf-2026-06-16-bd3498a1
+  date: '2026-06-16'
+  note: 官方首次新增 Devin Local 插件系统，以企业可选择启用的预览版推出。
+  evidence_count: 7
+- capability: pr-automation
+  product: cindy
+  status: confirmed
+  change_id: cindy-2026-11-05-e67eedb6
+  date: '2026-11-05'
+  note: 官方新增 /pr 技能，可自动开工作区、推送前检查并跟进至合并；此前候选仅展示状态。
+  evidence_count: 4
+- capability: pr-automation
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-01-27-062fb58a
+  date: '2026-01-27'
+  note: 最早记录仅为既有的 `/commit-push-pr` 增加 Slack 链接推送，归档未记录该能力首次推出。
+  evidence_count: 9
+- capability: pr-automation
+  product: cline
+  status: confirmed
+  change_id: cline-2026-01-14-8e5a7fcf
+  date: '2026-01-14'
+  note: 官方首次记录新增 create-pull-request 技能，支持自动创建 PR。
+  evidence_count: 1
+- capability: pr-automation
+  product: cursor
+  status: confirmed
+  change_id: cursor-2025-06-12-f578af5d
+  date: '2025-06-12'
+  note: 归档中首次宣布可在 Slack 通过 @Cursor 启动后台 Agent 并自动创建 GitHub PR。
+  evidence_count: 10
+- capability: pr-automation
+  product: devin
+  status: pre_coverage
+  change_id: devin-2024-09-03-49406ca9
+  date: '2024-09-03'
+  note: 最早记录已说明 Devin 会自动回应 GitHub PR 评论，后续全量开放并非首次推出该能力。
+  evidence_count: 34
+- capability: pr-automation
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2025-10-28-6dc17cb3
+  date: '2025-10-28'
+  note: 官方首次新增 /delegate 命令，可将未暂存的改动自动提交到新分支并创建 PR。
+  evidence_count: 5
+- capability: pr-automation
+  product: openhands
+  status: confirmed
+  change_id: openhands-2024-11-26-4ac90299
+  date: '2024-11-26'
+  note: 归档中最早的记录明确新增“Push & Create PR”按钮，实现一键推送并创建 PR，符合计入标准。
+  evidence_count: 10
+- capability: pr-automation
+  product: orca
+  status: confirmed
+  change_id: orca-2026-05-17-100f63b1
+  date: '2026-05-17'
+  note: v1.4.3 首次明确新增 PR 创建流程，此前仅支持将 PR 工作树推送到贡献者分支。
+  evidence_count: 64
+- capability: pr-automation
+  product: t3-code
+  status: pre_coverage
+  change_id: t3-code-2026-03-11-9b03c483
+  date: '2026-03-11'
+  note: 最早仅新增 PR 线程设置，随后即修复跨仓库 PR 检测与推送远端选择，表明 PR 自动化流程已存在。
+  evidence_count: 38
+- capability: project-instructions
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-01-09-c9069646
+  date: '2026-01-09'
+  note: 最早记录已在修复 CLAUDE.md 的 @include 误载二进制文件的问题，表明项目指令文件在归档覆盖前已受支持。
+  evidence_count: 30
+- capability: project-instructions
+  product: cline
+  status: confirmed
+  change_id: cline-2024-12-18-6fe20b0f
+  date: '2024-12-18'
+  note: v3.0.0 首次宣布可通过仓库根目录的 `.clinerules` 文件配置项目专属指令。
+  evidence_count: 13
+- capability: project-instructions
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2026-01-15-59f19a68
+  date: '2026-01-15'
+  note: 2.35.0 首次宣布代理默认遵守仓库 .codebuddy/rules 和 CODEBUDDY.md 中的规则。
+  evidence_count: 4
+- capability: project-instructions
+  product: codex-cli
+  status: pre_coverage
+  change_id: codex-cli-2025-08-26-6692d44d
+  date: '2025-08-26'
+  note: 最早记录仅将 AGENTS.md 的读取范围扩至 Git 根目录，后续新增的是读取提示，均非首次引入。
+  evidence_count: 13
+- capability: project-instructions
+  product: cursor
+  status: confirmed
+  change_id: cursor-2024-04-12-300c295c
+  date: '2024-04-12'
+  note: 官方最早宣布可在仓库根目录创建 .cursorrules 文件，为 AI 配置仓库级规则。
+  evidence_count: 11
+- capability: project-instructions
+  product: devin
+  status: confirmed
+  change_id: devin-2026-10-09-0c8b0543
+  date: '2026-10-09'
+  note: 官方以“now reads”宣布，Devin 设置仓库时会读取根目录的 AGENTS.md，并在会话中遵循其中的指令。
+  evidence_count: 1
+- capability: project-instructions
+  product: gemini-cli
+  status: pre_coverage
+  change_id: gemini-cli-2025-07-01-7fa660e8
+  date: '2025-07-01'
+  note: 最早记录仅为既有的 GEMINI.md 增加 @file.md 导入，后续 /init 也只是新增文件生成方式。
+  evidence_count: 7
+- capability: project-instructions
+  product: github-copilot-cli
+  status: pre_coverage
+  change_id: github-copilot-cli-2026-01-19-5c3c8bc7
+  date: '2026-01-19'
+  note: 最早记录已将指令文件从按优先级回退改为合并使用，表明能力早已存在，后续仅新增命令和文件格式支持。
+  evidence_count: 23
+- capability: project-instructions
+  product: google-antigravity
+  status: pre_coverage
+  change_id: google-antigravity-2026-03-09-15b917e2
+  date: '2026-03-09'
+  note: 最早记录称在 GEMINI.md 之外新增 AGENTS.md 读取支持，证实项目规则读取已存在，但归档未记录其首次推出。
+  evidence_count: 10
+- capability: project-instructions
+  product: kimi-code
+  status: pre_coverage
+  change_id: kimi-code-2026-06-15-dc3c5700
+  date: '2026-06-15'
+  note: 更早的记录仅新增导入命令，首条直接证据是改进 AGENTS.md 提示并标记截断，表明项目指令文件已受支持。
+  evidence_count: 5
+- capability: project-instructions
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2026-01-06-f64ab8e6
+  date: '2026-01-06'
+  note: 最早记录仅将 AGENTS.md 的加载范围扩展到配置目录，后续也未记录项目指令能力的首次推出。
+  evidence_count: 11
+- capability: project-instructions
+  product: openhands
+  status: confirmed
+  change_id: openhands-2025-01-02-b63a8276
+  date: '2025-01-02'
+  note: 0.18.0 首次记录用于按仓库自定义提示词的“new .openhands directory”，后续条目则扩展了指令文件支持。
+  evidence_count: 6
+- capability: project-instructions
+  product: orca
+  status: pre_coverage
+  change_id: orca-2026-05-14-27ac6b47
+  date: '2026-05-14'
+  note: 最早记录是移除已有的工作区级 AGENTS 开关，而非推出项目指令支持；后两条仅涉及全局配置。
+  evidence_count: 3
+- capability: project-instructions
+  product: qoder-cn
+  status: confirmed
+  change_id: qoder-cn-2025-03-14-9b2ed841
+  date: '2025-03-14'
+  note: 最早记录宣布“支持配置 Project Rules”，后续自动加载 AGENTS.md 是对既有项目规则能力的扩展。
+  evidence_count: 3
+- capability: project-instructions
+  product: windsurf
+  status: pre_coverage
+  change_id: windsurf-2025-04-07-a1225ca4
+  date: '2025-04-07'
+  note: 最早记录仅修复 Rules 界面，后续新增的是按条件应用的细粒度规则文件，并非首次引入项目规则。
+  evidence_count: 8
+- capability: projects
+  product: chatgpt
+  status: confirmed
+  change_id: chatgpt-2024-12-13-c19d3c26
+  date: '2024-12-13'
+  note: 最早记录推出 Projects，用于归组聊天和文件，项目内对话共享上传文件与自定义指令作为上下文。
+  evidence_count: 21
+- capability: projects
+  product: claude
+  status: pre_coverage
+  change_id: claude-2025-08-01-125248b8
+  date: '2025-08-01'
+  note: 覆盖首日仅为既有项目启用权限与共享，后续 Beta 推出的是支持并行线程的新版项目。
+  evidence_count: 4
+- capability: projects
+  product: microsoft-365-copilot
+  status: pre_coverage
+  change_id: microsoft-365-copilot-2026-08-25-903bc2cd
+  date: '2026-08-25'
+  note: 最早记录仅为已有文件知识库的 Copilot Notebooks 新增 Teams 会议引用，并非首次推出项目空间。
+  evidence_count: 6
+- capability: reasoning-effort
+  product: chatgpt
+  status: confirmed
+  change_id: chatgpt-2025-08-12-a6e3d703
+  date: '2025-08-12'
+  note: 官方首次宣布 GPT-5 可选 Auto、Fast 和 Thinking 模式，用户可主动开启深度思考。
+  evidence_count: 14
+- capability: reasoning-effort
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-08-01-1c6bc574
+  date: '2026-08-01'
+  note: 最早记录仅称「子代理设置解禁模型与推理强度覆盖」，是既有调节能力的扩展，并非首次推出。
+  evidence_count: 11
+- capability: reasoning-effort
+  product: claude
+  status: confirmed
+  change_id: claude-2026-05-28-ad0a8281
+  date: '2026-05-28'
+  note: 官方宣布 Claude.ai 和 Cowork 新增推理强度调节控件，并向所有套餐开放。
+  evidence_count: 7
+- capability: reasoning-effort
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-03-04-92a7d2c5
+  date: '2026-03-04'
+  note: 最早记录仅将默认强度改为 medium，并说明可用 /model 调节；后续新增 /effort 只是增加入口。
+  evidence_count: 55
+- capability: reasoning-effort
+  product: cline
+  status: confirmed
+  change_id: cline-2025-03-01-f02cb332
+  date: '2025-03-01'
+  note: v3.5.0 新增扩展思考开关，并允许分别设置 Plan 和 Act 模式的思考预算。
+  evidence_count: 34
+- capability: reasoning-effort
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2026-02-03-9f6f0fe6
+  date: '2026-02-03'
+  note: 最早记录已可通过 MAX_THINKING_TOKENS 启用扩展思考并设置预算，早于配置面板新增五档设置。
+  evidence_count: 23
+- capability: reasoning-effort
+  product: codex-cli
+  status: pre_coverage
+  change_id: codex-cli-2025-07-09-16ee940e
+  date: '2025-07-09'
+  note: 最早记录仅将既有的 model_reasoning_effort 扩展到 profile，后续才加入运行时调节，未见能力本身的首发记录。
+  evidence_count: 23
+- capability: reasoning-effort
+  product: cursor
+  status: confirmed
+  change_id: cursor-2026-05-11-4d2bb1b0
+  date: '2026-05-11'
+  note: 官方宣布用户现可为 Bugbot 的 PR 审查配置三档推理强度，明确推出了该能力。
+  evidence_count: 1
+- capability: reasoning-effort
+  product: devin
+  status: confirmed
+  change_id: devin-2026-10-05-43ba8fdd
+  date: '2026-10-05'
+  note: 该更新宣布触发动作可设置 Devin Review 的 effort 档位，企业管理员也可配置默认档位。
+  evidence_count: 1
+- capability: reasoning-effort
+  product: gemini
+  status: confirmed
+  change_id: gemini-2025-08-01-511edf5d
+  date: '2025-08-01'
+  note: 官方宣布当天起向 Ultra 用户开放 Gemini 2.5 Deep Think 推理模式的限量早期体验。
+  evidence_count: 3
+- capability: reasoning-effort
+  product: gemini-cli
+  status: confirmed
+  change_id: gemini-cli-2025-11-26-c68927a3
+  date: '2025-11-26'
+  note: '稳定版首次以「feat(core): Use thinking level for Gemini 3」引入推理强度档位调节。'
+  evidence_count: 1
+- capability: reasoning-effort
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2026-01-16-ff5917c4
+  date: '2026-01-16'
+  note: v0.0.384 首次明确允许用户配置 GPT 模型的推理强度，同版启用 Claude 扩展思考的记录未说明用户可调。
+  evidence_count: 31
+- capability: reasoning-effort
+  product: google-antigravity
+  status: confirmed
+  change_id: google-antigravity-2026-07-31-8ea5314c
+  date: '2026-07-31'
+  note: 覆盖期内最早一条记录明确新增了按模型设置的 Low、Medium、High 三档推理强度。
+  evidence_count: 6
+- capability: reasoning-effort
+  product: kimi-code
+  status: pre_coverage
+  change_id: kimi-code-2026-05-26-cb041b29
+  date: '2026-05-26'
+  note: 覆盖首日的记录已要求新会话沿用配置中的默认思考状态，表明思考开关此前已存在。
+  evidence_count: 22
+- capability: reasoning-effort
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2026-01-05-c0f697c3
+  date: '2026-01-05'
+  note: 最早记录已在修复主模型的 thinking variant 误用于小模型的问题，后续仅调整默认值或扩展档位与模型支持。
+  evidence_count: 31
+- capability: reasoning-effort
+  product: openhands
+  status: confirmed
+  change_id: openhands-2025-01-22-4727c73b
+  date: '2025-01-22'
+  note: 0.21.0 首次宣布 o1 系列可配置 reasoning_effort 参数，支持直接调节推理强度。
+  evidence_count: 2
+- capability: reasoning-effort
+  product: orca
+  status: pre_coverage
+  change_id: orca-2026-08-07-690bc545
+  date: '2026-08-07'
+  note: 最早记录仅新增逐 worker 的 effort 覆盖设置，表明推理强度调节此前已存在。
+  evidence_count: 27
+- capability: reasoning-effort
+  product: qoder
+  status: pre_coverage
+  change_id: qoder-2026-11-14-d8e0a45b
+  date: '2026-11-14'
+  note: 唯一记录修复了推理强度档位和禁用推理设置的识别问题，表明能力早已存在，但归档未记载其推出。
+  evidence_count: 1
+- capability: reasoning-effort
+  product: qoder-cn
+  status: confirmed
+  change_id: qoder-cn-2026-07-10-d5347a66
+  date: '2026-07-10'
+  note: 3.2.5 版首次宣布“支持模型上下文与思考模式配置”，表明用户现可直接调节思考模式。
+  evidence_count: 1
+- capability: reasoning-effort
+  product: t3-code
+  status: pre_coverage
+  change_id: t3-code-2026-06-04-4271db3e
+  date: '2026-06-04'
+  note: 最早记录已在修复跨供应商保留推理选项的问题，后续也未见该能力的首次推出记录。
+  evidence_count: 11
+- capability: reasoning-effort
+  product: windsurf
+  status: confirmed
+  change_id: windsurf-2025-12-04-98ff6b2a
+  date: '2025-12-04'
+  note: 此前仅记录低推理强度配置，此条首次明确推出同一模型的低、中、高三档推理强度。
+  evidence_count: 4
+- capability: remote-control
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-07-27-5faa8270
+  date: '2026-07-27'
+  note: 最早记录已在修复手机端处理电脑端请求时无法发消息的问题，后续也只有改进，未见首次推出记录。
+  evidence_count: 63
+- capability: remote-control
+  product: claude-code
+  status: confirmed
+  change_id: claude-code-2026-02-24-76270c25
+  date: '2026-02-24'
+  note: 最早记录明确新增 `claude remote-control` 子命令，向所有用户开放本地环境的远控接入。
+  evidence_count: 143
+- capability: remote-control
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2026-03-05-9626d3b7
+  date: '2026-03-05'
+  note: 2.53.0 首次支持通过企业微信远程控制 CLI，可在移动端下发任务并接收结果推送。
+  evidence_count: 21
+- capability: remote-control
+  product: codex-cli
+  status: pre_coverage
+  change_id: codex-cli-2026-04-10-92f3762b
+  date: '2026-04-10'
+  note: 最早记录仅新增运行时启用方式，后续命令也只是更简便的入口，均非远控能力的首次推出。
+  evidence_count: 17
+- capability: remote-control
+  product: cursor
+  status: confirmed
+  change_id: cursor-2026-06-29-bdba44a2
+  date: '2026-06-29'
+  note: Cursor iOS 首次向所有付费计划开放公测，用户可从异地启动和管理 Agent。
+  evidence_count: 9
+- capability: remote-control
+  product: devin
+  status: confirmed
+  change_id: devin-2026-09-09-4469d32f
+  date: '2026-09-09'
+  note: 首条记录宣布 Desktop 标签现可在 iPad 等触屏设备上远程操控 Devin，早于手机推送上线。
+  evidence_count: 2
+- capability: remote-control
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2026-04-13-cbcb3287
+  date: '2026-04-13'
+  note: 此前仅修复 coding agent 任务的查看与引导，此次首次宣布可用 --remote 或 /remote 遥控 CLI 会话。
+  evidence_count: 16
+- capability: remote-control
+  product: google-antigravity
+  status: confirmed
+  change_id: google-antigravity-2026-08-20-fb50212a
+  date: '2026-08-20'
+  note: 官方首次推出 Remote Control，支持从任意浏览器操控本地 Agent 会话并接收推送提醒。
+  evidence_count: 3
+- capability: remote-control
+  product: kimi-code
+  status: confirmed
+  change_id: kimi-code-2026-08-27-c2ff7a81
+  date: '2026-08-27'
+  note: 官方首次新增实验性 Remote Control，开启开关后即可远程访问本地 Web 会话。
+  evidence_count: 3
+- capability: remote-control
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2026-11-29-3e419b7d
+  date: '2026-11-29'
+  note: 最早记录仅为已有移动推送补充问题、回答、错误和权限详情，归档未见首次推出记录。
+  evidence_count: 1
+- capability: remote-control
+  product: orca
+  status: confirmed
+  change_id: orca-2026-05-06-e3e52d7a
+  date: '2026-05-06'
+  note: v1.3.35 首次推出移动端伴侣应用（Expo companion app [beta]），同版的配对流程条目只是功能扩展。
+  evidence_count: 264
+- capability: remote-control
+  product: qoder
+  status: confirmed
+  change_id: qoder-2026-09-08-cd607d07
+  date: '2026-09-08'
+  note: 0.2.1 首次推出 Mobile Remote Control，启用后可用手机创建和运行电脑任务，并双向同步会话操作。
+  evidence_count: 21
+- capability: remote-control
+  product: t3-code
+  status: pre_coverage
+  change_id: t3-code-2026-05-09-1f6762fb
+  date: '2026-05-09'
+  note: 最早记录已在修复远程配对的 CORS 响应，后续新增 Android 支持是扩展，稳定版归档未记录远控首发。
+  evidence_count: 62
+- capability: remote-hosts
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-07-29-7c525b34
+  date: '2026-07-29'
+  note: 最早记录仅为既有 SSH 远程主机新增「Agent 流量走本地 Proxy」选项，后续也未记录该能力的首次推出。
+  evidence_count: 21
+- capability: remote-hosts
+  product: cursor
+  status: confirmed
+  change_id: cursor-2023-04-29-c2f317f4
+  date: '2023-04-29'
+  note: 0.2.8 首次宣布通过 OpenRemote - SSH 扩展提供可用的远程 SSH 支持。
+  evidence_count: 21
+- capability: remote-hosts
+  product: google-antigravity
+  status: confirmed
+  change_id: google-antigravity-2026-11-17-fcae4e3f
+  date: '2026-11-17'
+  note: 官方首次明确宣布可通过 SSH 在远端 Linux 主机运行项目与 Agent，此前的记录未明确推出该能力。
+  evidence_count: 4
+- capability: remote-hosts
+  product: orca
+  status: pre_coverage
+  change_id: orca-2026-04-15-4f5ecd0a
+  date: '2026-04-15'
+  note: 最早记录仅改善既有 SSH 连接的稳定性并新增密钥口令提示，后续才扩展主机设置，未记录远端执行的首次推出。
+  evidence_count: 351
+- capability: remote-hosts
+  product: qoder
+  status: pre_coverage
+  change_id: qoder-2026-08-28-f35d0380
+  date: '2026-08-28'
+  note: 最早记录已在修复切换模式后 Remote SSH 会话消失的问题，后续设备配对上线并非远端执行能力首次推出。
+  evidence_count: 16
+- capability: remote-hosts
+  product: t3-code
+  status: confirmed
+  change_id: t3-code-2026-05-05-0d4b8ff1
+  date: '2026-05-05'
+  note: v0.0.22 首次推出 SSH 启动器，此前仅修复 macOS 的 SSH_AUTH_SOCK 环境变量传递。
+  evidence_count: 40
+- capability: remote-hosts
+  product: windsurf
+  status: pre_coverage
+  change_id: windsurf-2025-04-02-9fdb38e1
+  date: '2025-04-02'
+  note: 覆盖首日已在修复 Remote - SSH 扩展，表明远端 SSH 支持早于归档起点。
+  evidence_count: 20
+- capability: sandbox
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-01-27-f424ff06
+  date: '2026-01-27'
+  note: 最早记录仅改进既有 `/sandbox` 命令的依赖状态显示，后续记录也未宣布首次推出沙箱执行。
+  evidence_count: 123
+- capability: sandbox
+  product: codebuddy-code
+  status: pre_coverage
+  change_id: codebuddy-code-2026-02-09-43fe0a04
+  date: '2026-02-09'
+  note: 最早记录仅将既有沙箱的文件系统拒绝规则同步到 Write、Edit 工具，后续也未记录沙箱本身的首次推出。
+  evidence_count: 91
+- capability: sandbox
+  product: codex-cli
+  status: pre_coverage
+  change_id: codex-cli-2025-07-08-fb518e51
+  date: '2025-07-08'
+  note: 最早记录仅新增 `--sandbox` 标志并调整配置格式，未宣布首次引入沙箱执行。
+  evidence_count: 143
+- capability: sandbox
+  product: cursor
+  status: confirmed
+  change_id: cursor-2024-01-06-95837149
+  date: '2024-01-06'
+  note: 官方最早宣布“Dev containers are now supported!”，而 Dev Container 明确计入沙箱能力。
+  evidence_count: 18
+- capability: sandbox
+  product: devin
+  status: pre_coverage
+  change_id: devin-2026-05-22-3814fdcc
+  date: '2026-05-22'
+  note: 最早记录仅修复既有网络策略编辑器保存时丢失域名的问题，后续也未记录网络访问限制的首次推出。
+  evidence_count: 9
+- capability: sandbox
+  product: gemini-cli
+  status: pre_coverage
+  change_id: gemini-cli-2025-06-28-d82ab877
+  date: '2025-06-28'
+  note: 归档首条记录即修复 v0.1.6 的沙箱容器镜像缺陷，表明容器沙箱在覆盖起点前已存在。
+  evidence_count: 48
+- capability: sandbox
+  product: github-copilot-cli
+  status: pre_coverage
+  change_id: github-copilot-cli-2026-06-05-8fa91b05
+  date: '2026-06-05'
+  note: 最早记录已在修复 Linux 沙箱配置主机名单时的启动失败，后续也只有改进，未见首次推出记录。
+  evidence_count: 93
+- capability: sandbox
+  product: google-antigravity
+  status: confirmed
+  change_id: google-antigravity-2026-01-23-4d22bd11
+  date: '2026-01-23'
+  note: 归档中首条记录宣布 macOS 用户现可在沙箱中执行代理终端命令，以保护工作区外的文件。
+  evidence_count: 11
+- capability: sandbox
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2026-12-03-153e3e23
+  date: '2026-12-03'
+  note: 2026-01-04 条目实为 git worktree 多目录支持；2026-12-03 提及收紧工作区沙箱隔离证实存在隔离沙箱，但归档未见首次上线记录。
+  evidence_count: 2
+- capability: sandbox
+  product: openhands
+  status: pre_coverage
+  change_id: openhands-2024-06-04-3c1cba7a
+  date: '2024-06-04'
+  note: 覆盖首日仅为既有持久化容器增加自动启动，同版还收紧沙箱访问权限，表明沙箱早于归档起点已存在。
+  evidence_count: 36
+- capability: sandbox
+  product: windsurf
+  status: confirmed
+  change_id: windsurf-2025-09-29-32df7b9b
+  date: '2025-09-29'
+  note: 最早记录明确宣布支持通过远程 SSH 使用 Dev Containers，符合容器沙箱的计入标准。
+  evidence_count: 9
+- capability: scheduled-tasks
+  product: chatgpt
+  status: confirmed
+  change_id: chatgpt-2025-01-14-2f5aea64
+  date: '2025-01-14'
+  note: 最早记录明确宣布推出 Tasks 测试版，支持在指定时间自动执行一次性或重复任务。
+  evidence_count: 16
+- capability: scheduled-tasks
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-07-27-7b59cce9
+  date: '2026-07-27'
+  note: 最早记录即修复“定时任务恢复后可能比预期更早执行一轮”的问题，后续也未记录该能力的首次推出。
+  evidence_count: 32
+- capability: scheduled-tasks
+  product: claude
+  status: confirmed
+  change_id: claude-2025-11-24-78f94ea3
+  date: '2025-11-24'
+  note: 首条上线记录明确说明，Claude in Chrome 可按计划自动运行重复浏览器任务。
+  evidence_count: 2
+- capability: scheduled-tasks
+  product: claude-code
+  status: confirmed
+  change_id: claude-code-2026-03-07-06db1229
+  date: '2026-03-07'
+  note: 最早记录明确新增会话内 cron 调度工具，可按计划重复运行提示。
+  evidence_count: 55
+- capability: scheduled-tasks
+  product: cline
+  status: pre_coverage
+  change_id: cline-2026-08-09-8e5f824f
+  date: '2026-08-09'
+  note: 唯一候选仅为既有定时运行报告补充执行上下文与生命周期错误详情，未记录该能力的首次推出。
+  evidence_count: 1
+- capability: scheduled-tasks
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2026-03-11-e5394d9e
+  date: '2026-03-11'
+  note: 2.57.0 首次宣布支持创建、查看和取消定时任务，并可按计划自动执行重复性工作。
+  evidence_count: 32
+- capability: scheduled-tasks
+  product: cursor
+  status: confirmed
+  change_id: cursor-2026-03-05-c30a14fc
+  date: '2026-03-05'
+  note: 最早记录明确宣布新增 Automations，可按计划运行或由外部事件自动触发。
+  evidence_count: 20
+- capability: scheduled-tasks
+  product: devin
+  status: confirmed
+  change_id: devin-2026-02-03-be83639e
+  date: '2026-02-03'
+  note: 最早一条记录明确宣布，用户现可创建按计划自动运行的周期性 Devin 会话。
+  evidence_count: 87
+- capability: scheduled-tasks
+  product: gemini
+  status: confirmed
+  change_id: gemini-2025-06-19-279c7c62
+  date: '2025-06-19'
+  note: 首条公告以“can now schedule actions”明确宣布可安排未来及重复任务。
+  evidence_count: 3
+- capability: scheduled-tasks
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2026-06-02-349b3885
+  date: '2026-06-02'
+  note: 首条记录即在实验模式下推出通过 `/every` 和 `/after` 定时运行提示的能力。
+  evidence_count: 10
+- capability: scheduled-tasks
+  product: google-antigravity
+  status: pre_coverage
+  change_id: google-antigravity-2026-08-07-2c037875
+  date: '2026-08-07'
+  note: 最早记录仅修复后台自动化会话从侧栏消失的问题，后续均为扩展，归档未见首次推出记录。
+  evidence_count: 6
+- capability: scheduled-tasks
+  product: kimi-code
+  status: confirmed
+  change_id: kimi-code-2026-05-28-8f461bef
+  date: '2026-05-28'
+  note: 首条记录明确宣布“Add scheduled tasks”，用户已可设置定时提醒和周期性 Cron 任务。
+  evidence_count: 5
+- capability: scheduled-tasks
+  product: microsoft-365-copilot
+  status: pre_coverage
+  change_id: microsoft-365-copilot-2026-04-07-9b15f1e9
+  date: '2026-04-07'
+  note: 最早记录仅新增编辑既有提示计划的功能，后续记录也只是将定时提示扩展至声明式代理。
+  evidence_count: 2
+- capability: scheduled-tasks
+  product: opencode
+  status: confirmed
+  change_id: opencode-2026-10-29-6cf00670
+  date: '2026-10-29'
+  note: v2.2.1 核心更新首次推出可通过 `/schedule` 和 Agent 工具创建的实验性定时提示。
+  evidence_count: 14
+- capability: scheduled-tasks
+  product: openhands
+  status: pre_coverage
+  change_id: openhands-2026-07-06-d0a163e4
+  date: '2026-07-06'
+  note: 最早记录仅将既有 Automations 菜单开放给所有用户，后续推出的是仪表盘，而非自动化能力本身。
+  evidence_count: 73
+- capability: scheduled-tasks
+  product: orca
+  status: confirmed
+  change_id: orca-2026-05-17-a828a807
+  date: '2026-05-17'
+  note: v1.4.3 明确新增本地自动化工作流，同版的排期体验改进并非更早的发布记录。
+  evidence_count: 85
+- capability: scheduled-tasks
+  product: qoder
+  status: confirmed
+  change_id: qoder-2026-09-23-2f141bca
+  date: '2026-09-23'
+  note: 最早记录推出云端自动化，支持在桌面端创建定时任务并查看运行记录。
+  evidence_count: 8
+- capability: scheduled-tasks
+  product: t3-code
+  status: confirmed
+  change_id: t3-code-2026-10-15-ff5009cd
+  date: '2026-10-15'
+  note: v0.1.0 首次宣布网页端和移动端可创建、暂停、恢复及运行自动化任务，同版较早条目仅描述触发方式等扩展。
+  evidence_count: 30
+- capability: session-handoff
+  product: cindy
+  status: confirmed
+  change_id: cindy-2026-08-07-e3bf8cd7
+  date: '2026-08-07'
+  note: 首条记录即支持在其他设备完整还原 Orca 任务，保留全部 Worker 会话与协同状态，并非仅分享对话记录。
+  evidence_count: 8
+- capability: session-handoff
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-01-09-652a052e
+  date: '2026-01-09'
+  note: 最早记录已在修复使用 `/tasks` 时 Teleport 失效的问题，后续新增的 `/remote-control` 只是扩展了接力方式。
+  evidence_count: 12
+- capability: session-handoff
+  product: codex-cli
+  status: confirmed
+  change_id: codex-cli-2026-06-08-6d4e09bd
+  date: '2026-06-08'
+  note: 更早记录仅提到轮次间传递转录上下文，随后才明确推出通过 `/app` 将当前 CLI 线程交接到桌面端。
+  evidence_count: 4
+- capability: session-handoff
+  product: cursor
+  status: confirmed
+  change_id: cursor-2026-01-16-9d45f5f9
+  date: '2026-01-16'
+  note: 归档首次宣布可将本地对话交给 Cloud Agent 继续运行，并在网页或移动端接续。
+  evidence_count: 5
+- capability: session-handoff
+  product: devin
+  status: confirmed
+  change_id: devin-2024-11-22-7c2fced1
+  date: '2024-11-22'
+  note: 最早的上线记录明确支持从 IDE 将异步任务交给 Devin 继续处理，并在之后审核。
+  evidence_count: 2
+- capability: session-handoff
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2025-12-19-a62ebdbf
+  date: '2025-12-19'
+  note: 最早的稳定版记录明确新增 `--resume`，支持在本地继续远程会话。
+  evidence_count: 6
+- capability: session-handoff
+  product: kimi-code
+  status: confirmed
+  change_id: kimi-code-2026-06-17-9fa21629
+  date: '2026-06-17'
+  note: 官方新增 Web 模式，明确支持从 CLI 启动并在浏览器聊天界面继续原会话。
+  evidence_count: 1
+- capability: session-handoff
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2026-05-07-29c67623
+  date: '2026-05-07'
+  note: 最早记录仅修复既有跨工作区会话转移流程，使转移后沿用新目录，并非首次推出。
+  evidence_count: 1
+- capability: session-handoff
+  product: orca
+  status: pre_coverage
+  change_id: orca-2026-07-11-beb899c5
+  date: '2026-07-11'
+  note: 最早记录已在修复切换工作区后的任务交接，后续仅扩展可接力的会话类型与入口，未见首次推出记录。
+  evidence_count: 14
+- capability: session-handoff
+  product: t3-code
+  status: pre_coverage
+  change_id: t3-code-2026-09-29-7c685b19
+  date: '2026-09-29'
+  note: 最早记录称将 Agent 交接移植到移动端，说明该能力已存在，但无法确定其是否早于覆盖起点。
+  evidence_count: 8
+- capability: session-handoff
+  product: windsurf
+  status: confirmed
+  change_id: windsurf-2026-04-15-b921b967
+  date: '2026-04-15'
+  note: 最早记录已宣布可一键将本地会话中的任务交给独立虚拟机上的 Devin 继续执行。
+  evidence_count: 2
+- capability: session-resume
+  product: chatgpt
+  status: confirmed
+  change_id: chatgpt-2025-09-04-aa2db16d
+  date: '2025-09-04'
+  note: 官方首次宣布网页端可从指定消息分叉新会话，并保留原对话。
+  evidence_count: 2
+- capability: session-resume
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-07-28-d014e821
+  date: '2026-07-28'
+  note: 最早记录即修复「恢复长会话时服务端返回完整历史导致卡顿」，后续也只有修复或扩展，未见首次推出记录。
+  evidence_count: 5
+- capability: session-resume
+  product: claude
+  status: confirmed
+  change_id: claude-2026-07-07-c5ee7ba3
+  date: '2026-07-07'
+  note: 官方宣布 Cowork 会话以 Beta 形式远程运行并保存至账户，用户可在任意设备上接续工作。
+  evidence_count: 1
+- capability: session-resume
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2025-12-19-3aecc169
+  date: '2025-12-19'
+  note: 覆盖起点当天仅新增分叉时指定自定义会话 ID 的支持，表明会话恢复与分叉此前已存在。
+  evidence_count: 194
+- capability: session-resume
+  product: cline
+  status: confirmed
+  change_id: cline-2024-08-17-2e22466f
+  date: '2024-08-17'
+  note: v1.3.0 明确新增任务历史及恢复旧任务的能力，并非仅支持浏览历史。
+  evidence_count: 3
+- capability: session-resume
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2025-11-21-faf747d6
+  date: '2025-11-21'
+  note: 归档最早记录明确写明“新增 `-c` 参数，支持继续上次对话”，符合会话恢复定义。
+  evidence_count: 66
+- capability: session-resume
+  product: codex-cli
+  status: confirmed
+  change_id: codex-cli-2025-08-26-3b9a1d2e
+  date: '2025-08-26'
+  note: 稳定版 rust-v0.24.0 首次推出从先前消息分叉对话的功能，符合会话分叉定义。
+  evidence_count: 104
+- capability: session-resume
+  product: cursor
+  status: confirmed
+  change_id: cursor-2024-10-09-7b3f81e7
+  date: '2024-10-09'
+  note: 0.42.x 首次公布重启后可打开历史 Composer 会话，并在原会话中编辑和重新提交旧消息。
+  evidence_count: 8
+- capability: session-resume
+  product: gemini
+  status: confirmed
+  change_id: gemini-2023-07-13-00219287
+  date: '2023-07-13'
+  note: 首条公告明确称用户现可从上次中断处继续历史 Bard 对话，首次推出会话恢复。
+  evidence_count: 2
+- capability: session-resume
+  product: gemini-cli
+  status: confirmed
+  change_id: gemini-cli-2025-11-14-4b9c90a7
+  date: '2025-11-14'
+  note: 早期记录仅涉及保存和加载聊天，v0.15.0 首次明确新增会话恢复与相关命令行参数。
+  evidence_count: 25
+- capability: session-resume
+  product: github-copilot-cli
+  status: pre_coverage
+  change_id: github-copilot-cli-2025-09-29-f4f6d2bb
+  date: '2025-09-29'
+  note: 最早记录仅改进已有的 `copilot --resume` 界面，后续新增 `--continue` 并非首次引入会话恢复。
+  evidence_count: 114
+- capability: session-resume
+  product: google-antigravity
+  status: confirmed
+  change_id: google-antigravity-2026-11-24-1d03330e
+  date: '2026-11-24'
+  note: 官方明确新增启动时自动恢复因应用重启或更新而中断的活动对话，符合会话恢复定义。
+  evidence_count: 1
+- capability: session-resume
+  product: kimi-code
+  status: pre_coverage
+  change_id: kimi-code-2026-05-26-d30811eb
+  date: '2026-05-26'
+  note: 覆盖首条仅修复较新线协议版本的会话恢复失败，表明会话恢复此前已存在。
+  evidence_count: 33
+- capability: session-resume
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2026-01-08-7adff3ca
+  date: '2026-01-08'
+  note: 最早记录已在修复分叉消息未插入提示的问题，后续新增的只是命令行参数，并非首次推出会话分叉。
+  evidence_count: 25
+- capability: session-resume
+  product: orca
+  status: pre_coverage
+  change_id: orca-2026-04-23-accb8570
+  date: '2026-04-23'
+  note: 最早记录已在修复会话恢复期间的 xterm 自动回复，后续分叉上线并非该能力首次出现。
+  evidence_count: 102
+- capability: session-resume
+  product: qoder
+  status: pre_coverage
+  change_id: qoder-2026-09-08-0ba00c42
+  date: '2026-09-08'
+  note: 最早记录已在修复历史会话注册失败导致对话无法继续的问题，归档未记录该能力的首次推出。
+  evidence_count: 6
+- capability: session-resume
+  product: qoder-cn
+  status: pre_coverage
+  change_id: qoder-cn-2026-08-05-04635ab6
+  date: '2026-08-05'
+  note: 最早记录仅新增恢复历史会话时自动恢复所选模型，后续新增 Fork 并非首次推出会话恢复。
+  evidence_count: 3
+- capability: session-resume
+  product: t3-code
+  status: pre_coverage
+  change_id: t3-code-2026-04-23-021da1be
+  date: '2026-04-23'
+  note: 最早记录已在修复 Claude 会话恢复时的工作目录偏移，其余候选也未记录该能力的首次推出。
+  evidence_count: 48
+- capability: session-resume
+  product: windsurf
+  status: confirmed
+  change_id: windsurf-2025-06-10-17dd5962
+  date: '2025-06-10'
+  note: 最早记录明确新增打开并快速切换到旧会话的菜单，而非仅提供只读历史浏览。
+  evidence_count: 5
+- capability: share-sessions
+  product: chatgpt
+  status: confirmed
+  change_id: chatgpt-2023-05-24-52a56edb
+  date: '2023-05-24'
+  note: 官方首次推出共享链接（shared links）的 Alpha 版，允许用户生成链接并与他人分享 ChatGPT 对话。
+  evidence_count: 5
+- capability: share-sessions
+  product: cindy
+  status: confirmed
+  change_id: cindy-2026-09-23-c7f3fb3c
+  date: '2026-09-23'
+  note: 早期仅提及导出分享，v0.1.92 首次明确推出通过邀请共享任务历史、上下文和附件的功能。
+  evidence_count: 6
+- capability: share-sessions
+  product: claude
+  status: confirmed
+  change_id: claude-2026-11-13-4cda1cfe
+  date: '2026-11-13'
+  note: 官方在 Beta 阶段推出个人项目会话的链接分享功能，登录用户可通过链接只读查看。
+  evidence_count: 1
+- capability: share-sessions
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-09-11-861b5d1b
+  date: '2026-09-11'
+  note: 最早记录仅修复 Slack 会话分享链接的受众提示，后续也只调整已有分享链接的处理，归档未见首次发布记录。
+  evidence_count: 2
+- capability: share-sessions
+  product: codebuddy-code
+  status: pre_coverage
+  change_id: codebuddy-code-2026-07-29-06e07fea
+  date: '2026-07-29'
+  note: 最早记录仅新增撤销功能，明确提到此前已用 ShareLink 生成公开分享链接，归档未见首次推出记录。
+  evidence_count: 2
+- capability: share-sessions
+  product: cursor
+  status: confirmed
+  change_id: cursor-2025-12-18-17efb0f4
+  date: '2025-12-18'
+  note: 官方首次宣布可向团队分享 Agent 会话的只读记录，接收者可从原上下文分叉。
+  evidence_count: 2
+- capability: share-sessions
+  product: devin
+  status: confirmed
+  change_id: devin-2024-09-26-89a7c3f2
+  date: '2024-09-26'
+  note: 官方推出团队套餐时明确宣布，整个团队可创建、分享 Devin 会话并在其中协作。
+  evidence_count: 20
+- capability: share-sessions
+  product: gemini
+  status: confirmed
+  change_id: gemini-2023-07-13-1a4d7637
+  date: '2023-07-13'
+  note: 首条更新推出 Bard 对话分享链接，支持与他人分享部分或全部聊天内容。
+  evidence_count: 3
+- capability: share-sessions
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2025-11-17-f638d91d
+  date: '2025-11-17'
+  note: 官方首次新增 `/share` 命令，可将会话保存为可通过链接分享的 GitHub gist，而非仅导出本地文件。
+  evidence_count: 12
+- capability: share-sessions
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2026-01-19-adbabfba
+  date: '2026-01-19'
+  note: 最早记录只新增桌面端的「取消分享」按钮，表明会话分享早已存在，归档未记录其首次推出。
+  evidence_count: 6
+- capability: share-sessions
+  product: openhands
+  status: confirmed
+  change_id: openhands-2024-12-26-a41f67b8
+  date: '2024-12-26'
+  note: 首条记录宣布每个对话现在都有独立 URL，引入了会话链接，但未明确他人的访问权限。
+  evidence_count: 3
+- capability: share-sessions
+  product: orca
+  status: pre_coverage
+  change_id: orca-2026-11-19-3bcb2ec1
+  date: '2026-11-19'
+  note: 最早记录仅称机器人可代所有者分享，后续也只是扩展至 CLI 调用方，未记录分享功能本身的首发。
+  evidence_count: 5
+- capability: share-sessions
+  product: qoder
+  status: confirmed
+  change_id: qoder-2026-11-19-10744bfc
+  date: '2026-11-19'
+  note: 该版本首次推出会话分享，支持将选中的会话消息和输出文件发送至讨论区或同项目的 Issue。
+  evidence_count: 1
+- capability: share-sessions
+  product: t3-code
+  status: confirmed
+  change_id: t3-code-2026-10-27-6eaa0bf9
+  date: '2026-10-27'
+  note: v0.1.3 已新增访客实时查看共享线程的功能，早于可复制线程链接的上线。
+  evidence_count: 7
+- capability: share-sessions
+  product: windsurf
+  status: confirmed
+  change_id: windsurf-2025-05-06-36d1d3fb
+  date: '2025-05-06'
+  note: v1.8.0 首次宣布团队用户可生成仅同团队成员可访问的 Cascade 对话分享链接。
+  evidence_count: 6
+- capability: side-questions
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-03-18-7ad39e77
+  date: '2026-03-18'
+  note: 最早记录是修复流式执行时 /btw 误返主代理输出的问题，后续也只有修复和扩展，未见首发记录。
+  evidence_count: 18
+- capability: side-questions
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2026-04-03-ab9c76e5
+  date: '2026-04-03'
+  note: 2.74.0 首次新增 /btw 侧问题命令，支持在 Agent 工作过程中提问且“不​​中断主线程”。
+  evidence_count: 6
+- capability: side-questions
+  product: codex-cli
+  status: confirmed
+  change_id: codex-cli-2026-04-20-447e332d
+  date: '2026-04-20'
+  note: 归档中首条记录即宣布 TUI 可打开 `/side` 对话，用于快速旁路提问。
+  evidence_count: 9
+- capability: side-questions
+  product: cursor
+  status: confirmed
+  change_id: cursor-2026-04-14-9e0c356a
+  date: '2026-04-14'
+  note: 早期预览仅说明可就编辑提问，CLI 新增的 /btw 首次明确支持在不中断主任务的情况下旁路提问。
+  evidence_count: 3
+- capability: side-questions
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2026-04-15-9c0b07ec
+  date: '2026-04-15'
+  note: v1.0.27 首次新增 /ask 命令，可快速提问而不影响主会话历史。
+  evidence_count: 3
+- capability: side-questions
+  product: google-antigravity
+  status: confirmed
+  change_id: google-antigravity-2026-06-11-7e511086
+  date: '2026-06-11'
+  note: 官方首次推出 /btw，可由沿用当前会话上下文的临时代理单独回复一次。
+  evidence_count: 12
+- capability: side-questions
+  product: kimi-code
+  status: confirmed
+  change_id: kimi-code-2026-06-03-bdc22fbb
+  date: '2026-06-03'
+  note: 0.9.0 官方记录明确新增 `/btw`，允许在不干扰当前主任务的情况下旁路提问。
+  evidence_count: 5
+- capability: side-questions
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2026-11-23-baac0d55
+  date: '2026-11-23'
+  note: 最早记录仅为既有旁路提问添加未读提示点，后续仅移除五分钟超时，归档未记录首次推出。
+  evidence_count: 2
+- capability: side-questions
+  product: qoder
+  status: pre_coverage
+  change_id: qoder-2026-09-18-9dc6f8bc
+  date: '2026-09-18'
+  note: 最早记录已在修复 Side Chat 首条回复未继承来源会话上下文的问题，后续仅见修复和扩展，未见首发。
+  evidence_count: 4
+- capability: skills
+  product: chatgpt
+  status: confirmed
+  change_id: chatgpt-2026-04-22-b7ac955b
+  date: '2026-04-22'
+  note: 官方推出面向认证临床医生的 ChatGPT 时，已将“reusable skills”列为可用功能。
+  evidence_count: 5
+- capability: skills
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-07-31-9b081864
+  date: '2026-07-31'
+  note: 最早记录已是“全局技能加载修正”，后续新增的是技能创建器等扩展，并非首次推出技能能力。
+  evidence_count: 19
+- capability: skills
+  product: claude
+  status: pre_coverage
+  change_id: claude-2025-12-18-53e3f61d
+  date: '2025-12-18'
+  note: 最早记录仅称组织级管理和合作伙伴目录让既有 Skills 更易部署和发现，候选中没有该能力的首发记录。
+  evidence_count: 27
+- capability: skills
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2025-12-19-0212d86a
+  date: '2025-12-19'
+  note: 覆盖首日的记录已在修复技能的 allowed-tools 未应用于所调用工具的问题，表明技能在覆盖前已存在。
+  evidence_count: 126
+- capability: skills
+  product: cline
+  status: confirmed
+  change_id: cline-2026-01-09-4b97373f
+  date: '2026-01-09'
+  note: v3.48.0 的官方更新首次明确宣布新增支持可复用、按需加载代理指令的 Skills 系统。
+  evidence_count: 13
+- capability: skills
+  product: codebuddy-code
+  status: pre_coverage
+  change_id: codebuddy-code-2026-01-22-d4a3d76b
+  date: '2026-01-22'
+  note: 最早记录仅将既有的 Skill 加载改为异步并行，后续条目均为功能扩展，未见首次推出记录。
+  evidence_count: 51
+- capability: skills
+  product: codex-cli
+  status: pre_coverage
+  change_id: codex-cli-2025-12-04-f122b3bd
+  date: '2025-12-04'
+  note: 最早记录仅新增通过 $ 或 /skills 列出和选择既有技能的入口，后续也未记录技能本身的首次推出。
+  evidence_count: 47
+- capability: skills
+  product: cursor
+  status: confirmed
+  change_id: cursor-2026-01-22-240adbb7
+  date: '2026-01-22'
+  note: Cursor 2.4 首次宣布编辑器和 CLI 支持 Agent Skills，智能体可按需发现并应用技能。
+  evidence_count: 8
+- capability: skills
+  product: devin
+  status: confirmed
+  change_id: devin-2026-02-13-a603419d
+  date: '2026-02-13'
+  note: 最早记录明确宣布 Devin 现已能识别代码库中定义的 Skills，并在会话中按需激活和调用。
+  evidence_count: 24
+- capability: skills
+  product: gemini
+  status: confirmed
+  change_id: gemini-2026-09-30-4ad7182f
+  date: '2026-09-30'
+  note: 首条公告以“can now”明确宣布支持从聊天创建自定义技能，并在提示匹配时自动运行。
+  evidence_count: 2
+- capability: skills
+  product: gemini-cli
+  status: confirmed
+  change_id: gemini-cli-2026-01-14-9285bf7e
+  date: '2026-01-14'
+  note: v0.24.0 首次实现 Agent Skills 核心基础设施与分层发现，同版的自主激活是配套功能。
+  evidence_count: 37
+- capability: skills
+  product: github-copilot-cli
+  status: pre_coverage
+  change_id: github-copilot-cli-2026-01-20-dbd10593
+  date: '2026-01-20'
+  note: 最早记录仅改进 Skill tool 对大型目录的处理，后续新增的是调用方式和内置技能，并非首次推出 Skills。
+  evidence_count: 78
+- capability: skills
+  product: google-antigravity
+  status: confirmed
+  change_id: google-antigravity-2026-01-13-6ab533b8
+  date: '2026-01-13'
+  note: 归档最早一条记录明确宣布 Agent Skills 已在 Antigravity 上线。
+  evidence_count: 20
+- capability: skills
+  product: kimi-code
+  status: pre_coverage
+  change_id: kimi-code-2026-05-26-76ed8f18
+  date: '2026-05-26'
+  note: 覆盖首条已迁移用户 Skills 并保留目标目录中的既有 Skills，而非首次推出该能力。
+  evidence_count: 34
+- capability: skills
+  product: microsoft-365-copilot
+  status: confirmed
+  change_id: microsoft-365-copilot-2026-09-23-f7393f45
+  date: '2026-09-23'
+  note: 最早的发布记录宣布 PowerPoint 中的 Copilot 支持创建用户自定义 Skills，后一条重述了同一能力。
+  evidence_count: 2
+- capability: skills
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2025-12-29-a3e7a07c
+  date: '2025-12-29'
+  note: 最早记录仅新增对 `.claude/skills` 目录的支持，后续则扩展读取范围或修复既有技能功能，未见 Skills 本身的首发记录。
+  evidence_count: 24
+- capability: skills
+  product: openhands
+  status: pre_coverage
+  change_id: openhands-2026-03-11-6344e195
+  date: '2026-03-11'
+  note: 早期 append_file 只是工具扩展，首条有效记录仅为已有技能新增斜杠菜单，未记录技能首次推出。
+  evidence_count: 10
+- capability: skills
+  product: orca
+  status: pre_coverage
+  change_id: orca-2026-04-04-2dc26e00
+  date: '2026-04-04'
+  note: 最早记录已在更新 Orca 技能安装命令，后续仅新增技能包和发现入口，未记录技能支持的首次推出。
+  evidence_count: 61
+- capability: skills
+  product: qoder
+  status: confirmed
+  change_id: qoder-2026-08-27-343cb58e
+  date: '2026-08-27'
+  note: Qoder 统一应用在归档首版 0.1.0 即宣布接入两万多个 Skills，后续记录是对该能力的扩展。
+  evidence_count: 9
+- capability: skills
+  product: qoder-cn
+  status: confirmed
+  change_id: qoder-cn-2026-03-13-f8b90938
+  date: '2026-03-13'
+  note: 2.9.0 首次明确支持用户添加自定义 Skills，并在输入框中通过 `/` 唤起。
+  evidence_count: 5
+- capability: skills
+  product: t3-code
+  status: confirmed
+  change_id: t3-code-2026-04-17-de102dd7
+  date: '2026-04-17'
+  note: 最早的稳定版记录以“Add provider skill discovery”明确宣布新增对提供方技能的发现支持。
+  evidence_count: 28
+- capability: skills
+  product: windsurf
+  status: confirmed
+  change_id: windsurf-2026-01-13-175ed9bc
+  date: '2026-01-13'
+  note: 最早的稳定版记录以“now supports”明确宣布 Cascade 已支持 Agent Skills。
+  evidence_count: 12
+- capability: subagents
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-07-29-97e76c4f
+  date: '2026-07-29'
+  note: 最早记录新增的是查看既有子 Agent 实时进度的面板，后续也仅调整子代理设置与展示。
+  evidence_count: 18
+- capability: subagents
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-01-09-25097283
+  date: '2026-01-09'
+  note: 最早记录已在修复对话压缩时子 Agent 使用错误模型的问题，结合早期版本的归档缺口，表明该能力在覆盖前已存在。
+  evidence_count: 193
+- capability: subagents
+  product: cline
+  status: confirmed
+  change_id: cline-2025-10-16-efda1aa5
+  date: '2025-10-16'
+  note: 更早的记录仅称可自主启动新任务，v3.33.0 首次明确新增实验性子代理功能。
+  evidence_count: 13
+- capability: subagents
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2026-01-07-456aa907
+  date: '2026-01-07'
+  note: 2.30.0 首次宣布新增 Task 和 TaskOutput 工具，支持启动专门化子代理执行复杂任务。
+  evidence_count: 130
+- capability: subagents
+  product: codex-cli
+  status: pre_coverage
+  change_id: codex-cli-2026-01-16-5d6a3582
+  date: '2026-01-16'
+  note: 最早的明确证据只是让 TUI 显示既有派生线程的审批请求，候选记录未记载子 Agent 派生能力的首次推出。
+  evidence_count: 46
+- capability: subagents
+  product: cursor
+  status: confirmed
+  change_id: cursor-2026-01-22-b518de5a
+  date: '2026-01-22'
+  note: 2.2 仅允许用户将选定待办交给新 Agent，2.4 首次推出以独立上下文并行执行父 Agent 子任务的 Subagents。
+  evidence_count: 18
+- capability: subagents
+  product: devin
+  status: pre_coverage
+  change_id: devin-2026-03-27-d24a927b
+  date: '2026-03-27'
+  note: 最早记录仅为已能创建子会话的会话新增 Agents 标签，归档未记载子会话派生能力的首次推出。
+  evidence_count: 5
+- capability: subagents
+  product: gemini-cli
+  status: confirmed
+  change_id: gemini-cli-2025-08-12-6e636902
+  date: '2025-08-12'
+  note: 最早稳定版记录明确引入基础子 Agent 架构，随后已有子 Agent 的增量流式输出扩展。
+  evidence_count: 31
+- capability: subagents
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2026-01-02-c039fe81
+  date: '2026-01-02'
+  note: v0.0.374 首次在稳定版归档中推出用于探索和管理任务的内置子 Agent。
+  evidence_count: 65
+- capability: subagents
+  product: google-antigravity
+  status: pre_coverage
+  change_id: google-antigravity-2026-06-11-00dee93a
+  date: '2026-06-11'
+  note: 最早记录仅将概览面板从显示一层子 Agent 扩展为显示所有嵌套层级，后续也未记录子 Agent 本身的首次推出。
+  evidence_count: 27
+- capability: subagents
+  product: kimi-code
+  status: pre_coverage
+  change_id: kimi-code-2026-05-26-f3d1bad1
+  date: '2026-05-26'
+  note: 覆盖首日的记录已在恢复运行中子 Agent 的实时 token 显示，表明该能力在归档覆盖前已存在。
+  evidence_count: 46
+- capability: subagents
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2026-01-01-1d662f77
+  date: '2026-01-01'
+  note: 最早记录仅为桌面端新增子 Agent 提及支持，后续也只是改进既有能力，未见首次推出记录。
+  evidence_count: 35
+- capability: subagents
+  product: openhands
+  status: pre_coverage
+  change_id: openhands-2024-06-29-2982dcf3
+  date: '2024-06-29'
+  note: 最早记录仅新增委派的前端支持，同版已修复委派历史，表明子 Agent 委派早于归档记录中的启用公告。
+  evidence_count: 12
+- capability: subagents
+  product: orca
+  status: pre_coverage
+  change_id: orca-2026-05-23-7b3e37f6
+  date: '2026-05-23'
+  note: 首条明确提及子 Agent 的记录是修复其 Claude 权限状态，后续仅扩展展示，未见首次推出记录。
+  evidence_count: 59
+- capability: subagents
+  product: qoder
+  status: pre_coverage
+  change_id: qoder-2026-11-05-37f2f8df
+  date: '2026-11-05'
+  note: 最早提及已是修复后台子 Agent 的历史链接缺失，后续也仅有修复，未见首次推出记录。
+  evidence_count: 2
+- capability: subagents
+  product: qoder-cn
+  status: pre_coverage
+  change_id: qoder-cn-2026-08-14-7dd991a9
+  date: '2026-08-14'
+  note: 最早记录仅新增子任务状态汇总、折叠和任务树展示，后续新增的是具体子智能体，未记录派生能力首次上线。
+  evidence_count: 5
+- capability: subagents
+  product: t3-code
+  status: confirmed
+  change_id: t3-code-2026-10-15-6debb1e8
+  date: '2026-10-15'
+  note: v0.1.0 正式推出 delegate_task，支持跨 Provider 和模型派生子 Agent 并汇总结果（更早的 2026-08-07 仅为底层子 Agent 的可观测性展示）。
+  evidence_count: 70
+- capability: subagents
+  product: windsurf
+  status: confirmed
+  change_id: windsurf-2025-10-16-a7323bb6
+  date: '2025-10-16'
+  note: 归档首条记录明确宣布推出由 SWE-grep 驱动的 Fast Context 子 Agent，用于检索相关代码上下文。
+  evidence_count: 10
+- capability: telemetry
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-03-26-c4a2073c
+  date: '2026-03-26'
+  note: 最早记录仅将既有 OpenTelemetry 工具结果事件的参数详情改为显式启用，归档未见首次推出记录。
+  evidence_count: 57
+- capability: telemetry
+  product: cline
+  status: confirmed
+  change_id: cline-2025-11-27-cc18ba3d
+  date: '2025-11-27'
+  note: 应用版首条明确推出记录为“新增 OpenTelemetry 指标基础设施”；更早的集成属于 CLI。
+  evidence_count: 14
+- capability: telemetry
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2026-05-24-bc89b62c
+  date: '2026-05-24'
+  note: 2.98.0 首次明确支持通过 OTel 标准变量将追踪上报至自有 Collector，更早的 OpenAI 导出器修复未表明支持 OTel。
+  evidence_count: 15
+- capability: telemetry
+  product: codex-cli
+  status: confirmed
+  change_id: codex-cli-2025-12-15-87f30392
+  date: '2025-12-15'
+  note: 归档首条记录明确写道“Add OpenTelemetry tracing for Codex”，表明该版本首次引入 OTel 追踪。
+  evidence_count: 7
+- capability: telemetry
+  product: gemini-cli
+  status: pre_coverage
+  change_id: gemini-cli-2025-07-25-09249953
+  date: '2025-07-25'
+  note: 最早记录仅新增 `--telemetry-outfile` 参数，后续也只是扩展导出方式，未见 OpenTelemetry 首次推出记录。
+  evidence_count: 21
+- capability: telemetry
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2026-03-11-9710b4a1
+  date: '2026-03-11'
+  note: v1.0.4 首次启用 OpenTelemetry 埋点，用于观测 Agent 会话、模型调用和工具执行。
+  evidence_count: 11
+- capability: telemetry
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2026-04-15-bb8a1dd3
+  date: '2026-04-15'
+  note: 最早记录仅修复含等号的 OTEL 请求头解析，后续均为扩展，归档未记录首次推出。
+  evidence_count: 3
+- capability: todo-list
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-08-02-195a0678
+  date: '2026-08-02'
+  note: 最早记录称计划清单“改为”常驻胶囊，是既有清单的展示改版，而非首次推出。
+  evidence_count: 10
+- capability: todo-list
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-01-22-7427868f
+  date: '2026-01-22'
+  note: 最早记录新增的是支持依赖跟踪的任务系统，次日确认可切回旧系统，并非首次推出内置待办清单。
+  evidence_count: 20
+- capability: todo-list
+  product: cline
+  status: pre_coverage
+  change_id: cline-2025-10-08-ff59467c
+  date: '2025-10-08'
+  note: 最早记录仅将已有的 Focus Chain 清单项渲染为 Markdown，后续也只是修复残留项，未见首次推出记录。
+  evidence_count: 2
+- capability: todo-list
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2026-01-06-ecdd7f38
+  date: '2026-01-06'
+  note: 2.29.0 版明确新增 TodoWrite 工具，AI 可创建和管理任务清单，并提供进度可视化。
+  evidence_count: 17
+- capability: todo-list
+  product: codex-cli
+  status: confirmed
+  change_id: codex-cli-2025-09-26-5b69f89f
+  date: '2025-09-26'
+  note: 最早的稳定版记录明确写明“Add todo-list tool support”，首次引入待办清单工具。
+  evidence_count: 3
+- capability: todo-list
+  product: cursor
+  status: confirmed
+  change_id: cursor-2025-07-03-ffe076fc
+  date: '2025-07-03'
+  note: Cursor 1.2 首次宣布 Agent 使用结构化待办清单，让用户更容易理解和跟踪长任务。
+  evidence_count: 4
+- capability: todo-list
+  product: devin
+  status: pre_coverage
+  change_id: devin-2026-06-05-56600cbd
+  date: '2026-06-05'
+  note: 最早记录仅让 Slack 折叠计划标题显示当前待办，后续也只是调整清单展示，未记录清单本身的推出。
+  evidence_count: 3
+- capability: todo-list
+  product: gemini-cli
+  status: confirmed
+  change_id: gemini-cli-2025-10-01-023f780d
+  date: '2025-10-01'
+  note: v0.7.0 首次明确宣布新增 ToDo 工具，用于跟踪进行中的任务清单。
+  evidence_count: 7
+- capability: todo-list
+  product: github-copilot-cli
+  status: pre_coverage
+  change_id: github-copilot-cli-2026-03-05-d4d5a30c
+  date: '2026-03-05'
+  note: 最早记录已在优化待办时间线，隐藏冗余查询并展示依赖详情，归档未记录待办清单首次上线。
+  evidence_count: 4
+- capability: todo-list
+  product: google-antigravity
+  status: pre_coverage
+  change_id: google-antigravity-2026-12-04-109b3b77
+  date: '2026-12-04'
+  note: 最早记录仅修复长任务中 Agent 步骤清单闪烁或消失的问题，证明清单此前已存在，但归档未记录其首次推出。
+  evidence_count: 1
+- capability: todo-list
+  product: kimi-code
+  status: pre_coverage
+  change_id: kimi-code-2026-05-26-c101acdf
+  date: '2026-05-26'
+  note: 覆盖起点的首条记录仅调整恢复会话时隐藏已全部完成的待办面板，表明该能力此前已存在。
+  evidence_count: 8
+- capability: todo-list
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2026-01-06-d6f6d4b5
+  date: '2026-01-06'
+  note: 最早记录仅让桌面端既有任务清单的子任务可点击，后续也只是恢复工具或改进界面，未见首次推出记录。
+  evidence_count: 9
+- capability: todo-list
+  product: openhands
+  status: confirmed
+  change_id: openhands-2025-08-20-e15ca379
+  date: '2025-08-20'
+  note: 0.54.0 明确新增任务跟踪工具，后续记录新增的是跟踪界面和实时更新的侧栏标签页。
+  evidence_count: 3
+- capability: todo-list
+  product: orca
+  status: confirmed
+  change_id: orca-2026-09-11-fbd373c9
+  date: '2026-09-11'
+  note: 最早记录上线了带更新差异和输入区进度面板的任务清单，首次明确提供用户可见的进度展示。
+  evidence_count: 4
+- capability: todo-list
+  product: qoder-cn
+  status: confirmed
+  change_id: qoder-cn-2025-09-22-8f60c6d5
+  date: '2025-09-22'
+  note: 2.6.0 版明确宣布“新增 To-Dos 工具”，首次为编程智能体引入结构化待办拆解能力。
+  evidence_count: 2
+- capability: todo-list
+  product: t3-code
+  status: pre_coverage
+  change_id: t3-code-2026-04-17-3273f333
+  date: '2026-04-17'
+  note: 最早记录仅修复 TodoWrite 在输入流中的计划事件传递，后续也只改进既有任务侧栏，未见首次推出记录。
+  evidence_count: 8
+- capability: todo-list
+  product: windsurf
+  status: pre_coverage
+  change_id: windsurf-2026-02-12-354770bf
+  date: '2026-02-12'
+  note: 唯一记录仅改进待办清单的 RTL 语言渲染，证明清单界面已存在，但未记录首次推出。
+  evidence_count: 1
+- capability: usage-visibility
+  product: chatgpt
+  status: confirmed
+  change_id: chatgpt-2026-08-07-f08c5110
+  date: '2026-08-07'
+  note: 首条仅提供年度使用汇总，第二条才明确让符合条件的用户在侧边栏查看 Work 剩余额度。
+  evidence_count: 2
+- capability: usage-visibility
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-07-30-87d7e67e
+  date: '2026-07-30'
+  note: 最早记录已修复会话费用换算中的币种漏记，后续状态栏展示已用额度属于既有能力的扩展。
+  evidence_count: 33
+- capability: usage-visibility
+  product: claude
+  status: pre_coverage
+  change_id: claude-2026-04-09-a24bd9ca
+  date: '2026-04-09'
+  note: 最早记录仅将团队和企业版的用量分析扩展至 Cowork，后续也仅扩展查询方式与统计范围，未见首次推出记录。
+  evidence_count: 18
+- capability: usage-visibility
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2025-12-19-70a1dabe
+  date: '2025-12-19'
+  note: 覆盖首日的记录已是改进 `/context` 的 token 数展示，表明上下文用量查看在覆盖前已存在。
+  evidence_count: 64
+- capability: usage-visibility
+  product: cline
+  status: confirmed
+  change_id: cline-2025-01-30-0ee8b584
+  date: '2025-01-30'
+  note: 最早记录明确在任务标题栏新增上下文窗口进度条，属于产品内的上下文用量提示。
+  evidence_count: 20
+- capability: usage-visibility
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2025-12-02-5f78a286
+  date: '2025-12-02'
+  note: 最早记录新增 `/context` 命令查看当前上下文状态，后续修复明确该命令包含 Token 统计。
+  evidence_count: 48
+- capability: usage-visibility
+  product: codex-cli
+  status: pre_coverage
+  change_id: codex-cli-2025-09-05-f18dd777
+  date: '2025-09-05'
+  note: 最早记录仅修正剩余上下文容量计算，随后将既有令牌用量信息移至会话层级，均非首次引入。
+  evidence_count: 34
+- capability: usage-visibility
+  product: cursor
+  status: confirmed
+  change_id: cursor-2025-03-23-03a059a9
+  date: '2025-03-23'
+  note: 最早记录明确宣布，用量计费模型的每次聊天费用及明细现可在历史记录中查看。
+  evidence_count: 14
+- capability: usage-visibility
+  product: devin
+  status: pre_coverage
+  change_id: devin-2024-11-01-f88dbdf0
+  date: '2024-11-01'
+  note: 2024-11-01 提及既有的 Settings > Usage 页面与会话 ACU 限额，归档未记录用量面板首次上线。
+  evidence_count: 34
+- capability: usage-visibility
+  product: gemini-cli
+  status: pre_coverage
+  change_id: gemini-cli-2025-07-01-5ec2a48d
+  date: '2025-07-01'
+  note: 最早记录只是为已有的 /stats 增加更详细的用量明细，并非首次推出用量查看功能。
+  evidence_count: 12
+- capability: usage-visibility
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2025-10-02-bd751304
+  date: '2025-10-02'
+  note: 归档最早记录明确新增 `/usage` 命令，用于查看高级请求用量和各模型的 token 消耗。
+  evidence_count: 48
+- capability: usage-visibility
+  product: google-antigravity
+  status: confirmed
+  change_id: google-antigravity-2026-02-19-89b00583
+  date: '2026-02-19'
+  note: 最早记录明确称设置中新增模型页面以展示额度用量，后续记录仅改进或修复用量展示。
+  evidence_count: 8
+- capability: usage-visibility
+  product: kimi-code
+  status: pre_coverage
+  change_id: kimi-code-2026-05-26-f3d1bad1
+  date: '2026-05-26'
+  note: 覆盖起点的首条记录是恢复 TUI 中运行中子 Agent 的实时 token 显示，说明该能力此前已存在。
+  evidence_count: 10
+- capability: usage-visibility
+  product: microsoft-365-copilot
+  status: confirmed
+  change_id: microsoft-365-copilot-2026-08-11-dbe964e2
+  date: '2026-08-11'
+  note: 最早记录介绍 Consumption Dashboard 可跟踪 Copilot 积分消耗并提供预算信息，但未明确写明首次上线。
+  evidence_count: 6
+- capability: usage-visibility
+  product: opencode
+  status: confirmed
+  change_id: opencode-2025-12-31-718b063f
+  date: '2025-12-31'
+  note: 最早记录明确为 stats 命令新增模型用量统计，可分别查看输入和输出 token。
+  evidence_count: 19
+- capability: usage-visibility
+  product: openhands
+  status: confirmed
+  change_id: openhands-2025-03-25-111d4a71
+  date: '2025-03-25'
+  note: 归档中最早的记录显示，0.30.0 版首次在产品前端展示 API 成本和 token 用量。
+  evidence_count: 12
+- capability: usage-visibility
+  product: orca
+  status: confirmed
+  change_id: orca-2026-04-09-f18b54dc
+  date: '2026-04-09'
+  note: 覆盖范围内最早的记录明确宣布新增 Claude 用量追踪分析。
+  evidence_count: 70
+- capability: usage-visibility
+  product: qoder
+  status: pre_coverage
+  change_id: qoder-2026-09-24-0c772d8a
+  date: '2026-09-24'
+  note: 首条仅新增模型用量倍率，并非消耗明细；随后首次提及用量页即修复耗尽资源包的显示，未见该能力的推出记录。
+  evidence_count: 5
+- capability: usage-visibility
+  product: qoder-cn
+  status: confirmed
+  change_id: qoder-cn-2026-05-19-3faffdf9
+  date: '2026-05-19'
+  note: 归档最早一条明确宣布“支持 Credits 用量展示”，已符合产品内查看用量的定义。
+  evidence_count: 9
+- capability: usage-visibility
+  product: t3-code
+  status: confirmed
+  change_id: t3-code-2026-03-24-e36f928e
+  date: '2026-03-24'
+  note: 最早的稳定版记录明确在界面中新增上下文窗口用量显示，符合用量可见的定义。
+  evidence_count: 50
+- capability: usage-visibility
+  product: windsurf
+  status: confirmed
+  change_id: windsurf-2025-12-24-dcd76772
+  date: '2025-12-24'
+  note: 归档中最早一条记录明确宣布新增可视化指示器，可在产品内查看上下文窗口的当前用量。
+  evidence_count: 7
+- capability: voice
+  product: chatgpt
+  status: confirmed
+  change_id: chatgpt-2023-09-25-d3f15c8f
+  date: '2023-09-25'
+  note: 最早记录明确宣布用户现可通过语音与助手进行双向对话，后续向免费用户开放属于扩展。
+  evidence_count: 57
+- capability: voice
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-07-27-f1ff5036
+  date: '2026-07-27'
+  note: 最早记录已在修复自定义语音识别服务的连接问题，后续推出的连续语音通话并非语音能力首次上线。
+  evidence_count: 21
+- capability: voice
+  product: claude
+  status: pre_coverage
+  change_id: claude-2026-07-23-470e8456
+  date: '2026-07-23'
+  note: 最早记录已区分语音模式的免费与付费套餐，后续仅扩展模型、工具、语言和平台，未记录首次推出。
+  evidence_count: 8
+- capability: voice
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-03-05-e5ff6c71
+  date: '2026-03-05'
+  note: 最早记录仅为既有语音转录新增10种语言（总计20种），后续均为修复或扩展，未见首次推出记录。
+  evidence_count: 34
+- capability: voice
+  product: cline
+  status: confirmed
+  change_id: cline-2025-09-25-429bef76
+  date: '2025-09-25'
+  note: v3.31.0 发布记录以“Adding voice mode to Cline”明确宣布新增语音模式。
+  evidence_count: 3
+- capability: voice
+  product: codex-cli
+  status: confirmed
+  change_id: codex-cli-2026-02-25-6bfc9f0b
+  date: '2026-02-25'
+  note: 最早记录明确宣布，启用配置后即可在 TUI 中按住空格键录制并转写语音提示。
+  evidence_count: 27
+- capability: voice
+  product: cursor
+  status: confirmed
+  change_id: cursor-2025-10-29-d9b440ee
+  date: '2025-10-29'
+  note: Cursor 2.0 首次推出内置语音转文字功能，支持向 Agent 听写提示词，已符合语音输入定义。
+  evidence_count: 11
+- capability: voice
+  product: gemini
+  status: confirmed
+  change_id: gemini-2024-02-08-40751c28
+  date: '2024-02-08'
+  note: 最早的移动应用上线记录明确支持通过语音交互，早于 Gemini Live 的实时语音对话。
+  evidence_count: 6
+- capability: voice
+  product: gemini-cli
+  status: confirmed
+  change_id: gemini-cli-2026-05-05-2ddd2401
+  date: '2026-05-05'
+  note: 早期记录仅涉及语音友好的回复格式化，v0.41.0首次推出支持云端和本地后端的实时语音模式。
+  evidence_count: 6
+- capability: voice
+  product: github-copilot-cli
+  status: pre_coverage
+  change_id: github-copilot-cli-2026-07-16-2e825fa7
+  date: '2026-07-16'
+  note: 最早记录仅为既有语音模式新增麦克风选择与保存功能，未记载语音模式首次上线。
+  evidence_count: 3
+- capability: voice
+  product: google-antigravity
+  status: pre_coverage
+  change_id: google-antigravity-2026-07-31-7369f035
+  date: '2026-07-31'
+  note: 2025-12-17 的 Native audio support 未明确语音输入，2026-07-31 已提及提升既有语音录制上限，语音听写首发未见记录；2026-11-03 推出实时语音模式。
+  evidence_count: 20
+- capability: voice
+  product: microsoft-365-copilot
+  status: confirmed
+  change_id: microsoft-365-copilot-2026-07-01-365976ce
+  date: '2026-07-01'
+  note: 归档最早记录显示，Word 的 Audio Overview 已支持边听边用语音提问并即时获得回答，并非仅朗读。
+  evidence_count: 4
+- capability: voice
+  product: opencode
+  status: confirmed
+  change_id: opencode-2026-10-27-eb5cac3c
+  date: '2026-10-27'
+  note: 官方在桌面 Beta 版首次新增实验性 Console 语音通话，符合实时语音对话定义。
+  evidence_count: 3
+- capability: voice
+  product: orca
+  status: confirmed
+  change_id: orca-2026-05-17-a22985cc
+  date: '2026-05-17'
+  note: 桌面稳定版 v1.4.3 首次明确宣布新增由桌面端支持的移动语音听写。
+  evidence_count: 66
+- capability: voice
+  product: qoder
+  status: pre_coverage
+  change_id: qoder-2026-08-27-04e32779
+  date: '2026-08-27'
+  note: 覆盖首条仅称改进实时语音用量提醒和草稿处理，表明语音能力在覆盖前已存在。
+  evidence_count: 3
+- capability: voice
+  product: t3-code
+  status: confirmed
+  change_id: t3-code-2026-08-31-779c9765
+  date: '2026-08-31'
+  note: 最早的稳定版记录明确写明新增 iPhone 离线语音输入，符合语音输入能力定义。
+  evidence_count: 21
+- capability: voice
+  product: windsurf
+  status: confirmed
+  change_id: windsurf-2025-07-17-4f3dc3f5
+  date: '2025-07-17'
+  note: 官方首次宣布用户现在可以在 Cascade 聊天中直接说话，无需打字。
+  evidence_count: 1
+- capability: web-search
+  product: chatgpt
+  status: confirmed
+  change_id: chatgpt-2023-03-23-f44d10b2
+  date: '2023-03-23'
+  note: 官方随插件推出实验性 Browsing 模型，可自主判断何时及如何联网浏览，早于五月的 Beta 推广。
+  evidence_count: 32
+- capability: web-search
+  product: claude-code
+  status: pre_coverage
+  change_id: claude-code-2026-01-09-e1db0f5d
+  date: '2026-01-09'
+  note: 最早记录仅修复子 Agent 网页搜索使用错误模型的问题，结合早期版本归档缺口，表明该能力在覆盖前已存在。
+  evidence_count: 12
+- capability: web-search
+  product: cline
+  status: confirmed
+  change_id: cline-2025-12-11-e19bb074
+  date: '2025-12-11'
+  note: v3.41.0 的稳定版更新首次明确记录新增网页搜索并集成新的处理器。
+  evidence_count: 5
+- capability: web-search
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2026-01-05-01cba80d
+  date: '2026-01-05'
+  note: 最早记录明确宣布新增 WebSearch 工具，支持实时搜索互联网获取最新信息。
+  evidence_count: 8
+- capability: web-search
+  product: codex-cli
+  status: confirmed
+  change_id: codex-cli-2025-08-26-da6f9cfd
+  date: '2025-08-26'
+  note: 覆盖范围内最早的稳定版记录宣布可通过显式传入 `--search` 启用网页搜索。
+  evidence_count: 23
+- capability: web-search
+  product: cursor
+  status: confirmed
+  change_id: cursor-2024-01-25-3070de10
+  date: '2024-01-25'
+  note: 借助 @Web 首次明确提供搜索引擎；更早的记录仅称会使用常用文档，未明确支持联网检索。
+  evidence_count: 8
+- capability: web-search
+  product: gemini
+  status: confirmed
+  change_id: gemini-2023-05-23-321452d3
+  date: '2023-05-23'
+  note: 官方首次宣布 Bard 可在回复中直接检索 Google 搜索图片并标注来源，此前的搜索建议和来源跳转未证明内置检索。
+  evidence_count: 7
+- capability: web-search
+  product: github-copilot-cli
+  status: pre_coverage
+  change_id: github-copilot-cli-2026-05-20-a72e9bf3
+  date: '2026-05-20'
+  note: 最早记录仅称网页搜索工具无需先搜索工具即可使用，后续也只是扩展可用范围，未记录首次推出。
+  evidence_count: 3
+- capability: web-search
+  product: google-antigravity
+  status: pre_coverage
+  change_id: google-antigravity-2026-09-22-376726ff
+  date: '2026-09-22'
+  note: 唯一记录仅修复网页搜索使用推理模型时不返回摘要的问题，未记载该能力的首次推出。
+  evidence_count: 1
+- capability: web-search
+  product: kimi-code
+  status: pre_coverage
+  change_id: kimi-code-2026-07-24-b582d5c0
+  date: '2026-07-24'
+  note: 最早记录仅新增既有网页搜索服务的免 OAuth 环境变量配置，未记录搜索能力本身的推出。
+  evidence_count: 2
+- capability: web-search
+  product: microsoft-365-copilot
+  status: pre_coverage
+  change_id: microsoft-365-copilot-2026-03-10-cc439b33
+  date: '2026-03-10'
+  note: 最早记录新增的是从 Edge 地址栏向 Copilot 发送搜索查询的入口，而非网页搜索能力本身。
+  evidence_count: 4
+- capability: web-search
+  product: opencode
+  status: pre_coverage
+  change_id: opencode-2026-04-17-ed93340b
+  date: '2026-04-17'
+  note: 最早记录仅向已有的 websearch 工具传入 EXA_API_KEY 以减少限流，未记录该能力的首次推出。
+  evidence_count: 6
+- capability: web-search
+  product: openhands
+  status: confirmed
+  change_id: openhands-2025-06-01-cb37bf43
+  date: '2025-06-01'
+  note: 更早的记录只提到委派浏览任务，0.40.0 首次明确宣布新增一等搜索 API 支持。
+  evidence_count: 4
+- capability: web-search
+  product: qoder-cn
+  status: confirmed
+  change_id: qoder-cn-2025-05-29-d9f528f3
+  date: '2025-05-29'
+  note: 归档最早记录明确宣布智能体（Agent）模式「新增支持网络检索工具」，表明该能力在覆盖期内首次推出。
+  evidence_count: 3
+- capability: worktree-isolation
+  product: cindy
+  status: pre_coverage
+  change_id: cindy-2026-07-28-699317dd
+  date: '2026-07-28'
+  note: 最早记录仅将已有的 worktree 会话折叠到主仓，后续也只是调整任务选项，未见首次推出记录。
+  evidence_count: 10
+- capability: worktree-isolation
+  product: claude-code
+  status: confirmed
+  change_id: claude-code-2026-02-20-9a87d3ec
+  date: '2026-02-20'
+  note: 'v2.1.50 首次在 Agent 定义中引入 isolation: worktree 并新增 WorktreeCreate/WorktreeRemove 钩子（经核对 v2.1.44–v2.1.49 无此能力）。'
+  evidence_count: 92
+- capability: worktree-isolation
+  product: codebuddy-code
+  status: confirmed
+  change_id: codebuddy-code-2026-03-06-4622db8c
+  date: '2026-03-06'
+  note: 2.55.0 明确宣布“新增 `--worktree` 参数”，支持在独立的 git worktree 中运行 CodeBuddy。
+  evidence_count: 18
+- capability: worktree-isolation
+  product: codex-cli
+  status: confirmed
+  change_id: codex-cli-2026-09-09-b6fa38e3
+  date: '2026-09-09'
+  note: 此前仅校验关联工作树的信任继承，v0.154.0 首次实验性推出用 `/worktree` 为新会话或分叉会话创建隔离检出。
+  evidence_count: 8
+- capability: worktree-isolation
+  product: cursor
+  status: confirmed
+  change_id: cursor-2025-10-29-24825e9c
+  date: '2025-10-29'
+  note: Cursor 2.0 首次推出单条提示并行运行多达八个 Agent 的能力，使用 Git worktree 或远程机器隔离改动。
+  evidence_count: 7
+- capability: worktree-isolation
+  product: gemini-cli
+  status: confirmed
+  change_id: gemini-cli-2026-04-01-1e5c6446
+  date: '2026-04-01'
+  note: v0.36.0 明确新增 Git worktree 支持，用于隔离并行会话。
+  evidence_count: 2
+- capability: worktree-isolation
+  product: github-copilot-cli
+  status: confirmed
+  change_id: github-copilot-cli-2026-06-05-e28f938c
+  date: '2026-06-05'
+  note: 最早记录已支持直接从拉取请求列表创建工作树，符合内置创建的计入标准，早于 /worktree 命令上线。
+  evidence_count: 19
+- capability: worktree-isolation
+  product: google-antigravity
+  status: pre_coverage
+  change_id: google-antigravity-2026-07-31-077d6896
+  date: '2026-07-31'
+  note: 最早记录仅称环境选择器会记住上次使用的 worktree，后续仅修复子 Agent 的 worktree 创建问题，未记录首次推出。
+  evidence_count: 3
+- capability: worktree-isolation
+  product: kimi-code
+  status: confirmed
+  change_id: kimi-code-2026-12-03-8d538ed2
+  date: '2026-12-03'
+  note: 官方首次宣布新增 Git worktree 支持，可用 `kimi -w` 启动隔离会话，并用 `/worktree` 管理工作树。
+  evidence_count: 1
+- capability: worktree-isolation
+  product: opencode
+  status: confirmed
+  change_id: opencode-2026-01-04-63b71dbb
+  date: '2026-01-04'
+  note: v1.1.1 明确写明“Add managed git worktrees”，同版本的分支创建修复不代表更早发布。
+  evidence_count: 14
+- capability: worktree-isolation
+  product: orca
+  status: pre_coverage
+  change_id: orca-2026-03-31-d0aca0ca
+  date: '2026-03-31'
+  note: 最早记录仅将既有 worktree 卡片改为可配置，后续 GitHub issue 命令只是新增自动创建入口。
+  evidence_count: 221
+- capability: worktree-isolation
+  product: qoder
+  status: pre_coverage
+  change_id: qoder-2026-09-05-ffa9ba0c
+  date: '2026-09-05'
+  note: 最早记录已在修复 Worktree 初始化失败且无法重试的问题，后续也仅改进创建流程，未见首次推出记录。
+  evidence_count: 3
+- capability: worktree-isolation
+  product: t3-code
+  status: pre_coverage
+  change_id: t3-code-2026-03-13-132381b9
+  date: '2026-03-13'
+  note: 最早记录仅将已有的 Worktree 开关换成下拉菜单，后续均为修复或扩展，未见首次推出记录。
+  evidence_count: 45
+- capability: worktree-isolation
+  product: windsurf
+  status: confirmed
+  change_id: windsurf-2025-12-24-3433dcc8
+  date: '2025-12-24'
+  note: 官方首次宣布支持 Git worktrees，让同一仓库中的多个 Cascade 会话隔离运行，避免冲突。
+  evidence_count: 9

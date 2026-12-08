@@ -1,0 +1,148 @@
+---
+import type { Capability, CapabilityGroup, Change, FirstRecord, Product } from "../lib/data";
+import { firstKey } from "../lib/data";
+import { badgeColors, href, ym } from "../lib/format";
+
+interface Props {
+  capabilities: Capability[];
+  products: Product[];
+  firstsByKey: Map<string, FirstRecord>;
+  changesById: Map<string, Change>;
+  groupsById?: Map<string, CapabilityGroup>;
+  groupRows?: boolean;
+  stickyFirstCol?: boolean;
+}
+
+const {
+  capabilities,
+  products,
+  firstsByKey,
+  changesById,
+  groupsById,
+  groupRows = false,
+  stickyFirstCol = false,
+} = Astro.props;
+
+// Group capabilities in order when groupRows is true.
+const sections: Array<{ groupName?: string; items: Capability[] }> = [];
+if (groupRows && groupsById) {
+  const seen = new Map<string, Capability[]>();
+  for (const cap of capabilities) {
+    const arr = seen.get(cap.group);
+    if (arr) arr.push(cap);
+    else seen.set(cap.group, [cap]);
+  }
+  for (const [gid, items] of seen.entries()) {
+    sections.push({ groupName: groupsById.get(gid)?.name ?? gid, items });
+  }
+} else {
+  sections.push({ items: capabilities });
+}
+
+function earliestProductIndex(cap: Capability): number {
+  let bestIdx = -1;
+  let bestDate = "9999-99-99";
+  products.forEach((p, idx) => {
+    if (!cap.forms.includes(p.form)) return;
+    const rec = firstsByKey.get(firstKey(cap.id, p.id));
+    if (rec?.status === "confirmed" && rec.date && rec.date < bestDate) {
+      bestDate = rec.date;
+      bestIdx = idx;
+    }
+  });
+  return bestIdx;
+}
+---
+
+<div class="table-wrap">
+  <table class={stickyFirstCol ? "three matrix-full" : "three"}>
+    <thead>
+      <tr>
+        <th class={stickyFirstCol ? "sticky-col" : undefined}>能力</th>
+        {products.map((p) => (
+          <th data-form={p.form}>
+            <i style={`background:${p.color}`}></i>
+            <a href={href(`/products/${p.id}`)}>{p.name}</a>
+          </th>
+        ))}
+      </tr>
+    </thead>
+    <tbody>
+      {sections.map((sec) => (
+        <>
+          {sec.groupName && (
+            <tr class="group-row">
+              <td class={stickyFirstCol ? "sticky-col" : undefined}>{sec.groupName}</td>
+              {products.map((p) => (
+                <td data-form={p.form}></td>
+              ))}
+            </tr>
+          )}
+          {sec.items.map((cap) => {
+            const firstIdx = earliestProductIndex(cap);
+            return (
+              <tr data-cap-forms={cap.forms.join(",")}>
+                <td class={stickyFirstCol ? "cap-cell sticky-col" : "cap-cell"}>
+                  <a href={href(`/capabilities/${cap.id}`)}>
+                    <b>{cap.name}</b>
+                    {cap.name_zh.toLowerCase() !== cap.name.toLowerCase() && (
+                      <span>{cap.name_zh}</span>
+                    )}
+                  </a>
+                </td>
+                {products.map((p, idx) => {
+                  const applicable = cap.forms.includes(p.form);
+                  if (!applicable) {
+                    return <td class="c-na" data-form={p.form} aria-label="不适用" />;
+                  }
+                  const rec = firstsByKey.get(firstKey(cap.id, p.id));
+                  if (!rec) {
+                    return (
+                      <td class="c-none" data-form={p.form} title="适用形态，暂未见官方公告">
+                        —
+                      </td>
+                    );
+                  }
+                  const ch = rec.change_id ? changesById.get(rec.change_id) : undefined;
+                  const target = ch ? href(`/releases/${ch.release_id}#${ch.id}`) : href(`/capabilities/${cap.id}`);
+                  if (rec.status === "pre_coverage") {
+                    return (
+                      <td data-form={p.form} title={rec.note || "早于归档覆盖起点"}>
+                        <a class="c-pre" href={target}>
+                          覆盖前
+                        </a>
+                      </td>
+                    );
+                  }
+                  const label = rec.date ? ym(rec.date) : "已确认";
+                  const tip = `${rec.date ?? ""} · ${ch?.title ?? rec.note ?? ""}`;
+                  if (idx === firstIdx) {
+                    const { bg, fg } = badgeColors(p.color);
+                    return (
+                      <td data-form={p.form} title={tip}>
+                        <a
+                          class="c-first"
+                          href={target}
+                          style={`background:${bg};color:${fg}`}
+                        >
+                          {label}
+                        </a>
+                      </td>
+                    );
+                  }
+                  return (
+                    <td data-form={p.form} title={tip}>
+                      <a class="c-date" href={target}>
+                        {label}
+                      </a>
+                    </td>
+                  );
+                })}
+              </tr>
+            );
+          })}
+        </>
+      ))}
+    </tbody>
+  </table>
+</div>

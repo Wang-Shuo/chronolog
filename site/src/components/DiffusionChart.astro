@@ -1,0 +1,179 @@
+---
+import type { Capability, FirstRecord, Product } from "../lib/data";
+import { dateFraction, href } from "../lib/format";
+
+interface Row {
+  product: Product;
+  record: FirstRecord;
+}
+
+interface Props {
+  capability: Capability;
+  rows: Row[];
+  figureLabel?: string;
+  endDate: string;
+  maxRows?: number;
+  moreHref?: string;
+}
+
+const { capability, rows, figureLabel = "图 1", endDate, maxRows, moreHref } = Astro.props;
+
+// Sort confirmed chronologically first, then pre_coverage alphabetically by product.
+const sorted = [...rows].sort((a, b) => {
+  const aPre = a.record.status === "pre_coverage";
+  const bPre = b.record.status === "pre_coverage";
+  if (aPre !== bPre) return aPre ? 1 : -1;
+  if (!aPre && a.record.date && b.record.date && a.record.date !== b.record.date) {
+    return a.record.date.localeCompare(b.record.date);
+  }
+  return a.product.name.localeCompare(b.product.name);
+});
+
+const visible = maxRows ? sorted.slice(0, maxRows) : sorted;
+
+const confirmedDates = visible
+  .filter((r) => r.record.status === "confirmed" && r.record.date)
+  .map((r) => r.record.date as string);
+
+const minDateRaw = confirmedDates.length > 0 ? confirmedDates[0] : "2025-06-01";
+// Pad left by >= 75 days (or 18% of span) so the earliest dot's date label sits cleanly to its left.
+const rawSpanMs = Math.max(180 * 86400_000, Date.parse(endDate) - Date.parse(minDateRaw));
+const leftPadMs = Math.max(75 * 86400_000, Math.round(rawSpanMs * 0.18));
+const startDt = new Date(Date.parse(minDateRaw) - leftPadMs);
+const startIso = `${startDt.getUTCFullYear()}-${String(startDt.getUTCMonth() + 1).padStart(2, "0")}-01`;
+const endDt = new Date(Date.parse(endDate) + 20 * 86400_000);
+const endIso = `${endDt.getUTCFullYear()}-${String(endDt.getUTCMonth() + 1).padStart(2, "0")}-28`;
+
+// Generate 5–6 clean evenly spaced date ticks.
+const spanMs = Math.max(1, Date.parse(endIso) - Date.parse(startIso));
+const tickCount = 6;
+const ticks: Array<{ iso: string; label: string; x: number }> = [];
+const W = 934;
+const left = 152;
+const right = 24;
+const top = 12;
+const rowH = 27;
+const plotW = W - left - right;
+const H = top + Math.max(1, visible.length) * rowH + 30;
+
+const xOf = (iso: string) => left + dateFraction(iso, startIso, endIso) * plotW;
+
+for (let i = 0; i < tickCount; i++) {
+  const t = new Date(Date.parse(startIso) + (spanMs * i) / (tickCount - 1));
+  const iso = t.toISOString().slice(0, 10);
+  const label = iso.slice(0, 7);
+  if (!ticks.some((tk) => tk.label === label)) {
+    ticks.push({ iso, label, x: xOf(iso) });
+  }
+}
+
+const endX = xOf(endDate);
+---
+
+<figure>
+  <figcaption class="cap">
+    <span>
+      <b>{figureLabel}</b>
+      {capability.name}（{capability.name_zh}）在追踪产品中的首次公告时间
+    </span>
+    {moreHref && (
+      <a class="cap-more" href={moreHref}>
+        查看全部 {rows.length} 个产品 →
+      </a>
+    )}
+  </figcaption>
+  {visible.length === 0 ? (
+    <p class="source-line">当前归档中暂无该能力的首次公告记录。</p>
+  ) : (
+    <div class="chart-wrap">
+      <svg
+        class="chart"
+        viewBox={`0 0 ${W} ${H}`}
+        role="img"
+        aria-label={`${capability.name} 在追踪产品中的首次公告时间分布`}
+      >
+        {ticks.map((tk) => (
+          <g>
+            <line x1={tk.x} x2={tk.x} y1={top} y2={top + visible.length * rowH} stroke="#e6e5df" />
+            <text
+              x={tk.x}
+              y={top + visible.length * rowH + 22}
+              font-size="12"
+              fill="#62626a"
+              text-anchor="middle"
+            >
+              {tk.label}
+            </text>
+          </g>
+        ))}
+
+        {visible.map((row, idx) => {
+          const y = top + idx * rowH + rowH / 2;
+          const isPre = row.record.status === "pre_coverage";
+          const color = row.product.color;
+          const cx = !isPre && row.record.date ? xOf(row.record.date) : left;
+          const labelOnRight = cx - left < 92;
+          return (
+            <g>
+              <a href={href(`/products/${row.product.id}`)}>
+                <text
+                  x="0"
+                  y={y + 4.5}
+                  font-size="13"
+                  fill="#17171b"
+                  font-weight={isPre ? "400" : "500"}
+                >
+                  {row.product.name}
+                </text>
+              </a>
+              <line x1={left} x2={W - right} y1={y} y2={y} stroke="#ebeae4" stroke-width="1" />
+              {isPre ? (
+                <>
+                  <line
+                    x1={left}
+                    x2={endX}
+                    y1={y}
+                    y2={y}
+                    stroke={color}
+                    stroke-width="3.5"
+                    stroke-linecap="round"
+                    stroke-dasharray="1.5 7"
+                  />
+                  <text x={left + 4} y={y - 7} font-size="11.5" fill="#62626a">
+                    归档覆盖前或未见首发
+                  </text>
+                </>
+              ) : (
+                <>
+                  <line
+                    x1={cx}
+                    x2={endX}
+                    y1={y}
+                    y2={y}
+                    stroke={color}
+                    stroke-width="3.5"
+                    stroke-linecap="round"
+                  />
+                  <circle cx={cx} cy={y} r="4.5" fill="#fafaf7" stroke={color} stroke-width="2.2" />
+                  <text
+                    x={labelOnRight ? cx + 8 : cx - 10}
+                    y={labelOnRight ? y - 7 : y + 4}
+                    font-size="11.5"
+                    fill="#4f4f57"
+                    text-anchor={labelOnRight ? "start" : "end"}
+                    style="font-variant-numeric: tabular-nums"
+                  >
+                    {row.record.date}
+                  </text>
+                </>
+              )}
+            </g>
+          );
+        })}
+      </svg>
+    </div>
+  )}
+  <p class="source-line">
+    资料来源：各产品官方 changelog，ChronoLog 整理。日期为官方公告日期，不代表实际上线日期，也不表示产品之间存在因果关系。虚线表示该能力早于归档覆盖起点或首发未收录于追踪来源。
+  </p>
+</figure>

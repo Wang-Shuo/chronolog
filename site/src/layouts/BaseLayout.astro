@@ -1,0 +1,76 @@
+---
+import "../styles/a2.css";
+import { absUrl, href } from "../lib/format";
+
+interface Props {
+  title: string;
+  description?: string;
+  activeNav?: "weekly" | "capabilities" | "products" | "about";
+  runningLeft: string;
+  runningRight: string;
+  canonicalPath?: string;
+  wide?: boolean;
+}
+
+const {
+  title,
+  description = "ChronoLog 追踪 AI 编程工具、Agent 编排层与通用助手的官方更新日志，沉淀为中文周报与能力演进矩阵。",
+  activeNav,
+  runningLeft,
+  runningRight,
+  canonicalPath,
+  wide = false,
+} = Astro.props;
+
+const fullTitle = title === "ChronoLog" ? "ChronoLog — AI 编程工具与助手的能力变化" : `${title} — ChronoLog`;
+const canonical = canonicalPath ? absUrl(canonicalPath) : undefined;
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    {canonical && <link rel="canonical" href={canonical} />}
+    <link rel="alternate" type="application/rss+xml" title="ChronoLog 周报 RSS" href={href("/rss.xml")} />
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="mast-row">
+        <a class="wordmark" href={href("/")}>
+          ChronoLog<span>AI 编程工具与助手的能力变化</span>
+        </a>
+        <nav class="primary" aria-label="主导航">
+          <a href={href("/")} aria-current={activeNav === "weekly" ? "page" : undefined}>周报</a>
+          <a href={href("/capabilities")} aria-current={activeNav === "capabilities" ? "page" : undefined}>能力</a>
+          <a href={href("/products")} aria-current={activeNav === "products" ? "page" : undefined}>产品</a>
+          <a href={href("/about")} aria-current={activeNav === "about" ? "page" : undefined}>方法论</a>
+        </nav>
+      </div>
+      <div class="running-head">
+        <span>{runningLeft}</span>
+        <span>{runningRight}</span>
+      </div>
+    </header>
+
+    <div class={wide ? "page wide" : "page"}>
+      <slot name="rail" />
+      <main class="main">
+        <slot />
+      </main>
+    </div>
+
+    <footer class="colophon">
+      <span>ChronoLog · 事实层仅陈述官方公告与逐字引文；观点仅出现在署名编者按中。</span>
+      <span>
+        <a href={href("/about")}>方法论与覆盖边界</a>
+        {" · "}
+        <a href={href("/weekly")}>往期周报</a>
+        {" · "}
+        <a href={href("/rss.xml")}>RSS</a>
+      </span>
+    </footer>
+  </body>
+</html>

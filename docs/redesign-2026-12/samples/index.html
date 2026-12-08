@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChronoLog 重构 · 视觉样张</title>
+<style>
+  body { margin: 0; background: #f6f6f4; color: #18181a; font: 16px/1.8 "PingFang SC", system-ui, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 24px 80px; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  p.intro { color: #55555c; margin: 0 0 32px; }
+  a.opt { display: grid; grid-template-columns: 56px 1fr; gap: 16px; padding: 20px 0; border-top: 1px solid #ddd; color: inherit; text-decoration: none; }
+  a.opt:last-of-type { border-bottom: 1px solid #ddd; }
+  a.opt:hover h2 { text-decoration: underline; text-underline-offset: 4px; }
+  .k { font: 700 30px/1.1 "DIN Alternate", system-ui; color: #9a9aa0; }
+  h2 { font-size: 19px; margin: 0 0 4px; }
+  .opt p { margin: 0; color: #55555c; font-size: 15px; }
+  .same { margin-top: 32px; font-size: 14px; color: #6a6a70; }
+</style>
+</head>
+<body>
+<main>
+  <h1>视觉样张：三个候选方向</h1>
+  <p class="intro"><a href="a2-journal-lines.html"><b>已选定：A2 期刊 + 线路色</b></a>，以 A 为骨架，产品线路色只用于图表、矩阵和要点中的产品标记。</p>
+  <p class="intro">三份样张使用同一份内容：一期周报（事实要点 + 署名点评）、Hooks 扩散图、能力 × 产品矩阵。三者都是“刊物骨架 + 工具精度 + 数据新闻图表”的组合，区别在于借用哪种出版传统作为骨架。</p>
+  <a class="opt" href="a-journal.html"><span class="k">A</span><div><h2>期刊</h2><p>学术期刊的版式：宋体标题、右侧边注承载原文引注、三线表、“图 1”式图注。点评用楷体排成“编者按”，跟事实层在字体上就分开。安静、可信、书卷气。</p></div></a>
+  <a class="opt" href="b-brief.html"><span class="k">B</span><div><h2>研报</h2><p>券商研究简报的结构：深蓝页眉、左栏“核心观点”、右栏编号要点、每张图表下方标“资料来源”。只有“重大”和“最早公告”用红色。理性、专业，最适合分析师读者。</p></div></a>
+  <a class="opt" href="c-timetable.html"><span class="k">C</span><div><h2>时刻表</h2><p>铁路时刻表和地铁线路图：每个产品有一种线路色，DIN 数字，要点排成时刻表，扩散图画成运行图，点评放进深色面板。辨识度最高，色彩最多。</p></div></a>
+  <p class="same">样张说明：变化条目和英文引文摘自 ChronoLog 现有归档，是逐字摘录；矩阵和图表里的日期来自关键词匹配，没有经过人工核实；点评和概况数字仅为示意。字体使用 macOS 系统字体（宋体、楷体、苹方、DIN），正式实现时会再确定 Web 字体方案。</p>
+</main>
+</body>
+</html>

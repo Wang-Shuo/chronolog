@@ -1,0 +1,13 @@
+# 人工更正记录，按 change_id 索引（LLM 重跑不会覆盖此文件）
+#
+# 结构示例：
+# overrides:
+#   <change_id>:
+#     capabilities: [hooks]
+#     level: notable
+#     title: "..."
+#     reviewed_by: author
+#     reviewed_at: YYYY-MM-DD
+#     reason: "..."
+
+overrides: {}

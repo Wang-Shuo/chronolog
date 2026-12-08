@@ -1,0 +1,387 @@
+# ChronoLog 产品目录（v2）
+#
+# 唯一的产品元数据来源：形态、厂商、线路色、覆盖说明，以及采集配置（source）。
+# 规则：一份独立的官方 changelog 对应一个产品条目（决策 15a）。
+# form：cli | ide | desktop | cloud | orchestrator | assistant
+# group：coding | orchestrator | assistant
+# color：产品线路色，只用于图表、矩阵和产品标记，全目录唯一。
+# coverage.scope：本条目追踪的是哪一份官方来源；coverage.known_gaps：不覆盖什么。
+# source 下的字段原样传给采集器（feed_type 决定解析器）。
+
+products:
+  # ── 编程 Agent ──────────────────────────────────────────────
+  - id: claude-code
+    name: Claude Code
+    vendor: Anthropic
+    form: cli
+    group: coding
+    color: "#d9622b"
+    related: [claude]
+    homepage: https://code.claude.com
+    source:
+      feed_type: github_releases
+      repo: anthropics/claude-code
+    coverage:
+      start: "2025-12-19"
+      scope: anthropics/claude-code 仓库的 GitHub Releases。
+      known_gaps: 只覆盖该仓库当前仍可访问的版本发布；更早仅在 CHANGELOG 中记录的版本不在范围内，因此早期能力可能显示为“覆盖前”。Claude 应用有独立的历史。
+
+  - id: codex-cli
+    name: Codex CLI
+    vendor: OpenAI
+    form: cli
+    group: coding
+    color: "#1f7a54"
+    aliases: [Codex]
+    related: [chatgpt]
+    homepage: https://developers.openai.com/codex
+    source:
+      feed_type: github_releases
+      repo: openai/codex
+      github_page_size: 20
+      include_prereleases: false
+      tag_pattern: '^(?:rust-)?v\d+\.\d+\.\d+$'
+    coverage:
+      start: "2025-06-30"
+      scope: openai/codex 仓库的稳定版 GitHub Releases。
+      known_gaps: 不含 alpha 版本和仅 SDK 的发布；Codex App 与 Codex Cloud 的公告不在这份来源中。
+
+  - id: cursor
+    name: Cursor
+    vendor: Anysphere
+    form: ide
+    group: coding
+    color: "#2d2d2d"
+    homepage: https://cursor.com
+    source:
+      feed_type: cursor_changelog
+      url: https://cursor.com/changelog
+    coverage:
+      start: "2023-03-14"
+      scope: Cursor 官方 changelog 页面上的全部条目。
+      known_gaps: 只覆盖官方 changelog 当前列出的条目；博客独立发布但未进 changelog 的公告不在范围内。
+
+  - id: gemini-cli
+    name: Gemini CLI
+    vendor: Google
+    form: cli
+    group: coding
+    color: "#2f6fdb"
+    related: [gemini]
+    homepage: https://geminicli.com
+    source:
+      feed_type: github_releases
+      repo: google-gemini/gemini-cli
+      include_prereleases: false
+      tag_pattern: '^v\d+\.\d+\.\d+$'
+    coverage:
+      start: "2025-06-28"
+      scope: google-gemini/gemini-cli 仓库的稳定版 GitHub Releases。
+      known_gaps: 不含 nightly 和 preview 版本；这不是 Gemini 应用或 Gemini API 的更新记录。
+
+  - id: github-copilot-cli
+    name: GitHub Copilot CLI
+    vendor: GitHub
+    form: cli
+    group: coding
+    color: "#7a4bd1"
+    aliases: [Copilot CLI]
+    homepage: https://github.com/github/copilot-cli
+    source:
+      feed_type: github_releases
+      repo: github/copilot-cli
+      include_prereleases: false
+      tag_pattern: '^v\d+\.\d+\.\d+$'
+    coverage:
+      start: "2025-09-26"
+      scope: github/copilot-cli 仓库的稳定版 GitHub Releases。
+      known_gaps: 不含预发布版本；Copilot 在 IDE、网页和 coding agent 等其他形态的更新有各自的历史。
+
+  - id: windsurf
+    name: Windsurf
+    vendor: Cognition
+    form: ide
+    group: coding
+    color: "#0f8f9b"
+    aliases: [Devin Desktop]
+    related: [devin]
+    homepage: https://docs.devin.ai/desktop
+    source:
+      feed_type: windsurf_changelog
+      url: https://docs.devin.ai/desktop/changelog
+      markdown_url: https://docs.devin.ai/desktop/changelog.md
+    coverage:
+      start: "2025-04-02"
+      scope: Windsurf（现名 Devin Desktop）稳定版桌面 changelog，从页面上最早的条目开始。
+      known_gaps: 不含 Next 预览版和 Windsurf 插件；Devin 云端产品见 Devin 条目。
+
+  - id: devin
+    name: Devin
+    vendor: Cognition
+    form: cloud
+    group: coding
+    color: "#55657a"
+    related: [windsurf]
+    homepage: https://devin.ai
+    source:
+      feed_type: devin_changelog
+      url: https://docs.devin.ai/release-notes/overview
+      markdown_url: https://docs.devin.ai/release-notes/overview.md
+    coverage:
+      start: "2024-05-13"
+      scope: Devin 平台的官方年度 release notes（由最近更新概览页链接的全部年度归档）。
+      known_gaps: 单独版本化的 Desktop 与 CLI changelog 不在此条目；Desktop 见 Windsurf 条目。
+
+  - id: cline
+    name: Cline
+    vendor: Cline
+    form: ide
+    group: coding
+    color: "#c2185b"
+    homepage: https://cline.bot
+    source:
+      feed_type: github_releases
+      repo: cline/cline
+      include_prereleases: false
+      tag_pattern: '^v\d+\.\d+\.\d+$'
+    coverage:
+      start: "2024-07-28"
+      scope: cline/cline 仓库的稳定版应用 GitHub Releases。
+      known_gaps: 不含单独打标签的 SDK、CLI 包和预览版本。
+
+  - id: opencode
+    name: OpenCode
+    vendor: Anomaly
+    form: cli
+    group: coding
+    color: "#8a5a3c"
+    homepage: https://opencode.ai
+    source:
+      feed_type: opencode_changelog
+      url: https://opencode.ai/changelog
+    coverage:
+      start: "2025-12-19"
+      scope: OpenCode 官方分页 changelog 当前列出的全部版本，含 CLI 与桌面应用。
+      known_gaps: 未列入官方 changelog 的 GitHub 标签不在范围内。
+
+  - id: openhands
+    name: OpenHands
+    vendor: All Hands AI
+    form: cloud
+    group: coding
+    color: "#d6453d"
+    homepage: https://openhands.dev
+    source:
+      feed_type: github_releases
+      repo: OpenHands/OpenHands
+      include_prereleases: false
+      tag_pattern: '^v?\d+\.\d+\.\d+$'
+    coverage:
+      start: "2024-06-04"
+      scope: OpenHands/OpenHands 仓库的稳定版应用 GitHub Releases。
+      known_gaps: 不含 SDK 发布、预览版和临时上传；来源覆盖不代表产品的上线日期。
+
+  - id: kimi-code
+    name: Kimi Code
+    vendor: Moonshot AI
+    form: cli
+    group: coding
+    color: "#6b7f2a"
+    homepage: https://github.com/MoonshotAI/kimi-code
+    source:
+      feed_type: kimi_code_changelog
+      url: https://github.com/MoonshotAI/kimi-code/blob/main/docs/en/release-notes/changelog.md
+      markdown_url: https://raw.githubusercontent.com/MoonshotAI/kimi-code/main/docs/en/release-notes/changelog.md
+    coverage:
+      start: "2026-05-26"
+      scope: Kimi Code 官方英文 changelog 中带日期的稳定版本，含 CLI 与 Web UI。
+      known_gaps: 不含 Unreleased 段落；Kimi 消费级应用和模型 API 有各自的历史。
+
+  - id: qoder
+    name: Qoder
+    vendor: Alibaba
+    form: desktop
+    group: coding
+    color: "#3fae5a"
+    related: [qoder-cn]
+    homepage: https://qoder.com
+    source:
+      feed_type: qoder_changelog
+      url: https://changelog.qoder.com/app
+      markdown_url: https://changelog.qoder.com/app.md
+    coverage:
+      start: "2026-08-27"
+      scope: Qoder 统一应用（国际版）的官方 changelog。
+      known_gaps: Qoder IDE、CLI、插件、Cloud Agents 各有独立 changelog，不在此条目。Qoder CN 应用的中文 changelog 与本条目版本一致，不重复追踪。
+
+  - id: qoder-cn
+    name: 通义灵码 / Qoder CN
+    vendor: Alibaba
+    form: ide
+    group: coding
+    color: "#93b83b"
+    aliases: [通义灵码, Lingma, Qoder CN]
+    related: [qoder]
+    homepage: https://qoder.cn
+    source:
+      feed_type: qoder_changelog
+      url: https://changelog.qoder.cn/plugin
+      markdown_url: https://changelog.qoder.cn/plugin.md
+      version_pattern: 'JetBrains (\S+)'
+    coverage:
+      start: "2023-10-25"
+      scope: Qoder CN 插件的官方中文 changelog（JetBrains 插件，前身为通义灵码，2026-05-20 起更名为 Qoder CN）。
+      known_gaps: 只覆盖该页面列出的 JetBrains 插件版本；VS Code 插件、Qoder CN IDE、CLI 和 QoderWork CN 有各自的记录，不在此条目。
+
+  - id: codebuddy-code
+    name: CodeBuddy Code
+    vendor: Tencent
+    form: cli
+    group: coding
+    color: "#1a9fd6"
+    aliases: [CodeBuddy, 腾讯云代码助手]
+    homepage: https://www.codebuddy.cn
+    source:
+      feed_type: codebuddy_changelog
+      url: https://www.codebuddy.cn/docs/cli/release-notes/README
+      npm_package: '@tencent-ai/codebuddy-code'
+      sitemap_url: https://www.codebuddy.cn/docs/sitemap-codebuddy-cli.xml
+    coverage:
+      start: "2024-12-24"
+      scope: CodeBuddy Code（CLI）随官方 npm 包发布的 CHANGELOG.md；每个版本链接到官方文档的版本说明页。
+      known_gaps: CodeBuddy IDE 和 VS Code/JetBrains 插件有独立的更新记录，不在此条目。文档站缺少某版本页面时，链接回退到该版本的 npm 发布页。
+
+  - id: google-antigravity
+    name: Google Antigravity
+    vendor: Google
+    form: desktop
+    group: coding
+    color: "#c99200"
+    aliases: [Antigravity]
+    homepage: https://antigravity.google
+    source:
+      feed_type: antigravity_changelog
+      url: https://antigravity.google/docs/changelog
+      surfaces: [hub, ide]
+    coverage:
+      start: "2025-11-18"
+      scope: Antigravity 官方 changelog 中 App（hub）与原 IDE 的带日期版本。
+      known_gaps: 单独版本化的 CLI、SDK、编辑器扩展和不带日期的模型发布卡片不在范围内。
+
+  # ── Agent 编排层 ────────────────────────────────────────────
+  - id: t3-code
+    name: T3 Code
+    vendor: Ping.gg
+    form: orchestrator
+    group: orchestrator
+    color: "#e0508c"
+    homepage: https://github.com/pingdotgg/t3code
+    source:
+      feed_type: github_releases
+      repo: pingdotgg/t3code
+      include_prereleases: false
+      tag_pattern: '^v\d+\.\d+\.\d+$'
+    coverage:
+      start: "2026-03-07"
+      scope: pingdotgg/t3code 仓库的稳定版 GitHub Releases。
+      known_gaps: 不含 nightly 版本和移动端 beta 构建；稳定版说明通常汇总了多个 nightly 的改动。
+
+  - id: cindy
+    name: Cindy
+    vendor: makecindy
+    form: orchestrator
+    group: orchestrator
+    color: "#b06ad0"
+    homepage: https://github.com/makecindy/cindy
+    source:
+      feed_type: github_releases
+      repo: makecindy/cindy
+      include_prereleases: false
+      tag_pattern: '^v\d+\.\d+\.\d+$'
+    coverage:
+      start: "2026-07-25"
+      scope: makecindy/cindy 仓库的稳定版 GitHub Releases。
+      known_gaps: 不含 beta 预发布版本。
+
+  - id: orca
+    name: Orca
+    vendor: Stably AI
+    form: orchestrator
+    group: orchestrator
+    color: "#0c6e8c"
+    homepage: https://github.com/stablyai/orca
+    source:
+      feed_type: github_releases
+      repo: stablyai/orca
+      include_prereleases: false
+      tag_pattern: '^v\d+\.\d+\.\d+$'
+    coverage:
+      start: "2026-03-29"
+      scope: stablyai/orca 仓库桌面应用的稳定版 GitHub Releases。
+      known_gaps: 不含移动端（android-v*）等预发布构建。
+
+  # ── 通用助手 ────────────────────────────────────────────────
+  - id: chatgpt
+    name: ChatGPT
+    vendor: OpenAI
+    form: assistant
+    group: assistant
+    color: "#1d3c78"
+    related: [codex-cli]
+    homepage: https://chatgpt.com
+    source:
+      feed_type: chatgpt_changelog
+      url: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+    coverage:
+      start: "2022-12-15"
+      scope: OpenAI 帮助中心的 ChatGPT release notes。
+      known_gaps: 帮助中心有时返回 403，需要导入浏览器保存的官方页面快照；只含 Codex 的条目归 Codex 相关来源，不计入 ChatGPT。
+
+  - id: claude
+    name: Claude
+    vendor: Anthropic
+    form: assistant
+    group: assistant
+    color: "#a8553a"
+    related: [claude-code]
+    homepage: https://claude.ai
+    source:
+      feed_type: claude_com_changelog
+      url: https://claude.com/changelog
+      product_tag: Claude
+    coverage:
+      start: "2025-08-01"
+      scope: claude.com/changelog 上 Product 标签包含“Claude”的条目（官方 release notes 已从 support.claude.com 迁至此处）；更早的条目来自 v1 归档的 support.claude.com 版本。
+      known_gaps: 新页面最早只到其分页的末尾；与 v1 归档重叠的时段以新页面为准，不重复计入。Claude Code、Claude Platform 等其他产品标签的条目不在此条目。
+
+  - id: gemini
+    name: Gemini
+    vendor: Google
+    form: assistant
+    group: assistant
+    color: "#5c6bc0"
+    related: [gemini-cli]
+    homepage: https://gemini.google.com
+    source:
+      feed_type: gemini_changelog
+      url: https://gemini.google/us/release-notes/?hl=en
+    coverage:
+      start: "2023-04-10"
+      scope: 美国英文版 Gemini Apps release notes，含历史 Bard 条目。
+      known_gaps: 各地区的可用时间可能不同；Gemini CLI 和开发者 API 有各自的历史。
+
+  - id: microsoft-365-copilot
+    name: Microsoft 365 Copilot
+    vendor: Microsoft
+    form: assistant
+    group: assistant
+    color: "#0067b8"
+    aliases: [M365 Copilot]
+    homepage: https://learn.microsoft.com/en-us/microsoft-365/copilot/
+    source:
+      feed_type: m365_copilot_changelog
+      url: https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes
+    coverage:
+      start: "2026-01-13"
+      scope: Microsoft Learn 上 Microsoft 365 Copilot release notes 的“全部功能”标签页，目前覆盖 2026 年。
+      known_gaps: 日期是发布批次日期，实际可用会逐步推送；不含消费级 Copilot 应用。

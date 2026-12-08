@@ -1,0 +1,47 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { loadSiteData } from "../../lib/data";
+import { formatRange, href } from "../../lib/format";
+
+const data = loadSiteData();
+---
+
+<BaseLayout
+  title="周报归档"
+  description="ChronoLog 每周一期的 AI 编程工具与助手能力周报归档。"
+  activeNav="weekly"
+  runningLeft="周报归档"
+  runningRight={`共 ${data.weeklyIssues.length} 期`}
+  canonicalPath="/weekly"
+  wide
+>
+  <div class="opening full">
+    <h1>周报归档</h1>
+    <p class="lede">
+      每周一出版一期，覆盖上周一至周日全部 22 个追踪产品的官方公告，精选 5–10 条核心变化配原文引注与署名编者按。
+    </p>
+  </div>
+
+  <section aria-label="期次列表">
+    <ul class="release-list">
+      {data.weeklyIssues.map((issue) => (
+        <li>
+          <span class="r-date">{issue.published}</span>
+          <div>
+            <a href={href(`/weekly/${issue.week}`)} style="font-weight:600;color:var(--ink)">
+              第 {issue.issue_number} 期：{issue.headline}
+            </a>
+            <div class="meta" style="margin-top:4px">
+              <span>{issue.week}</span>
+              <span>{formatRange(issue.range[0], issue.range[1])}</span>
+              <span>{issue.items.length} 条要点</span>
+            </div>
+          </div>
+          <span class="r-count">
+            <a href={href(`/weekly/${issue.week}`)}>阅读全文 →</a>
+          </span>
+        </li>
+      ))}
+    </ul>
+  </section>
+</BaseLayout>

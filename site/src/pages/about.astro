@@ -1,0 +1,114 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { loadSiteData } from "../lib/data";
+import { FORM_LABELS, href } from "../lib/format";
+
+const data = loadSiteData();
+const confirmedCount = [...data.matrixFirstsByKey.values()].filter((f) => f.status === "confirmed").length;
+const preCount = [...data.matrixFirstsByKey.values()].filter((f) => f.status === "pre_coverage").length;
+---
+
+<BaseLayout
+  title="方法论与覆盖边界"
+  description="ChronoLog 的数据口径、事实与观点分离原则、LLM 处理流程、硬约束校验以及 22 个产品的归档覆盖边界。"
+  activeNav="about"
+  runningLeft="方法论与覆盖边界"
+  runningRight={`22 产品 · ${data.capabilities.length} 能力 · ${data.releases.length.toLocaleString("en-US")} 发布`}
+  canonicalPath="/about"
+  wide
+>
+  <div class="opening full">
+    <h1>方法论与覆盖边界</h1>
+    <p class="lede">
+      ChronoLog 追踪 AI 编程工具、Agent 编排层与通用 AI 助手的官方更新日志，以“时间（周报）+ 能力（矩阵）”为主轴沉淀可追溯的事实档案。
+    </p>
+  </div>
+
+  <div class="prose">
+    <h2>一、事实层与观点层严格分离</h2>
+    <ul>
+      <li>
+        <strong>事实层（档案、能力页、矩阵、周报要点）</strong>：只陈述官方公告中明确记载的内容。每条变化必须附带官方原文的逐字子串引文与原始链接，不整段转载 changelog，不做因果、跟随或质量判断。
+      </li>
+      <li>
+        <strong>日期口径</strong>：站点上所有日期均为<strong>官方公告日期</strong>（直接取自原始数据源），不代表产品实际上线日期，也不表示产品之间存在因果关系。
+      </li>
+      <li>
+        <strong>观点层（编者按）</strong>：个人分析与判断只出现在周报的楷体“编者按”栏目中，明确署名并标注“个人观点，不属于事实记录”，且观点绝不回流到结构化能力数据中。
+      </li>
+    </ul>
+
+    <h2>二、能力矩阵的四态口径</h2>
+    <ul>
+      <li>
+        <strong>首次公告月份（如 <code>2025-09</code>）</strong>：已由人工审校确认的覆盖期内首次推出记录，点击直达对应发布页的逐字原文锚点；同行最早公告以对应产品线路色标出。
+      </li>
+      <li>
+        <strong>覆盖前</strong>：产品确实具备该能力，但早于 ChronoLog 对该产品的归档起点，或首发未收录于被追踪的官方 changelog（例如仅在博客或 alpha 中宣布）。我们绝不猜测或编造上限日期。
+      </li>
+      <li>
+        <strong>—</strong>：该能力适用于此产品形态，但在当前覆盖范围内的官方公告中暂未见记录。
+      </li>
+      <li>
+        <strong>空白</strong>：该能力不适用于此产品形态（例如通用助手不适用 Worktree 隔离，CLI 不适用下一处编辑预测）。“不适用”与“暂无”在视觉上严格区分。
+      </li>
+    </ul>
+
+    <h2>三、LLM 处理流水线与硬约束守卫</h2>
+    <p>
+      ChronoLog 采用结构化数据（git 仓库内的 YAML/JSONL）+ 两档 OpenAI 模型的流水线，并由确定性代码守卫与分级人工闸门把关：
+    </p>
+    <ul>
+      <li>
+        <strong>Stage 1（拆分与归类）</strong>：使用 <code>gpt-6-luna</code>（<code>reasoning_effort=medium</code>，<code>stage1-v2</code>）将官方发布拆分为独立变化、撰写中文完整标题并归入 60 条已审定能力。在 50 条分层金标准评测中，发布级能力精确率 98.9%、条目级精确率 99.0%、核心能力召回率 97.7%、16 项语义陷阱 100% 通过。全量 3,919 条历史发布产出 {data.changes.length.toLocaleString("en-US")} 条变化（原始逐字率 99.63%，0 报错）。
+      </li>
+      <li>
+        <strong>代码强制硬约束</strong>：模型不允许输出日期（日期由程序强制复制自 <code>release.date</code>）；每条引文必须满足 <code>release.body[quote_span] === quote</code> 逐字相等，否则直接丢弃；截断省略号标题与裸 URL 标题一律拦截；越形态或未登记能力自动过滤。
+      </li>
+      <li>
+        <strong>Stage 2（首次出现裁定与人工冷启动审校）</strong>：使用 <code>gpt-6.2-sol</code> 对最早证据做 <code>first / pre_coverage / reject</code> 裁定，并经人工核验定稿 {confirmedCount} 格已确认日期与 {preCount} 格覆盖前记录。矩阵不展示未经审核的 <code>candidate</code> 日期。
+      </li>
+      <li>
+        <strong>人工更正优先</strong>：所有人工修订保存在 <code>data/overrides.yaml</code> 与 <code>data/firsts.yaml</code>，LLM 重跑绝不覆盖人工结论。每条发布页底部公开记录所用模型、Prompt 版本与输入哈希。
+      </li>
+    </ul>
+
+    <h2>四、22 个追踪产品的覆盖起点与已知缺口</h2>
+    <p>
+      以下表格如实列出全部 22 个产品的官方来源边界与已知缺口（v1 归档的其余 28 个范围外产品冻结在 git tag <code>v1-quartz-final</code>，不再更新）。
+    </p>
+  </div>
+
+  <section style="margin-top:20px" aria-label="产品覆盖边界表">
+    <div class="table-wrap">
+      <table class="three">
+        <thead>
+          <tr>
+            <th>产品</th>
+            <th>形态</th>
+            <th>覆盖起点</th>
+            <th style="text-align:left">追踪范围与已知缺口</th>
+          </tr>
+        </thead>
+        <tbody>
+          {data.products.map((p) => (
+            <tr>
+              <td style="text-align:left;white-space:nowrap">
+                <b class="prod-bar" style={`background:${p.color}`}></b>
+                <a href={href(`/products/${p.id}`)} style="color:var(--ink);font-weight:600">
+                  {p.name}
+                </a>
+              </td>
+              <td style="white-space:nowrap;color:var(--ink-3)">{FORM_LABELS[p.form]}</td>
+              <td style="white-space:nowrap">{p.coverage.start}</td>
+              <td style="text-align:left;font-size:13px;color:var(--ink-2)">
+                <div>{p.coverage.scope}</div>
+                <div style="color:var(--ink-3);margin-top:2px">缺口：{p.coverage.known_gaps}</div>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+</BaseLayout>

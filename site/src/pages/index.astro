@@ -1,0 +1,174 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ChangeItem from "../components/ChangeItem.astro";
+import DiffusionChart from "../components/DiffusionChart.astro";
+import MatrixTable from "../components/MatrixTable.astro";
+import { firstKey, loadSiteData } from "../lib/data";
+import { formatRange, href, renderInlineCode } from "../lib/format";
+
+const data = loadSiteData();
+const issue = data.weeklyIssues[0];
+
+const featuredCap =
+  (issue?.featured_capability ? data.capabilitiesById.get(issue.featured_capability) : undefined) ??
+  data.capabilitiesById.get("hooks") ??
+  data.coreCapabilities[0];
+
+const diffusionRows = data.products
+  .filter((p) => featuredCap.forms.includes(p.form))
+  .map((p) => {
+    const rec = data.matrixFirstsByKey.get(firstKey(featuredCap.id, p.id));
+    return rec ? { product: p, record: rec } : null;
+  })
+  .filter((x): x is NonNullable<typeof x> => x !== null);
+
+// Compact homepage Table 1 preview (keeps homepage <= 3 screens at 1440px).
+const previewCapIds = ["plan-mode", "subagents", "hooks", "skills", "worktree-isolation"];
+const previewCaps = previewCapIds
+  .map((id) => data.capabilitiesById.get(id))
+  .filter((c): c is NonNullable<typeof c> => c !== undefined);
+
+const previewProdIds = [
+  "claude-code",
+  "codex-cli",
+  "cursor",
+  "gemini-cli",
+  "github-copilot-cli",
+  "windsurf",
+  "cline",
+  "opencode",
+];
+const previewProds = previewProdIds
+  .map((id) => data.productsById.get(id))
+  .filter((p): p is NonNullable<typeof p> => p !== undefined);
+
+const runningLeft = issue
+  ? `第 ${issue.issue_number} 期　${formatRange(issue.range[0], issue.range[1])}`
+  : `覆盖 ${data.products.length} 个产品 · ${data.capabilities.length} 项能力`;
+const runningRight = issue ? `${issue.published} 出版` : `最新归档 ${data.latestReleaseDate}`;
+---
+
+<BaseLayout
+  title="ChronoLog"
+  activeNav="weekly"
+  runningLeft={runningLeft}
+  runningRight={runningRight}
+  canonicalPath="/"
+>
+  <aside slot="rail" class="rail" aria-label="本期目录">
+    <div class="rail-inner">
+      <h2>本期</h2>
+      <ol>
+        <li><a href="#items">本周要点</a></li>
+        <li><a href="#editorial">编者按</a></li>
+        <li><a href="#fig1">图 1　{featuredCap.name} 扩散</a></li>
+        <li><a href="#tab1">表 1　能力对照</a></li>
+      </ol>
+
+      <h2>往期</h2>
+      <ol class="back">
+        {data.weeklyIssues.slice(0, 6).map((w) => (
+          <li>
+            <a href={href(`/weekly/${w.week}`)}>
+              第 {w.issue_number} 期（{w.week}）
+            </a>
+          </li>
+        ))}
+        <li><a href={href("/weekly")}>全部周报 →</a></li>
+      </ol>
+
+      <div class="subscribe">
+        <h2>订阅与研究</h2>
+        <p>每周一出版一期，事实与观点严格分离。</p>
+        <div class="subscribe-links">
+          <a href={href("/rss.xml")}>RSS 订阅源</a>
+          <a href={href("/capabilities")}>完整 60×22 能力矩阵</a>
+          <a href={href("/products")}>全部 22 个产品档案</a>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  {issue && (
+    <>
+      <div class="opening">
+        <h1>{issue.headline}</h1>
+        <p class="lede">{issue.lede}</p>
+        <p class="scope">
+          事实部分仅陈述官方公告，日期均为公告日期。每条要点的原文见右侧引注，点击可直达官方发布与归档锚点。
+        </p>
+      </div>
+
+      <section id="items" aria-labelledby="items-h">
+        <h2 class="sec" id="items-h">本周要点</h2>
+        <p class="sec-sub">
+          选自 {formatRange(issue.range[0], issue.range[1])}，共 {issue.items.length} 条（同产品至多 2 条）
+        </p>
+        <div>
+          {issue.items.map((item, i) => (
+            <ChangeItem
+              change={item.change}
+              product={item.product}
+              release={item.release}
+              capabilitiesById={data.capabilitiesById}
+              index={i + 1}
+              note={item.note}
+              maxQuoteLen={115}
+            />
+          ))}
+        </div>
+      </section>
+
+      <section id="editorial">
+        <aside class="editorial" aria-labelledby="ed-h">
+          <header>
+            <h2 id="ed-h">编者按</h2>
+            <span class="disclaim">个人观点，不属于事实记录</span>
+          </header>
+          <h3>{issue.editorial_title}</h3>
+          {issue.editorial_paragraphs.map((p) => (
+            <p set:html={renderInlineCode(p)} />
+          ))}
+          <p class="sign">—— {issue.editorial_author}</p>
+        </aside>
+      </section>
+
+      <section id="fig1">
+        <DiffusionChart
+          capability={featuredCap}
+          rows={diffusionRows}
+          figureLabel="图 1"
+          endDate={data.latestReleaseDate}
+          maxRows={6}
+          moreHref={href(`/capabilities/${featuredCap.id}`)}
+        />
+      </section>
+
+      <section id="tab1">
+        <figure>
+          <figcaption class="cap">
+            <span>
+              <b>表 1</b>能力 × 产品：首次公告月份（精选预览）
+            </span>
+            <a class="cap-more" href={href("/capabilities")}>
+              查看完整 {data.capabilities.length}×{data.products.length} 矩阵 →
+            </a>
+          </figcaption>
+          <MatrixTable
+            capabilities={previewCaps}
+            products={previewProds}
+            firstsByKey={data.matrixFirstsByKey}
+            changesById={data.changesById}
+          />
+          <div class="legend">
+            <span>
+              <span class="c-first" style="background:#2d2d2d;color:#ffffff">2025-09</span>　本行最早，填入该产品线路色
+            </span>
+            <span><span class="c-pre">覆盖前</span>　早于归档起点或未见首发</span>
+            <span><span class="c-none">—</span>　适用形态，暂未见官方公告</span>
+          </div>
+        </figure>
+      </section>
+    </>
+  )}
+</BaseLayout>

@@ -1,0 +1,18 @@
+---
+import RedirectPage from "../../components/RedirectPage.astro";
+import { V1_THEME_REDIRECTS } from "../../lib/v1-redirects";
+
+export function getStaticPaths() {
+  return V1_THEME_REDIRECTS.map((entry) => ({
+    params: { slug: entry.slug },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+---
+<RedirectPage
+  target={entry.target}
+  legacyPath={`/Themes/${entry.slug}`}
+  label={`旧主题 ${entry.label}`}
+/>

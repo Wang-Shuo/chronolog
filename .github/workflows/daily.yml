@@ -1,0 +1,114 @@
+name: Daily Collect & Process
+
+on:
+  workflow_dispatch:
+    inputs:
+      products:
+        description: Comma-separated product ids (empty for all)
+        type: string
+        required: false
+        default: ""
+      full:
+        description: Traverse full available endpoints
+        type: boolean
+        required: false
+        default: false
+      skip_llm:
+        description: Collect raw releases only (skip Stage 1 & Stage 2)
+        type: boolean
+        required: false
+        default: false
+  schedule:
+    # Daily at 01:30 Asia/Shanghai (17:30 UTC).
+    - cron: "30 17 * * *"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: daily-pipeline
+  cancel-in-progress: false
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: python -m pip install -e '.[dev]'
+
+      - name: Collect official releases
+        env:
+          CHRONOLOG_GITHUB_READ_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          args=()
+          if [ -n "${{ inputs.products }}" ]; then
+            args+=(--products "${{ inputs.products }}")
+          fi
+          if [ "${{ inputs.full }}" = "true" ]; then
+            args+=(--full)
+          fi
+          python -m pipeline.collect "${args[@]}" || true
+
+      - name: Stage 1 extraction & Stage 2 first-appearance candidates
+        if: ${{ inputs.skip_llm != true && secrets.OPENAI_API_KEY != '' }}
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
+          CHRONOLOG_MODEL_FAST: ${{ vars.CHRONOLOG_MODEL_FAST || 'gpt-6-luna' }}
+          CHRONOLOG_REASONING_EFFORT: ${{ vars.CHRONOLOG_REASONING_EFFORT || 'medium' }}
+          CHRONOLOG_MODEL_STRONG: ${{ vars.CHRONOLOG_MODEL_STRONG || 'gpt-6.2-sol' }}
+          CHRONOLOG_STRONG_REASONING_EFFORT: ${{ vars.CHRONOLOG_STRONG_REASONING_EFFORT || 'low' }}
+        run: |
+          args=(--workers 8)
+          if [ -n "${{ inputs.products }}" ]; then
+            args+=(--products "${{ inputs.products }}")
+          fi
+          python -m pipeline.process "${args[@]}"
+          python -m pipeline.firsts "${args[@]}" --audit-md /tmp/firsts-audit.md
+
+      - name: Validate data layer
+        run: python -m pipeline.validate
+
+      - name: Open or update daily data PR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if git diff --quiet -- data/releases/ data/changes/ data/firsts.yaml; then
+            echo "No data changes."
+            exit 0
+          fi
+          day=$(TZ=Asia/Shanghai date +%Y-%m-%d)
+          branch="data/${day}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$branch"
+          git add data/releases/ data/changes/ data/firsts.yaml
+          git commit -m "data: daily collect & process (${day})"
+          git push --force-with-lease origin "$branch"
+
+          {
+            echo "## 每日数据更新（${day}）"
+            echo ""
+            echo "- 自动采集官方发布，运行 Stage ① 变化抽取与 Stage ② 首次出现候选裁定。"
+            echo "- 人工仅需审阅下方待确认的首次出现候选（预计 0–5 分钟），确认后直接合并即可。"
+            echo ""
+            if [ -f /tmp/firsts-audit.md ]; then
+              cat /tmp/firsts-audit.md
+            fi
+          } > /tmp/daily-pr-body.md
+
+          base="${{ github.ref_name }}"
+          existing_pr=$(gh pr list --head "$branch" --base "$base" --json number --jq '.[0].number // empty')
+          if [ -n "$existing_pr" ]; then
+            gh pr edit "$existing_pr" --body-file /tmp/daily-pr-body.md
+          else
+            gh pr create --base "$base" --head "$branch" \
+              --title "data: daily updates ${day}" \
+              --body-file /tmp/daily-pr-body.md
+          fi

@@ -1,0 +1,117 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import ChangeItem from "../../components/ChangeItem.astro";
+import DiffusionChart from "../../components/DiffusionChart.astro";
+import { firstKey, loadSiteData } from "../../lib/data";
+import type { WeeklyIssue } from "../../lib/data";
+import { formatRange, href, renderInlineCode } from "../../lib/format";
+
+export function getStaticPaths() {
+  const data = loadSiteData();
+  return data.weeklyIssues.map((issue) => ({
+    params: { week: issue.week },
+    props: { issue },
+  }));
+}
+
+interface Props {
+  issue: WeeklyIssue;
+}
+
+const { issue } = Astro.props;
+const data = loadSiteData();
+const featuredCap = issue.featured_capability
+  ? data.capabilitiesById.get(issue.featured_capability)
+  : undefined;
+
+const diffusionRows = featuredCap
+  ? data.products
+      .filter((p) => featuredCap.forms.includes(p.form))
+      .map((p) => {
+        const rec = data.matrixFirstsByKey.get(firstKey(featuredCap.id, p.id));
+        return rec ? { product: p, record: rec } : null;
+      })
+      .filter((x): x is NonNullable<typeof x> => x !== null)
+  : [];
+---
+
+<BaseLayout
+  title={`第 ${issue.issue_number} 期 · ${issue.headline}`}
+  description={issue.lede}
+  activeNav="weekly"
+  runningLeft={`第 ${issue.issue_number} 期　${formatRange(issue.range[0], issue.range[1])}`}
+  runningRight={`${issue.published} 出版`}
+  canonicalPath={`/weekly/${issue.week}`}
+>
+  <aside slot="rail" class="rail" aria-label="本期目录">
+    <div class="rail-inner">
+      <h2>本期</h2>
+      <ol>
+        <li><a href="#items">本周要点</a></li>
+        <li><a href="#editorial">编者按</a></li>
+        {featuredCap && <li><a href="#fig1">图 1　{featuredCap.name} 扩散</a></li>}
+      </ol>
+      <h2>往期</h2>
+      <ol class="back">
+        {data.weeklyIssues.map((w) => (
+          <li>
+            <a href={href(`/weekly/${w.week}`)} aria-current={w.week === issue.week ? "page" : undefined}>
+              第 {w.issue_number} 期（{w.week}）
+            </a>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </aside>
+
+  <div class="opening">
+    <h1>{issue.headline}</h1>
+    <p class="lede">{issue.lede}</p>
+    <p class="scope">
+      事实部分仅陈述官方公告，日期均为公告日期。每条要点的原文见右侧引注。
+    </p>
+  </div>
+
+  <section id="items" aria-labelledby="items-h">
+    <h2 class="sec" id="items-h">本周要点</h2>
+    <p class="sec-sub">共 {issue.items.length} 条</p>
+    <div>
+      {issue.items.map((item, i) => (
+        <ChangeItem
+          change={item.change}
+          product={item.product}
+          release={item.release}
+          capabilitiesById={data.capabilitiesById}
+          index={i + 1}
+          note={item.note}
+        />
+      ))}
+    </div>
+  </section>
+
+  <section id="editorial">
+    <aside class="editorial" aria-labelledby="ed-h">
+      <header>
+        <h2 id="ed-h">编者按</h2>
+        <span class="disclaim">个人观点，不属于事实记录</span>
+      </header>
+      <h3>{issue.editorial_title}</h3>
+      {issue.editorial_paragraphs.map((p) => (
+        <p set:html={renderInlineCode(p)} />
+      ))}
+      <p class="sign">—— {issue.editorial_author}</p>
+    </aside>
+  </section>
+
+  {featuredCap && (
+    <section id="fig1">
+      <DiffusionChart
+        capability={featuredCap}
+        rows={diffusionRows}
+        figureLabel="图 1"
+        endDate={data.latestReleaseDate}
+        moreHref={href(`/capabilities/${featuredCap.id}`)}
+      />
+    </section>
+  )}
+</BaseLayout>
