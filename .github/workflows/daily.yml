@@ -46,7 +46,7 @@ jobs:
         env:
           CHRONOLOG_GITHUB_READ_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          args=()
+          args=(--changed-ids-out /tmp/changed-releases.json)
           if [ -n "${{ inputs.products }}" ]; then
             args+=(--products "${{ inputs.products }}")
           fi
@@ -69,11 +69,15 @@ jobs:
             echo "OPENAI_API_KEY not set; skipping Stage 1 & Stage 2."
             exit 0
           fi
+          if [ ! -f /tmp/changed-releases.json ] || [ "$(cat /tmp/changed-releases.json)" = "{}" ]; then
+            echo "No new or updated releases collected; skipping Stage 1 & Stage 2."
+            exit 0
+          fi
           args=(--workers 8)
           if [ -n "${{ inputs.products }}" ]; then
             args+=(--products "${{ inputs.products }}")
           fi
-          python -m pipeline.process "${args[@]}"
+          python -m pipeline.process "${args[@]}" --release-ids-file /tmp/changed-releases.json
           python -m pipeline.firsts "${args[@]}" --audit-md /tmp/firsts-audit.md
 
       - name: Validate data layer

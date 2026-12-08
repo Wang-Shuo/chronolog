@@ -249,3 +249,108 @@ def test_change_store_preserves_overrides_and_validates(tmp_path):
     change_store.write_changes("claude-code", rows, changes_dir)
     with pytest.raises(validate.DataError, match="not verbatim"):
         validate.validate_changes([prod], cap_data, releases_dir, changes_dir)
+
+
+def test_process_products_incremental_skip_and_release_id_filter(tmp_path):
+    from pipeline.process.extract import process_products
+
+    body1 = "Added `/compact` command to summarize long sessions automatically."
+    body2 = "Added hooks lifecycle callbacks for pre-tool and post-tool events."
+    rel1 = sample_release(body1)
+    rel2 = {
+        **sample_release(body2),
+        "id": "claude-code-2026-03-02-v2-1-1",
+        "date": "2026-03-02",
+        "version": "v2.1.1",
+        "title": "v2.1.1",
+        "content_hash": "hash2",
+    }
+
+    releases_dir = tmp_path / "releases"
+    changes_dir = tmp_path / "changes"
+    overrides_path = tmp_path / "overrides.yaml"
+    overrides_path.write_text("overrides: {}\n", encoding="utf-8")
+    release_store.write_releases("claude-code", [rel1, rel2], releases_dir)
+
+    class CountingProvider:
+        def __init__(self):
+            self.calls = 0
+
+        def complete_json(self, **kwargs):
+            self.calls += 1
+            text = kwargs["user"]
+            quote = body1 if "/compact" in text else body2
+            cap = "context-compaction" if "/compact" in text else "hooks"
+            return LLMResponse(
+                model=kwargs["model"],
+                resolved_model=kwargs["model"],
+                data={
+                    "changes": [
+                        {
+                            "title": "新增测试能力",
+                            "quote": quote,
+                            "level": "major",
+                            "kind": "launch",
+                            "capabilities": [cap],
+                            "role": "first",
+                            "proposed_capabilities": [],
+                        }
+                    ]
+                },
+                usage=TokenUsage(input_tokens=400, cached_input_tokens=0, output_tokens=80),
+            )
+
+    # First pass with release_ids_filter processes ONLY rel1.
+    p1 = CountingProvider()
+    rep1 = process_products(
+        products_arg="claude-code",
+        model="gpt-6-luna",
+        release_ids_filter={rel1["id"]},
+        provider=p1,
+        cache=DiskCache(tmp_path / "cache1"),
+        releases_dir=releases_dir,
+        changes_dir=changes_dir,
+        overrides_path=overrides_path,
+    )
+    assert p1.calls == 1 and rep1["calls"] == 1 and rep1["skipped_existing"] == 0
+
+    # Second pass on a brand-new empty disk cache (simulating GitHub Actions runner!)
+    # skips rel1 automatically via data/changes/claude-code.jsonl input_hash and only extracts rel2.
+    p2 = CountingProvider()
+    rep2 = process_products(
+        products_arg="claude-code",
+        model="gpt-6-luna",
+        provider=p2,
+        cache=DiskCache(tmp_path / "cache2"),
+        releases_dir=releases_dir,
+        changes_dir=changes_dir,
+        overrides_path=overrides_path,
+    )
+    assert p2.calls == 1 and rep2["skipped_existing"] == 1 and rep2["calls"] == 1
+
+    # Third pass with empty cache and no changes skips BOTH rel1 and rel2 (0 LLM calls).
+    p3 = CountingProvider()
+    rep3 = process_products(
+        products_arg="claude-code",
+        model="gpt-6-luna",
+        provider=p3,
+        cache=DiskCache(tmp_path / "cache3"),
+        releases_dir=releases_dir,
+        changes_dir=changes_dir,
+        overrides_path=overrides_path,
+    )
+    assert p3.calls == 0 and rep3["skipped_existing"] == 2 and rep3["calls"] == 0
+
+    # Passing force=True overrides existing skip and re-extracts both.
+    p4 = CountingProvider()
+    rep4 = process_products(
+        products_arg="claude-code",
+        model="gpt-6-luna",
+        force=True,
+        provider=p4,
+        cache=DiskCache(tmp_path / "cache4"),
+        releases_dir=releases_dir,
+        changes_dir=changes_dir,
+        overrides_path=overrides_path,
+    )
+    assert p4.calls == 2 and rep4["skipped_existing"] == 0
