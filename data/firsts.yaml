@@ -21,15 +21,6 @@ firsts:
   note: 更早记录仅调整队友消息格式，v2.1.32 首次明确推出可启用的 Agent teams 研究预览版。
   evidence_count: 44
 - capability: agent-teams
-  product: cline
-  status: candidate
-  change_id: cline-2026-04-01-4295dcde
-  date: '2026-04-01'
-  note: 最早记录仅新增 Lazy Teammate Mode 实验开关，后续仅修复队友取消行为，均非团队能力首发。
-  proposed_status: pre_coverage
-  confidence: medium
-  evidence_count: 2
-- capability: agent-teams
   product: codebuddy-code
   status: confirmed
   change_id: codebuddy-code-2026-02-12-328b9f51
@@ -1249,12 +1240,10 @@ firsts:
   evidence_count: 4
 - capability: custom-agents
   product: devin
-  status: candidate
+  status: pre_coverage
   change_id: devin-2026-11-24-ad034bec
   date: '2026-11-24'
   note: 最早记录仅称 DevinDash 模板加入既有 Create Bot 选择器，未记录自定义 Bot 能力的首次推出。
-  proposed_status: pre_coverage
-  confidence: medium
   evidence_count: 1
 - capability: custom-agents
   product: gemini
@@ -2894,15 +2883,6 @@ firsts:
   date: '2026-03-20'
   note: v0.0.12 首次明确记录“add Claude Code adapter”，已推出第三方 Agent 接入。
   evidence_count: 36
-- capability: multi-harness
-  product: windsurf
-  status: candidate
-  change_id: windsurf-2026-04-15-621821ff
-  date: '2026-04-15'
-  note: 官方首次宣布 Devin 云端 Agent 可直接在 Windsurf 内使用，同版审查条目仅说明如何查看其结果。
-  proposed_status: confirmed
-  confidence: high
-  evidence_count: 5
 - capability: next-edit
   product: cursor
   status: confirmed
@@ -3339,12 +3319,10 @@ firsts:
   evidence_count: 26
 - capability: plugins
   product: microsoft-365-copilot
-  status: candidate
+  status: pre_coverage
   change_id: microsoft-365-copilot-2026-12-01-8db1c20e
   date: '2026-12-01'
   note: 最早记录仅说明客户服务插件开箱提供、由管理员启用，未宣布首次引入插件支持。
-  proposed_status: pre_coverage
-  confidence: medium
   evidence_count: 1
 - capability: plugins
   product: opencode
@@ -3451,15 +3429,6 @@ firsts:
   date: '2026-03-11'
   note: 最早仅新增 PR 线程设置，随后即修复跨仓库 PR 检测与推送远端选择，表明 PR 自动化流程已存在。
   evidence_count: 38
-- capability: pr-automation
-  product: windsurf
-  status: candidate
-  change_id: windsurf-2026-04-29-2dfd39c4
-  date: '2026-04-29'
-  note: 该条目介绍通过 Devin CLI 将任务交给云端 Agent，自动修复并交付完成的 PR。
-  proposed_status: confirmed
-  confidence: medium
-  evidence_count: 1
 - capability: project-instructions
   product: claude-code
   status: pre_coverage
@@ -4092,12 +4061,10 @@ firsts:
   evidence_count: 12
 - capability: session-handoff
   product: codebuddy-code
-  status: candidate
+  status: confirmed
   change_id: codebuddy-code-2026-07-30-748c5b17
   date: '2026-07-30'
   note: 首条记录新增 `/background`，将当前会话交接给后台任务并退出前台，后续记录确认后台继承会话上下文。
-  proposed_status: confirmed
-  confidence: high
   evidence_count: 2
 - capability: session-handoff
   product: codex-cli
@@ -4150,12 +4117,10 @@ firsts:
   evidence_count: 14
 - capability: session-handoff
   product: qoder
-  status: candidate
+  status: confirmed
   change_id: qoder-2026-12-08-c51da318
   date: '2026-12-08'
   note: 该版本首次记录可在另一台设备登录同一账号并继续与 Agent 的私聊，明确支持跨设备会话接力。
-  proposed_status: confirmed
-  confidence: high
   evidence_count: 1
 - capability: session-handoff
   product: t3-code
@@ -4796,12 +4761,10 @@ firsts:
   evidence_count: 11
 - capability: telemetry
   product: google-antigravity
-  status: candidate
+  status: confirmed
   change_id: google-antigravity-2026-12-08-3a11b8d9
   date: '2026-12-08'
   note: 官方首次宣布新增支持将 OpenTelemetry 追踪和日志导出到自有收集器。
-  proposed_status: confirmed
-  confidence: high
   evidence_count: 1
 - capability: telemetry
   product: opencode
@@ -5237,15 +5200,6 @@ firsts:
   date: '2024-01-25'
   note: 借助 @Web 首次明确提供搜索引擎；更早的记录仅称会使用常用文档，未明确支持联网检索。
   evidence_count: 8
-- capability: web-search
-  product: devin
-  status: candidate
-  change_id: devin-2026-05-17-778a746e
-  date: '2026-05-17'
-  note: 最早记录宣布 Tavily 在 MCP 市场上线，为 Devin 会话提供实时网页搜索。
-  proposed_status: confirmed
-  confidence: medium
-  evidence_count: 2
 - capability: web-search
   product: gemini
   status: confirmed
