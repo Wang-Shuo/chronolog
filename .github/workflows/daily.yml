@@ -78,7 +78,7 @@ jobs:
             args+=(--products "${{ inputs.products }}")
           fi
           python -m pipeline.process "${args[@]}" --release-ids-file /tmp/changed-releases.json
-          python -m pipeline.firsts "${args[@]}" --audit-md /tmp/firsts-audit.md
+          python -m pipeline.firsts "${args[@]}" --release-ids-file /tmp/changed-releases.json --audit-md /tmp/firsts-audit.md
 
       - name: Validate data layer
         run: python -m pipeline.validate

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import time
 from collections import defaultdict
@@ -132,6 +133,19 @@ def build_stage2_user_prompt(cell: EvidenceCell) -> str:
     return "\n".join(lines)
 
 
+def _load_release_id_filter(path: Path) -> set[str]:
+    raw = json.loads(path.read_text(encoding="utf-8"))
+    if isinstance(raw, list):
+        return {str(x) for x in raw if x}
+    if isinstance(raw, dict):
+        ids: set[str] = set()
+        for vals in raw.values():
+            if isinstance(vals, list):
+                ids.update(str(x) for x in vals if x)
+        return ids
+    raise ValueError(f"Unsupported release-ids-file JSON structure in {path}")
+
+
 def gather_evidence(
     products: list[catalog.Product],
     cap_data: dict[str, Any],
@@ -140,9 +154,17 @@ def gather_evidence(
     releases_dir: Path = release_store.RELEASES_DIR,
     tier: str = "all",
     capability_filter: set[str] | None = None,
+    release_ids_filter: set[str] | None = None,
     max_candidates: int = 6,
 ) -> list[EvidenceCell]:
-    """Collect chronological earliest evidence for every applicable (capability, product) cell."""
+    """Collect chronological earliest evidence for every applicable (capability, product) cell.
+
+    When ``release_ids_filter`` is provided, only ``(capability, product)`` cells touched by
+    at least one change belonging to those release IDs are returned (still carrying full
+    chronological evidence for accurate adjudication).
+    """
+    if release_ids_filter is not None and not release_ids_filter:
+        return []
     active_caps = [
         c
         for c in cap_data["capabilities"]
@@ -157,12 +179,25 @@ def gather_evidence(
         changes = change_store.read_changes(prod.id, changes_dir)
         if not changes:
             continue
+        touched_caps: set[str] | None = None
+        if release_ids_filter is not None:
+            touched_caps = {
+                cid
+                for ch in changes
+                if ch.get("release_id") in release_ids_filter
+                for cid in (ch.get("capabilities") or [])
+                if cid in caps_by_id
+            }
+            if not touched_caps:
+                continue
         rel_versions = {
             r["id"]: r.get("version", "") for r in release_store.read_releases(prod.id, releases_dir)
         }
         by_cap: dict[str, list[dict[str, Any]]] = defaultdict(list)
         for ch in changes:
             for cid in ch.get("capabilities") or []:
+                if touched_caps is not None and cid not in touched_caps:
+                    continue
                 cap = caps_by_id.get(cid)
                 if cap is not None and prod.form in cap["forms"]:
                     by_cap[cid].append(ch)
@@ -382,6 +417,7 @@ def generate_firsts(
     force: bool = False,
     dry_run: bool = False,
     use_cache: bool = True,
+    release_ids_filter: set[str] | None = None,
     progress: bool = False,
     provider: LLMProvider | None = None,
     cache: DiskCache | None = None,
@@ -418,18 +454,20 @@ def generate_firsts(
         releases_dir=releases_dir,
         tier=tier,
         capability_filter=cap_filter,
+        release_ids_filter=release_ids_filter,
     )
     cells = [
         c for c in all_cells if force or (c.capability_id, c.product.id) not in locked_keys
     ]
     skipped_locked = len(all_cells) - len(cells)
 
-    llm_provider = provider or OpenAIProvider()
+    llm_provider = provider if (provider is not None or not cells) else OpenAIProvider()
     disk_cache = cache if cache is not None else DiskCache(DEFAULT_CACHE_DIR)
     sys_prompt = build_stage2_system_prompt()
     t0 = time.monotonic()
 
     def _run_one(cell: EvidenceCell) -> AdjudicationOutcome:
+        assert llm_provider is not None
         return adjudicate_cell(
             cell,
             provider=llm_provider,
@@ -614,9 +652,16 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--force", action="store_true", help="re-evaluate locked confirmed/pre_coverage rows")
     parser.add_argument("--dry-run", action="store_true", help="adjudicate without writing data/firsts.yaml")
     parser.add_argument("--no-cache", action="store_true", help="bypass disk cache")
+    parser.add_argument(
+        "--release-ids-file",
+        help="JSON file from `pipeline.collect --changed-ids-out` restricting Stage 2 to newly touched (capability, product) pairs",
+    )
     parser.add_argument("--audit-md", help="optional path to write a Markdown audit summary")
     args = parser.parse_args(argv)
 
+    release_ids_filter = (
+        _load_release_id_filter(Path(args.release_ids_file)) if args.release_ids_file else None
+    )
     report = generate_firsts(
         products_arg=args.products,
         capabilities_arg=args.capabilities,
@@ -627,6 +672,7 @@ def main(argv: list[str] | None = None) -> int:
         force=args.force,
         dry_run=args.dry_run,
         use_cache=not args.no_cache,
+        release_ids_filter=release_ids_filter,
         progress=True,
     )
     stamp = report["finished_at"].replace(":", "").replace("-", "")

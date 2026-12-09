@@ -250,6 +250,76 @@ def test_adjudicate_rejects_hallucinated_change_id_on_first(tmp_path):
     assert out.verdict == "error" and "hallucinated" in (out.error or "") and out.row is None
 
 
+def test_stage2_release_ids_filter_skips_untouched_cells(tmp_path):
+    prod = catalog.select(catalog.load_catalog(), "claude-code")[0]
+    cap_data = validate.validate_capabilities()
+    releases_dir = tmp_path / "releases"
+    changes_dir = tmp_path / "changes"
+    firsts_path = tmp_path / "firsts.yaml"
+    cache = DiskCache(tmp_path / "cache")
+
+    r_old = _make_release("claude-code", "2025-12-20", "v2.0.1", "Mentioned voice docs.")
+    r_new = _make_release("claude-code", "2026-12-08", "v2.1.350", "Added OpenTelemetry export.")
+    release_store.write_releases("claude-code", [r_old, r_new], releases_dir)
+    c_old = _make_change("claude-code", r_old, "aaaa1111", "文档提及语音", "Mentioned voice docs.", ["voice"])
+    c_new = _make_change(
+        "claude-code", r_new, "bbbb2222", "新增 OpenTelemetry 导出", "Added OpenTelemetry export.", ["telemetry"]
+    )
+    change_store.write_changes("claude-code", [c_old, c_new], changes_dir)
+
+    # Filtering to r_new must evaluate ONLY telemetry (ignoring old rejected voice cell).
+    cells = gather_evidence(
+        [prod],
+        cap_data,
+        changes_dir=changes_dir,
+        releases_dir=releases_dir,
+        release_ids_filter={r_new["id"]},
+    )
+    assert [c.capability_id for c in cells] == ["telemetry"]
+
+    class TelemetryOnlyProvider:
+        def __init__(self):
+            self.calls = 0
+
+        def complete_json(self, **kwargs):
+            self.calls += 1
+            return LLMResponse(
+                model=kwargs["model"],
+                resolved_model="gpt-6.2-sol",
+                data={
+                    "verdict": "first",
+                    "chosen_change_id": c_new["id"],
+                    "confidence": "high",
+                    "reason": "官方首次推出 OpenTelemetry 导出。",
+                },
+            )
+
+    provider = TelemetryOnlyProvider()
+    rep = generate_firsts(
+        products_arg="claude-code",
+        provider=provider,
+        cache=cache,
+        release_ids_filter={r_new["id"]},
+        releases_dir=releases_dir,
+        changes_dir=changes_dir,
+        firsts_path=firsts_path,
+    )
+    assert provider.calls == 1 and rep["cells_evaluated"] == 1
+    assert [r["capability"] for r in read_firsts(firsts_path)] == ["telemetry"]
+
+    # Empty release_ids_filter makes zero calls.
+    rep_empty = generate_firsts(
+        products_arg="claude-code",
+        provider=provider,
+        cache=cache,
+        release_ids_filter=set(),
+        releases_dir=releases_dir,
+        changes_dir=changes_dir,
+        firsts_path=firsts_path,
+    )
+    assert provider.calls == 1 and rep_empty["cells_evaluated"] == 0
+
+
 def test_validate_firsts_catches_bad_change_id_and_out_of_form(tmp_path):
     prod = catalog.select(catalog.load_catalog(), "claude-code")[0]
     cap_data = validate.validate_capabilities()
