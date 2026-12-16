@@ -1,130 +1,59 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import ChangeItem from "../../components/ChangeItem.astro";
+import LibraryButton from "../../components/LibraryButton.astro";
+import { ArrowUpRight, ChevronRight } from "lucide-astro";
 import { loadSiteData } from "../../lib/data";
 import type { Product, Release } from "../../lib/data";
-import { FORM_LABELS, href } from "../../lib/format";
+import { href } from "../../lib/format";
+import { displayVersion } from "../../lib/feed";
+import { brandSrc } from "../../lib/brand";
 
 export function getStaticPaths() {
   const data = loadSiteData();
-  return data.releases.map((release) => ({
-    params: { id: release.id },
-    props: {
-      release,
-      product: data.productsById.get(release.product)!,
-    },
+  return data.releases.map(release => ({
+    params: { id:release.id }, props: { release, product:data.productsById.get(release.product)! },
   }));
 }
-
-interface Props {
-  release: Release;
-  product: Product;
-}
-
+interface Props { release:Release; product:Product }
 const { release, product } = Astro.props;
 const data = loadSiteData();
-const changes = data.changesByRelease.get(release.id) ?? [];
-
-const prodReleases = data.releasesByProduct.get(product.id) ?? [];
-const idx = prodReleases.findIndex((r) => r.id === release.id);
-const prevRelease = idx > 0 ? prodReleases[idx - 1] : undefined;
-const nextRelease = idx >= 0 && idx < prodReleases.length - 1 ? prodReleases[idx + 1] : undefined;
-
-const llmMeta = changes[0]?.llm;
+const changes = [...data.changesByRelease.get(release.id) ?? []].sort((a,b) => a.quote_span[0]-b.quote_span[0]);
+const siblings = data.releasesByProduct.get(product.id) ?? [];
+const idx = siblings.findIndex(r => r.id === release.id);
+const llm = changes[0]?.llm;
+const version = displayVersion(release.version);
+const title = version ? product.name + " " + version : release.title || product.name + " · " + release.date;
 ---
-
-<BaseLayout
-  title={`${product.name} ${release.version || release.date}`}
-  description={`${product.name} 于 ${release.date} 发布的 ${release.title} 官方更新拆分与逐字原文引注。`}
-  activeNav="products"
-  runningLeft={`发布归档 · ${product.name} · ${FORM_LABELS[product.form]}`}
-  runningRight={`公告日期 ${release.date} · ${changes.length} 条变化`}
-  canonicalPath={`/releases/${release.id}`}
->
-  <aside slot="rail" class="rail" aria-label="发布导航">
-    <div class="rail-inner">
-      <h2>所属产品</h2>
-      <ul>
-        <li>
-          <a href={href(`/products/${product.id}`)}>
-            <b class="prod-bar" style={`background:${product.color}`}></b>
-            返回 {product.name}
-          </a>
-        </li>
-        <li>
-          <a href={release.url} target="_blank" rel="noopener noreferrer">
-            查看官方原始页面 ↗
-          </a>
-        </li>
-      </ul>
-      <h2>相邻版本</h2>
-      <ul class="back">
-        {nextRelease && (
-          <li>
-            <a href={href(`/releases/${nextRelease.id}`)}>
-              较新：{nextRelease.date} ({nextRelease.version || "更新"})
-            </a>
-          </li>
-        )}
-        {prevRelease && (
-          <li>
-            <a href={href(`/releases/${prevRelease.id}`)}>
-              较早：{prevRelease.date} ({prevRelease.version || "更新"})
-            </a>
-          </li>
-        )}
-      </ul>
+<BaseLayout title={title} description={`${product.name} 在 ${release.date} 的更新记录与官方引文。`}
+  activeNav="products" canonicalPath={`/releases/${release.id}`} wide>
+  <div class="reading">
+    <nav class="crumb"><a href={href("/")}>更新动态</a><ChevronRight size={14}/>
+      <a href={href("/products/"+product.id)}>{product.name}</a><ChevronRight size={14}/>发布详情</nav>
+    <div class="identity">
+      <img width="50" height="50" src={brandSrc(product.id)} alt="" />
+      <h1>{title}</h1>
     </div>
-  </aside>
-
-  <div class="opening">
-    <h1>{release.title || `${product.name} ${release.version}`}</h1>
-    <div class="meta" style="margin-top:8px">
-      <span class="prod">
-        <b class="prod-bar" style={`background:${product.color}`}></b>
-        <a href={href(`/products/${product.id}`)}>{product.name}</a>
-      </span>
-      <span>公告日期：{release.date}</span>
-      {release.version && <span>版本：{release.version}</span>}
-      <a href={release.url} target="_blank" rel="noopener noreferrer">
-        官方原始公告 ↗
-      </a>
-    </div>
-    <p class="scope">
-      每条变化均有稳定页面锚点，右侧引注为官方原文的逐字子串（经程序精确校验，未改写、未翻译）。
-    </p>
-  </div>
-
-  <section aria-labelledby="changes-h">
-    <h2 class="sec" id="changes-h">变化条目（{changes.length} 条）</h2>
-    {changes.length === 0 ? (
-      <p class="source-line">
-        该次发布经筛选无用户可感知的独立功能变化（如纯内部维护、依赖升级或构建补丁）。完整原文请查阅
-        <a href={release.url} target="_blank" rel="noopener noreferrer">官方公告</a>。
-      </p>
-    ) : (
+    <div class="action-row">
+      <p class="subtle">{release.date} 公告 · {changes.length} 条变化</p>
       <div>
-        {changes.map((ch, i) => (
-          <ChangeItem
-            change={ch}
-            product={product}
-            release={release}
-            capabilitiesById={data.capabilitiesById}
-            index={i + 1}
-            anchorId={ch.id}
-            showProduct={false}
-          />
-        ))}
+        {changes.length > 0 && <LibraryButton shelf="saved" id={release.id} name={title}/>}
+        <a href={release.url} class="solid-btn" target="_blank" rel="noopener noreferrer">官方公告 <ArrowUpRight size={15}/></a>
       </div>
-    )}
-
-    <div class="provenance">
-      数据溯源：release_id <code>{release.id}</code> · 原文哈希 <code>{release.content_hash.slice(0, 12)}</code>
-      {llmMeta && (
-        <>
-          {" · "}LLM <code>{llmMeta.model}</code>（{llmMeta.prompt_version}，input <code>{llmMeta.input_hash.slice(0, 10)}</code>）
-        </>
-      )}
     </div>
-  </section>
+    <section class="release-changes" aria-label="发布变化">
+      {changes.length === 0 && <p class="scope">本次发布没有提取到独立的功能变化。请查看上方的官方公告。</p>}
+      {changes.map(ch => <ChangeItem change={ch} product={product} release={release}
+        capabilitiesById={data.capabilitiesById} anchorId={ch.id} showProduct={false} />)}
+    </section>
+    <details class="source-info">
+      <summary>数据来源与处理记录</summary>
+      <p>发布标识 <code>{release.id}</code> · 原文哈希 <code>{release.content_hash.slice(0,12)}</code></p>
+      {llm && <p>提取模型 <code>{llm.model}</code> · 提示词版本 <code>{llm.prompt_version}</code> · 输入哈希 <code>{llm.input_hash.slice(0,10)}</code></p>}
+    </details>
+    <nav class="sibling-links" aria-label="相邻版本">
+      <div>{siblings[idx-1] && <a href={href("/releases/"+siblings[idx-1].id)}>← 上一次发布 · {siblings[idx-1].date}</a>}</div>
+      <div>{siblings[idx+1] && <a href={href("/releases/"+siblings[idx+1].id)}>下一次发布 · {siblings[idx+1].date} →</a>}</div>
+    </nav>
+  </div>
 </BaseLayout>

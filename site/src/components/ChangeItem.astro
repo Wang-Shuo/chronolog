@@ -1,75 +1,76 @@
 ---
+import { ArrowUpRight, Link2 } from "lucide-astro";
 import type { Capability, Change, Product, Release } from "../lib/data";
-import { KIND_LABELS, LEVEL_LABELS, href, shortQuote } from "../lib/format";
-
+import { href, renderInlineCode } from "../lib/format";
+import { kinds } from "../lib/feed";
+import { brandSrc } from "../lib/brand";
 interface Props {
   change: Change;
   product: Product;
   release: Release;
   capabilitiesById: Map<string, Capability>;
-  index?: number;
   note?: string;
   anchorId?: string;
   showProduct?: boolean;
-  maxQuoteLen?: number;
 }
-
-const {
-  change,
-  product,
-  release,
-  capabilitiesById,
-  index,
-  note,
-  anchorId,
-  showProduct = true,
-  maxQuoteLen = 220,
-} = Astro.props;
-
+const { change, product, release, capabilitiesById, note, anchorId, showProduct=true } = Astro.props;
 const releaseAnchor = href(`/releases/${release.id}#${change.id}`);
-const quoteText = shortQuote(change.quote, maxQuoteLen);
-const srcLabel = release.version ? `${product.name} ${release.version}` : `${product.name} 官方公告`;
 ---
-
 <article class="item" id={anchorId}>
-  <div>
-    <h3>
-      <a href={releaseAnchor}>{change.title}</a>
-      {index !== undefined && <sup>{index}</sup>}
-    </h3>
-    <div class="meta">
-      {showProduct && (
-        <span class="prod">
-          <b class="prod-bar" style={`background:${product.color}`}></b>
-          <a href={href(`/products/${product.id}`)}>{product.name}</a>
-        </span>
-      )}
-      <span>{change.date}</span>
-      {change.capabilities.map((cid) => {
-        const cap = capabilitiesById.get(cid);
-        return cap ? (
-          <a class="cap-link" href={href(`/capabilities/${cap.id}`)}>
-            {cap.name}
-          </a>
-        ) : null;
-      })}
-      <span class={`lvl-${change.level}`}>{LEVEL_LABELS[change.level] ?? change.level}</span>
-      <span>{KIND_LABELS[change.kind] ?? change.kind}</span>
-    </div>
-    {note && <p class="note">{note}</p>}
-  </div>
-  <div class="sidenote">
-    {index !== undefined && <span class="n">{index}</span>}
-    <q>{quoteText}</q>
-    <br />
-    <span class="src">
-      <a href={release.url} target="_blank" rel="noopener noreferrer">
-        {srcLabel}
-        <svg class="ext-ico" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
-          <path d="M4.5 2.5h5v5M9.5 2.5 3 9" />
-        </svg>
-      </a>
-      <a href={releaseAnchor}>归档锚点</a>
-    </span>
-  </div>
+  <header>
+    {showProduct && <a class="product-link" href={href("/products/" + product.id)}>
+      <img width="22" height="22" alt="" src={brandSrc(product.id)}/>{product.name}
+    </a>}
+    {showProduct && <time>{change.date}</time>}
+    <span class={"kind "+change.kind}>{kinds[change.kind]}</span>
+    {change.capabilities.map(id => capabilitiesById.has(id) &&
+      <a class="cap-link" href={href("/capabilities/"+id)}>{capabilitiesById.get(id)!.name}</a>)}
+  </header>
+  <h3><a href={releaseAnchor} set:html={renderInlineCode(change.title)} /></h3>
+  {note && <p class="note">{note}</p>}
+  <blockquote>{change.quote}</blockquote>
+  <footer>
+    <a href={release.url} target="_blank" rel="noopener noreferrer">官方原文 <ArrowUpRight size={14}/></a>
+    {anchorId ? <a href={releaseAnchor} data-copy-anchor><Link2 size={14}/><span aria-live="polite">复制链接</span></a>
+      : <a href={releaseAnchor}><Link2 size={14}/>发布详情</a>}
+  </footer>
 </article>
+<script>
+  document.addEventListener("click", async (event) => {
+    if (!(event.target instanceof Element)) return;
+    const link = event.target.closest<HTMLAnchorElement>("[data-copy-anchor]");
+    if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    try {
+      await navigator.clipboard.writeText(link.href);
+      const label = link.querySelector("span")!;
+      label.textContent = "已复制";
+      window.setTimeout(() => { label.textContent = "复制链接"; }, 2000);
+    } catch {
+      window.prompt("复制这条变化的链接", link.href);
+    }
+  });
+</script>
+<style>
+  .item { padding:24px 0; border-bottom:1px solid var(--line); overflow-wrap:anywhere }
+  .item:target { background:#f4f8ff; box-shadow:0 0 0 14px #f4f8ff; border-radius:6px; border-color:transparent }
+  .item header,.item footer,.item footer a,.product-link { display:flex; align-items:center; gap:9px; flex-wrap:wrap }
+  .item header,.item footer { color:var(--muted); font-size:13px }
+  .product-link { font-weight:630; font-size:14px; color:var(--ink); gap:7px }
+  .product-link:hover { color:var(--blue) }
+  .kind,.cap-link { background:var(--soft); color:#4b5c76; padding:2px 7px; border-radius:6px; font-size:12px }
+  .kind,.cap-link:hover { color:var(--blue); background:var(--tint) }
+  .kind.launch { color:#007a62; background:#e3f8f0 }
+  .kind.deprecation { color:#b94f20; background:#fff1e8 }
+  .kind.fix { color:#7251ba; background:#f3efff }
+  .item h3 { margin:12px 0 8px; font-size:18px; font-weight:640; letter-spacing:-.01em; line-height:1.6 }
+  .item blockquote { margin:14px 0; color:#556781; border-left:3px solid #d8e2f4; padding-left:15px; white-space:pre-wrap; line-height:1.75; font-size:14px }
+  .item .note { color:var(--ink-2); line-height:1.8 }
+  .item footer { gap:20px }
+  .item footer a { gap:4px }
+  .item footer a:first-child { color:var(--blue) }
+  @media(max-width:600px) {
+    .item h3 { font-size:17px }
+    .item header { gap:6px }
+  }
+</style>

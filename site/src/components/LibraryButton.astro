@@ -1,0 +1,37 @@
+---
+import { Bookmark, Plus, Check } from "lucide-astro";
+interface Props { shelf: "following" | "saved"; id: string; name: string }
+const {shelf,id,name} = Astro.props;
+const label = shelf === "following" ? "关注" : "收藏";
+---
+<button class="outline-btn library-btn" data-shelf={shelf} data-id={id} data-name={name} aria-label={label + name} aria-pressed="false">
+  {shelf === "following" ? <Plus size={16}/> : <Bookmark size={16}/>}
+  <Check size={16} /><span>{label}</span>
+</button>
+<script>
+  import { readShelf, writeShelf, toggle } from "../lib/library";
+  for (const button of document.querySelectorAll<HTMLButtonElement>("[data-shelf]")) {
+    const key = button.dataset.shelf as "following" | "saved";
+    const label = key === "following" ? "关注" : "收藏";
+    const id = button.dataset.id!;
+    function sync() {
+      const active = readShelf(key).includes(id);
+      button.setAttribute("aria-pressed", String(active));
+      button.setAttribute("aria-label", (active ? "取消" : "") + label + button.dataset.name);
+      button.querySelector("span")!.textContent = (active ? "已" : "") + label;
+    }
+    sync();
+    window.addEventListener("storage",sync);
+    window.addEventListener("pageshow",sync);
+    button.addEventListener("click", () => {
+      const persisted = writeShelf(key, toggle(readShelf(key), id));
+      sync();
+      if (!persisted) button.querySelector("span")!.textContent += "（临时）";
+      window.dispatchEvent(new Event("library-change"));
+    });
+  }
+</script>
+<style>
+  .library-btn[aria-pressed=true] { background:var(--tint); color:var(--blue); border-color:transparent }
+  .library-btn[aria-pressed=true] :global(svg:first-child), .library-btn[aria-pressed=false] :global(svg:nth-child(2)) { display:none }
+</style>

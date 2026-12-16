@@ -1,114 +1,41 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { loadSiteData } from "../lib/data";
+import { brandSrc } from "../lib/brand";
 import { FORM_LABELS, href } from "../lib/format";
 
 const data = loadSiteData();
-const confirmedCount = [...data.matrixFirstsByKey.values()].filter((f) => f.status === "confirmed").length;
-const preCount = [...data.matrixFirstsByKey.values()].filter((f) => f.status === "pre_coverage").length;
+const confirmed = [...data.matrixFirstsByKey.values()].filter(f => f.status === "confirmed").length;
 ---
-
-<BaseLayout
-  title="方法论与覆盖边界"
-  description="ChronoLog 的数据口径、事实与观点分离原则、LLM 处理流程、硬约束校验以及 22 个产品的归档覆盖边界。"
-  activeNav="about"
-  runningLeft="方法论与覆盖边界"
-  runningRight={`22 产品 · ${data.capabilities.length} 能力 · ${data.releases.length.toLocaleString("en-US")} 发布`}
-  canonicalPath="/about"
-  wide
->
-  <div class="opening full">
-    <h1>方法论与覆盖边界</h1>
-    <p class="lede">
-      ChronoLog 追踪 AI 编程工具、Agent 编排层与通用 AI 助手的官方更新日志，以“时间（周报）+ 能力（矩阵）”为主轴沉淀可追溯的事实档案。
-    </p>
-  </div>
-
-  <div class="prose">
-    <h2>一、事实层与观点层严格分离</h2>
-    <ul>
-      <li>
-        <strong>事实层（档案、能力页、矩阵、周报要点）</strong>：只陈述官方公告中明确记载的内容。每条变化必须附带官方原文的逐字子串引文与原始链接，不整段转载 changelog，不做因果、跟随或质量判断。
-      </li>
-      <li>
-        <strong>日期口径</strong>：站点上所有日期均为<strong>官方公告日期</strong>（直接取自原始数据源），不代表产品实际上线日期，也不表示产品之间存在因果关系。
-      </li>
-      <li>
-        <strong>观点层（编者按）</strong>：个人分析与判断只出现在周报的楷体“编者按”栏目中，明确署名并标注“个人观点，不属于事实记录”，且观点绝不回流到结构化能力数据中。
-      </li>
-    </ul>
-
-    <h2>二、能力矩阵的四态口径</h2>
-    <ul>
-      <li>
-        <strong>首次公告月份（如 <code>2025-09</code>）</strong>：已由人工审校确认的覆盖期内首次推出记录，点击直达对应发布页的逐字原文锚点；同行最早公告以对应产品线路色标出。
-      </li>
-      <li>
-        <strong>覆盖前</strong>：产品确实具备该能力，但早于 ChronoLog 对该产品的归档起点，或首发未收录于被追踪的官方 changelog（例如仅在博客或 alpha 中宣布）。我们绝不猜测或编造上限日期。
-      </li>
-      <li>
-        <strong>—</strong>：该能力适用于此产品形态，但在当前覆盖范围内的官方公告中暂未见记录。
-      </li>
-      <li>
-        <strong>空白</strong>：该能力不适用于此产品形态（例如通用助手不适用 Worktree 隔离，CLI 不适用下一处编辑预测）。“不适用”与“暂无”在视觉上严格区分。
-      </li>
-    </ul>
-
-    <h2>三、LLM 处理流水线与硬约束守卫</h2>
-    <p>
-      ChronoLog 采用结构化数据（git 仓库内的 YAML/JSONL）+ 两档 OpenAI 模型的流水线，并由确定性代码守卫与分级人工闸门把关：
-    </p>
-    <ul>
-      <li>
-        <strong>Stage 1（拆分与归类）</strong>：使用 <code>gpt-6-luna</code>（<code>reasoning_effort=medium</code>，<code>stage1-v2</code>）将官方发布拆分为独立变化、撰写中文完整标题并归入 60 条已审定能力。在 50 条分层金标准评测中，发布级能力精确率 98.9%、条目级精确率 99.0%、核心能力召回率 97.7%、16 项语义陷阱 100% 通过。全量 3,919 条历史发布产出 {data.changes.length.toLocaleString("en-US")} 条变化（原始逐字率 99.63%，0 报错）。
-      </li>
-      <li>
-        <strong>代码强制硬约束</strong>：模型不允许输出日期（日期由程序强制复制自 <code>release.date</code>）；每条引文必须满足 <code>release.body[quote_span] === quote</code> 逐字相等，否则直接丢弃；截断省略号标题与裸 URL 标题一律拦截；越形态或未登记能力自动过滤。
-      </li>
-      <li>
-        <strong>Stage 2（首次出现裁定与人工冷启动审校）</strong>：使用 <code>gpt-6.2-sol</code> 对最早证据做 <code>first / pre_coverage / reject</code> 裁定，并经人工核验定稿 {confirmedCount} 格已确认日期与 {preCount} 格覆盖前记录。矩阵不展示未经审核的 <code>candidate</code> 日期。
-      </li>
-      <li>
-        <strong>人工更正优先</strong>：所有人工修订保存在 <code>data/overrides.yaml</code> 与 <code>data/firsts.yaml</code>，LLM 重跑绝不覆盖人工结论。每条发布页底部公开记录所用模型、Prompt 版本与输入哈希。
-      </li>
-    </ul>
-
-    <h2>四、22 个追踪产品的覆盖起点与已知缺口</h2>
-    <p>
-      以下表格如实列出全部 22 个产品的官方来源边界与已知缺口（v1 归档的其余 28 个范围外产品冻结在 git tag <code>v1-quartz-final</code>，不再更新）。
-    </p>
-  </div>
-
-  <section style="margin-top:20px" aria-label="产品覆盖边界表">
-    <div class="table-wrap">
-      <table class="three">
-        <thead>
-          <tr>
-            <th>产品</th>
-            <th>形态</th>
-            <th>覆盖起点</th>
-            <th style="text-align:left">追踪范围与已知缺口</th>
-          </tr>
-        </thead>
-        <tbody>
-          {data.products.map((p) => (
-            <tr>
-              <td style="text-align:left;white-space:nowrap">
-                <b class="prod-bar" style={`background:${p.color}`}></b>
-                <a href={href(`/products/${p.id}`)} style="color:var(--ink);font-weight:600">
-                  {p.name}
-                </a>
-              </td>
-              <td style="white-space:nowrap;color:var(--ink-3)">{FORM_LABELS[p.form]}</td>
-              <td style="white-space:nowrap">{p.coverage.start}</td>
-              <td style="text-align:left;font-size:13px;color:var(--ink-2)">
-                <div>{p.coverage.scope}</div>
-                <div style="color:var(--ink-3);margin-top:2px">缺口：{p.coverage.known_gaps}</div>
-              </td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
+<BaseLayout title="数据与方法" description="ChronoLog 的官方公告来源、更新筛选、能力判定与收录范围。" activeNav="about" canonicalPath="/about" wide>
+  <div class="reading">
+    <h1>数据与方法</h1>
+    <p class="lede">ChronoLog 把 AI 工具的官方公告整理为可检索的中文更新记录。最新收录的公告日期是 {data.latestReleaseDate}。</p>
+    <div class="prose">
+      <h2>动态从哪里来？</h2>
+      <p>我们追踪 {data.products.length} 款产品的官方更新日志，已收录 {data.releases.length.toLocaleString("en-US")} 次发布，整理出 {data.changes.length.toLocaleString("en-US")} 条变化。日期均为公告日，实际开放时间可能因地区、版本和账号而异。每条更新都保留原文摘录和官方链接。</p>
+      <p>同一次发布的变化合在一起。默认先展示最多三条，优先呈现重要变化，再尽量覆盖不同类型。只有维护内容、没有独立变化的版本仍可在产品档案中查阅。日历标记有变化记录的日期，活跃产品按最新公告日及之前六天的变化条数排序。折线按各产品自身的最高值缩放。</p>
+      <p>周报由编辑选取要点并审核，个人分析单独署名。关注和收藏仅保存在当前浏览器，清除站点数据也会清除这些选择。</p>
+      <h2>如何读懂能力对比？</h2>
+      <p>我们按 {data.capabilities.length} 项能力核对官方记录，已确认 {confirmed} 个首次公告日期。时间先后只描述各自的公告记录，不能据此推断产品之间的因果关系。历史公告也无法保证某项能力在当前版本仍然可用。</p>
+      <dl class="kv-list">
+        <dt>公告日期</dt><dd>已审核的首次推出记录。点击日期查看当次发布中的证据，窄屏只展示年月。</dd>
+        <dt>首发未知</dt><dd>归档中有使用、扩展或修复记录，但缺少可确认的首次公告，例如收录前就已提供的能力。</dd>
+        <dt>暂无公告</dt><dd>能力适用于该产品形态，当前收录范围内尚未找到相关公告。</dd>
+        <dt>不适用</dt><dd>能力与产品形态不匹配，例如编辑器的下一处编辑预测不用于比较命令行工具。</dd>
+      </dl>
+      <h2>哪些内容由模型整理？</h2>
+      <p>语言模型将公告拆分成变化，撰写中文标题，标记类型和重要性，并归入已登记的能力。程序从原始发布记录获取日期，核验引文能否逐字匹配原文，并排除未登记或不适用的能力。模型生成的摘要仍可能有误，请以官方原文为准。</p>
+      <p>第二轮模型会提出首次出现的候选证据，未经审核的日期不在对比中展示。人工更正优先保留。每个有变化的发布页底部都能查到提取模型、提示词版本和输入哈希。</p>
+      <h2>各产品的收录范围</h2>
+      <p>同一厂商的不同产品独立归档。展开产品可查看起始日期和已知缺口。</p>
+      {data.products.map(p => <details class="source-info">
+        <summary><img src={brandSrc(p.id)} alt="" width="21" height="21" /> {p.name}</summary>
+        <p>{FORM_LABELS[p.form]} · 自 {p.coverage.start} 起收录</p>
+        <p>{p.coverage.scope}</p><p>{p.coverage.known_gaps}</p>
+        <a class="text-link" href={href("/products/"+p.id)}>查看产品档案 →</a>
+      </details>)}
     </div>
-  </section>
+    <a href={href("/brands/NOTICE.txt")} class="text-link">产品标识来源与许可</a>
+  </div>
 </BaseLayout>

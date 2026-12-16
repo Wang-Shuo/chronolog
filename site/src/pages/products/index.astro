@@ -1,65 +1,118 @@
 ---
+import { ArrowRight, Search, Star } from "lucide-astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import LibraryButton from "../../components/LibraryButton.astro";
 import { firstKey, loadSiteData } from "../../lib/data";
-import { FORM_LABELS, GROUP_LABELS, href } from "../../lib/format";
+import { brandSrc } from "../../lib/brand";
+import { FORM_LABELS, GROUP_LABELS, href, renderInlineCode } from "../../lib/format";
 
 const data = loadSiteData();
-const groupOrder = ["coding", "orchestrator", "assistant"] as const;
 ---
-
-<BaseLayout
-  title="产品目录"
-  description="ChronoLog 追踪的 22 个 AI 编程工具、Agent 编排层与通用 AI 助手档案。"
-  activeNav="products"
-  runningLeft={`追踪产品目录　共 ${data.products.length} 个官方来源`}
-  runningRight={`归档 ${data.releases.length.toLocaleString("en-US")} 条发布 · ${data.changes.length.toLocaleString("en-US")} 条变化`}
-  canonicalPath="/products"
-  wide
->
-  <div class="opening full">
-    <h1>追踪产品目录</h1>
-    <p class="lede">
-      一份独立的官方 changelog 对应一个产品条目，同厂商的不同形态分开记录并互相链接。每个产品均标明归档覆盖起点与已知缺口。
-    </p>
+<BaseLayout title="产品库" activeNav="products" canonicalPath="/products" wide>
+  <div class="opening">
+    <h1>产品库</h1>
+    <p class="lede">浏览 {data.products.length} 款 AI 产品的最新变化与历史公告。关注常用工具，在首页集中查看更新。</p>
   </div>
-
-  {groupOrder.map((grp) => {
-    const prods = data.products.filter((p) => p.group === grp);
-    return (
-      <section aria-labelledby={`grp-${grp}`}>
-        <h2 class="sec" id={`grp-${grp}`}>
-          {GROUP_LABELS[grp]}（{prods.length}）
-        </h2>
-        <ul class="product-list">
-          {prods.map((p) => {
-            const rels = data.releasesByProduct.get(p.id) ?? [];
-            const chgs = data.changesByProduct.get(p.id) ?? [];
-            const capCount = data.capabilities.filter(
-              (c) => c.forms.includes(p.form) && data.matrixFirstsByKey.has(firstKey(c.id, p.id))
-            ).length;
-            const appCaps = data.capabilities.filter((c) => c.forms.includes(p.form)).length;
-            return (
-              <li>
-                <div>
-                  <a class="p-name" href={href(`/products/${p.id}`)}>
-                    <b class="prod-bar" style={`background:${p.color}`}></b>
-                    {p.name}
-                  </a>
-                  <span class="p-meta" style="margin-left:10px">
-                    {p.vendor} · {FORM_LABELS[p.form]}
-                  </span>
-                </div>
-                <div class="p-meta">
-                  覆盖自 {p.coverage.start} · 能力 {capCount}/{appCaps}
-                </div>
-                <div class="p-meta">
-                  {rels.length} 发布 · {chgs.length} 变化
-                </div>
-              </li>
-            );
-          })}
-        </ul>
-      </section>
-    );
-  })}
+  <div class="catalog-tools">
+    <div class="groups" role="group" aria-label="产品分类">
+      <button data-group="all" aria-pressed="true">全部产品</button>
+      {Object.entries(GROUP_LABELS).map(([id,label]) => <button data-group={id} aria-pressed="false">{label}</button>)}
+      <button data-group="following" aria-pressed="false"><Star size={15}/>我的关注</button>
+    </div>
+    <label><Search size={17}/><input id="product-query" type="search" placeholder="搜索产品或厂商" aria-label="搜索产品或厂商" /></label>
+  </div>
+  <div class="catalog">
+    {data.products.map(p => {
+      const releases = data.releasesByProduct.get(p.id) ?? [];
+      const changes = data.changesByProduct.get(p.id) ?? [];
+      const latest = [...changes].sort((a,b) => b.date.localeCompare(a.date) ||
+        ["major","notable","routine"].indexOf(a.level) - ["major","notable","routine"].indexOf(b.level) ||
+        a.quote_span[0] - b.quote_span[0])[0];
+      const count = data.capabilities.filter(c => c.forms.includes(p.form) && data.matrixFirstsByKey.has(firstKey(c.id,p.id))).length;
+      const path = href("/products/" + p.id);
+      return <article data-category={p.group} data-product={p.id} data-terms={[p.name,p.id,p.vendor,...p.aliases??[]].join(" ")}>
+        <header>
+          <a href={path}><img width="38" height="38" src={brandSrc(p.id)} alt="" />
+            <div><h2>{p.name}</h2><small>{p.vendor} · {FORM_LABELS[p.form]}</small></div>
+          </a>
+          <LibraryButton shelf="following" id={p.id} name={p.name}/>
+        </header>
+        {latest && <a class="recap" href={href(`/releases/${latest.release_id}#${latest.id}`)}>
+          <time datetime={latest.date}>{latest.date}</time>
+          <p set:html={renderInlineCode(latest.title)}/>
+        </a>}
+        <footer>
+          <span>{releases.length} 次发布 · {count} 项能力有记录</span>
+          <a href={path}>产品档案 <ArrowRight size={14}/></a>
+        </footer>
+      </article>;
+    })}
+  </div>
+  <section class="catalog-empty" role="status" hidden>
+    <h2>未找到相符的产品</h2>
+    <button class="text-link">浏览全部产品</button>
+  </section>
 </BaseLayout>
+<script>
+  import { readShelf } from "../../lib/library";
+  const input = document.querySelector<HTMLInputElement>("#product-query")!;
+  const cards = document.querySelectorAll<HTMLElement>(".catalog article");
+  const groups = document.querySelectorAll<HTMLButtonElement>(".groups button");
+  const empty = document.querySelector<HTMLElement>(".catalog-empty")!;
+  let current = "all";
+  function update() {
+    const followed = readShelf("following");
+    const term = input.value.toLowerCase().trim();
+    let count = 0;
+    for (const el of cards) {
+      const match = current === "all" || current === el.dataset.category || (current === "following" && followed.includes(el.dataset.product!));
+      el.hidden = !match || !el.dataset.terms!.toLowerCase().includes(term);
+      if (!el.hidden) count++;
+    }
+    for (const group of groups) group.setAttribute("aria-pressed",String(group.dataset.group === current));
+    empty.hidden = count !== 0;
+    empty.querySelector("h2")!.textContent = !followed.length && current === "following" ? "还没有关注的产品" : "未找到相符的产品";
+  }
+  groups.forEach(group => group.addEventListener("click", () => { current = group.dataset.group!; update(); }));
+  input.addEventListener("input", update);
+  empty.querySelector("button")!.addEventListener("click", () => { input.value = ""; current = "all"; update(); });
+  window.addEventListener("library-change", update);
+  window.addEventListener("storage",update);
+  window.addEventListener("pageshow", update);
+</script>
+<style>
+  .catalog-tools,.groups,.groups button,label,header,header a,article footer,footer a { display:flex; align-items:center }
+  .catalog-tools { margin:28px 0 22px; justify-content:space-between; flex-wrap:wrap; gap:16px }
+  .groups { gap:6px; flex-wrap:wrap }
+  .groups button { border-radius:9px; color:var(--muted); gap:6px; padding:8px 14px; font-weight:540; font-size:14px }
+  .groups button:hover { background:var(--soft) }
+  .groups button[aria-pressed=true] { background:var(--tint); color:var(--blue); font-weight:630 }
+  label { border:1px solid var(--line); border-radius:9px; gap:9px; padding:0 13px; color:var(--muted); height:40px }
+  label:focus-within { border-color:var(--blue) }
+  input { padding:0; border:0; outline:none; font-size:14px; color:var(--ink); background:none }
+  .catalog { display:grid; grid-template-columns:repeat(3,1fr); gap:18px }
+  .catalog article { display:flex; flex-direction:column; border:1px solid var(--line); border-radius:16px; padding:22px; transition:border-color .18s; background:#fff; min-width:0 }
+  .catalog article:hover { border-color:#b3c5e6 }
+  header,footer { justify-content:space-between; gap:10px }
+  header a { gap:12px }
+  header a:hover h2 { color:var(--blue) }
+  header h2 { font-size:17px; letter-spacing:-.035em }
+  header small,footer,time { font-size:12px; color:var(--muted) }
+  header :global(button) { padding:5px 10px; font-size:13px; min-height:32px; gap:4px }
+  .recap { padding-block:18px; font-size:14px; color:var(--ink-2); display:block }
+  .recap p { margin-top:5px; display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden; overflow-wrap:anywhere }
+  .recap:hover,footer a { color:var(--blue) }
+  footer { padding-top:15px; border-top:1px solid var(--line); margin-top:auto }
+  footer a { font-size:13px; font-weight:540; gap:5px }
+  .catalog-empty { padding:70px 0; text-align:center }
+  .catalog-empty button { margin-top:15px }
+  @media(max-width:1120px) { .catalog { grid-template-columns:repeat(2,1fr) } }
+  @media(max-width:760px) {
+    .catalog { grid-template-columns:1fr; gap:14px }
+    .catalog article { padding:18px }
+    .catalog-tools { flex-direction:column-reverse; gap:12px; margin:18px 0; align-items:stretch }
+    .groups { gap:4px }
+    .groups button { font-size:13px; padding:6px 9px }
+    input { width:100%; font-size:16px }
+  }
+</style>
