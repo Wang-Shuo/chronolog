@@ -45,7 +45,7 @@ class GuardResult:
 
 
 def change_id_for(product_id: str, release_date: str, release_id: str, span: list[int]) -> str:
-    """Stable change id derived from ``release_id`` and exact ``quote_span``."""
+    """Initial span-based ID. The store preserves it when a unique quote moves."""
     digest = hashlib.sha256(f"{release_id}|{span[0]}:{span[1]}".encode("utf-8")).hexdigest()[:8]
     return f"{slugify(product_id)}-{release_date}-{digest}"
 

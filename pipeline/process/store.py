@@ -8,7 +8,8 @@ overwritten by re-running the pipeline.
 from __future__ import annotations
 
 import json
-from dataclasses import dataclass, field
+from collections import Counter
+from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Iterable
 
@@ -125,6 +126,44 @@ class ChangeMergeResult:
     preserved_human: int = 0
 
 
+def _retain_quote_ids(
+    existing: list[dict[str, Any]],
+    incoming: list[dict[str, Any]],
+    processed: set[str],
+    overrides: dict[str, dict[str, Any]],
+) -> list[dict[str, Any]]:
+    """Keep the initial span-derived ID when an upstream edit moves a unique quote.
+
+    A subsequent extraction still generates the ID for the current span, so
+    reconcile by exact text even on reruns where the stored span is up to date.
+    Never displace another record or redirect an override on the generated ID.
+    """
+    previous: dict[tuple[str, str], dict[str, Any] | None] = {}
+    for row in existing:
+        if row["release_id"] in processed and row.get("quote"):
+            key = (row["release_id"], row["quote"])
+            previous[key] = None if key in previous else row
+
+    old_ids = {row["id"] for row in existing}
+    new_ids = Counter(row["id"] for row in incoming)
+    counts = Counter((row["release_id"], row["quote"]) for row in incoming)
+    result = []
+    for row in incoming:
+        key = (row["release_id"], row["quote"])
+        old = previous.get(key)
+        if (
+            old is not None and counts[key] == 1
+            and old["id"] not in new_ids and new_ids[row["id"]] == 1
+            and row["id"] not in old_ids and row["id"] not in overrides
+        ):
+            row = {**row, "id": old["id"]}
+            if (old.get("review") or {}).get("status") == "human" and old["id"] not in overrides:
+                # A standalone human edit has no override file to restore its fields.
+                row = {**old, "quote_span": row["quote_span"], "llm": row["llm"]}
+        result.append(row)
+    return result
+
+
 def merge_for_releases(
     product_id: str,
     processed_release_ids: set[str],
@@ -141,6 +180,7 @@ def merge_for_releases(
     """
     ov = overrides if overrides is not None else load_overrides()
     existing = read_changes(product_id, root)
+    incoming_changes = _retain_quote_ids(existing, incoming_changes, processed_release_ids, ov)
     kept: list[dict[str, Any]] = []
     preserved_human = 0
     incoming_ids = {c["id"] for c in incoming_changes}

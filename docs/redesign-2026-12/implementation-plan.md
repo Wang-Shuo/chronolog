@@ -64,7 +64,7 @@ chronolog/
 | **Product** | `id` `name` `vendor` `form` `aliases` `color` `source{feed_type,url,…}` `coverage_start` `known_gaps` `related[]` | `form` 只能取以下之一：`cli` `ide` `desktop` `cloud` `orchestrator` `assistant` |
 | **Capability** | `id` `name` `aliases[]` `definition` `forms[]` `group` `status: active\|candidate\|retired` | 只有人可以把状态改成 `active` |
 | **Release** | `id` `product` `date` `version` `title` `url` `body` `fetched_at` `content_hash` | `date` 只来自源数据 |
-| **Change** | `id` `release_id` `product` `date` `title`（中文完整标题）`quote` `quote_span` `level: major\|notable\|routine` `kind: launch\|expansion\|deprecation\|pricing\|policy\|fix` `capabilities[]` `role: first\|evolution\|none` `llm{model,prompt_version,input_hash}` `review{status,by,at}` | `id` 由 `release_id` 和 `quote_span` 哈希得到，保证稳定 |
+| **Change** | `id` `release_id` `product` `date` `title`（中文完整标题）`quote` `quote_span` `level: major\|notable\|routine` `kind: launch\|expansion\|deprecation\|pricing\|policy\|fix` `capabilities[]` `role: first\|evolution\|none` `llm{model,prompt_version,input_hash}` `review{status,by,at}` | 首次按 `release_id` 和 `quote_span` 计算哈希。同一发布修订后，若引文逐字相同、在新旧记录中均唯一且 ID 无冲突，则保留原 ID 并更新位置 |
 | **First** | `capability` `product` `status: confirmed\|candidate\|pre_coverage` `change_id` `date` `note` | 矩阵格子的唯一来源 |
 | **Weekly** | frontmatter：`week` `range` `headline` `lede` `items[change_id]`；正文：编者点评 | 事实部分引用 `change_id`，渲染时从数据层取引文和链接 |
 
