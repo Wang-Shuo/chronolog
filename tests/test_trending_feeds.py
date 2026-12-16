@@ -1,5 +1,7 @@
 """Tests for Google Antigravity and OpenCode collectors."""
 
+import json
+
 import httpx
 import pytest
 
@@ -8,14 +10,21 @@ from pipeline.collect import catalog, core as collect, trending_feeds as feeds
 CATALOG = {p.id: catalog.feed_config(p) for p in catalog.load_catalog()}
 
 
-def antigravity_row(surface: str, version: str = "1.0.0") -> str:
+def antigravity_row(surface: str, version: str = "1.0.0", *, lazy: bool = False) -> str:
+    section = (
+        f'<details data-details-lazy="true" data-product="{surface}" data-version="{version}" '
+        'data-item-title="Improvements"><summary>Improvements <span class="rn-count">(1)</span>'
+        '</summary></details>'
+    ) if lazy else (
+        '<details data-item-title="Improvements"><summary>Improvements (1)</summary>'
+        "<ul><li>Supports new model connections.</li></ul></details>"
+    )
     return (
         f'<article class="release-entry" id="rel-{surface}-{version}">'
         f'<a class="rn-version-tag" href="/releases?tab={surface}&amp;version={version}">v{version}</a>'
         f'<time>November 3, 2026</time><div class="rn-card"><h3 class="rn-headline">New agent</h3>'
         f"<p>The agent can plan a project.</p>"
-        f'<details data-item-title="Improvements"><summary>Improvements (1)</summary>'
-        f"<ul><li>Supports new model connections.</li></ul></details></div></article>"
+        f"{section}</div></article>"
     )
 
 
@@ -55,6 +64,60 @@ def test_antigravity_scope_keeps_surface_in_identity_and_requires_each_surface()
         feeds.parse_antigravity(CATALOG["google-antigravity"], antigravity_row("hub"))
     with pytest.raises(ValueError):
         feeds.parse_antigravity(CATALOG["google-antigravity"], html.replace("November 3, 2026", "unknown"))
+
+
+def test_antigravity_expands_only_configured_lazy_sections_once_per_surface(monkeypatch):
+    product = CATALOG["google-antigravity"]
+    html = (antigravity_row("hub", lazy=True) + antigravity_row("hub", "1.0.1", lazy=True)
+            + antigravity_row("ide") + antigravity_row("cli", lazy=True))
+    calls = []
+
+    def fake_get(url):
+        calls.append(url)
+        if url == product["url"]:
+            return html
+        return json.dumps({"schemaVersion": 1, "product": "hub", "releases": {
+            "1.0.0": {"Improvements": ["Supports <code>custom</code> models."]},
+            "1.0.1": {"Improvements": ["Added tabs."]},
+        }})
+
+    monkeypatch.setattr(feeds, "get_text", fake_get)
+    rows = feeds.fetch_trending_releases(product, None)
+    by_version = {row["version"]: row["body"] for row in rows}
+    assert calls == [product["url"], "https://antigravity.google/api/changelog-details/hub.json"]
+    assert by_version["hub/v1.0.0"].endswith("### Improvements\n\n- Supports custom models.")
+    assert by_version["hub/v1.0.1"].endswith("- Added tabs.")
+    assert by_version["ide/v1.0.0"].endswith("- Supports new model connections.")
+
+
+@pytest.mark.parametrize("failure", [
+    "schema", "surface", "version", "category", "count", "empty", "item", "product_attr", "version_attr",
+])
+def test_antigravity_rejects_incomplete_lazy_notes(monkeypatch, failure):
+    html = antigravity_row("hub", lazy=True) + antigravity_row("ide")
+    items = ["Added tabs."]
+    payload = {"schemaVersion": 1, "product": "hub", "releases": {"1.0.0": {"Improvements": items}}}
+    if failure == "schema":
+        payload["schemaVersion"] = 2
+    elif failure == "surface":
+        payload["product"] = "ide"
+    elif failure == "version":
+        payload["releases"] = {}
+    elif failure == "category":
+        payload["releases"]["1.0.0"] = {"Fixes": items}
+    elif failure == "count":
+        html = html.replace("(1)", "(2)")
+    elif failure == "empty":
+        items[0] = "<b> </b>"
+    elif failure == "item":
+        items[0] = None
+    elif failure == "product_attr":
+        html = html.replace('data-product="hub"', 'data-product="cli"')
+    elif failure == "version_attr":
+        html = html.replace('data-version="1.0.0"', 'data-version="1.0.1"')
+    monkeypatch.setattr(feeds, "get_text", lambda url: json.dumps(payload))
+    with pytest.raises(ValueError, match="Antigravity"):
+        feeds.parse_antigravity(CATALOG["google-antigravity"], html)
 
 
 def test_opencode_traverses_older_pages_and_fetches_version_markdown(monkeypatch):

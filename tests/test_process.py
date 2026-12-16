@@ -9,6 +9,7 @@ from pipeline.collect import catalog
 from pipeline.collect import store as release_store
 from pipeline.llm import DiskCache, LLMError, LLMResponse, TokenUsage
 from pipeline.process import (
+    change_id_for,
     extract_release,
     guard_changes,
     locate_verbatim_quote,
@@ -249,6 +250,66 @@ def test_change_store_preserves_overrides_and_validates(tmp_path):
     change_store.write_changes("claude-code", rows, changes_dir)
     with pytest.raises(validate.DataError, match="not verbatim"):
         validate.validate_changes([prod], cap_data, releases_dir, changes_dir)
+
+
+def _stored_change(start, quote="Continue on another device.", rid="release-1"):
+    span = [start, start + len(quote)]
+    return {
+        "id": change_id_for("qoder", "2026-12-08", rid, span),
+        "release_id": rid, "product": "qoder", "date": "2026-12-08",
+        "quote": quote, "quote_span": span, "title": "跨设备继续会话",
+        "review": {"status": "auto"}, "llm": {"input_hash": f"hash-{start}"},
+    }
+
+
+def test_merge_reanchors_unique_quote_and_is_idempotent(tmp_path):
+    old, moved = _stored_change(669), _stored_change(679)
+    moved["title"] = "跨设备继续私聊"
+    change_store.write_changes("qoder", [old], tmp_path)
+    for first_run in [True, False]:
+        result = change_store.merge_for_releases(
+            "qoder", {"release-1"}, [moved], overrides={}, root=tmp_path,
+        )
+        assert result.changed_file is first_run
+        assert change_store.read_changes("qoder", tmp_path) == [{**moved, "id": old["id"]}]
+        assert moved["id"] != old["id"]  # Do not modify extraction results in place.
+
+
+@pytest.mark.parametrize(("old", "incoming"), [
+    ([_stored_change(1), _stored_change(50)], [_stored_change(100)]),
+    ([_stored_change(1)], [_stored_change(50), _stored_change(100)]),
+    ([_stored_change(1)], [_stored_change(50, quote="Continue on another device!")]),
+    ([_stored_change(1)], [_stored_change(50, rid="release-2")]),
+    # Another quote occupies the old or new span and therefore its generated ID.
+    ([_stored_change(1)], [_stored_change(1, quote="Continue on another device!"), _stored_change(50)]),
+    ([_stored_change(1), _stored_change(50, quote="Continue on another device!")], [_stored_change(50)]),
+])
+def test_merge_does_not_reassign_ambiguous_or_conflicting_ids(tmp_path, old, incoming):
+    change_store.write_changes("qoder", old, tmp_path)
+    change_store.merge_for_releases(
+        "qoder", {"release-1", "release-2"}, incoming, overrides={}, root=tmp_path,
+    )
+    assert change_store.read_changes("qoder", tmp_path) == sorted(incoming, key=lambda row: row["id"])
+
+
+def test_merge_moved_quote_honors_human_edits_and_overrides(tmp_path):
+    old, moved = _stored_change(1), _stored_change(50)
+    old["review"] = {"status": "human", "by": "author"}
+    old["title"] = "已审核的标题"
+    change_store.write_changes("qoder", [old], tmp_path)
+    change_store.merge_for_releases("qoder", {"release-1"}, [moved], overrides={}, root=tmp_path)
+    assert change_store.read_changes("qoder", tmp_path) == [
+        {**old, "quote_span": moved["quote_span"], "llm": moved["llm"]}
+    ]
+
+    for target in (old, moved):
+        change_store.write_changes("qoder", [_stored_change(1)], tmp_path)
+        overrides = {target["id"]: {"title": "人工修订的标题"}}
+        change_store.merge_for_releases("qoder", {"release-1"}, [moved], overrides=overrides, root=tmp_path)
+        [row] = change_store.read_changes("qoder", tmp_path)
+        assert row["id"] == target["id"] and row["title"] == "人工修订的标题"
+        assert row["quote_span"] == moved["quote_span"]
+        assert row["review"]["status"] == "human"
 
 
 def test_process_products_incremental_skip_and_release_id_filter(tmp_path):

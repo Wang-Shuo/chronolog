@@ -1,10 +1,11 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import { brandSrc } from "../../lib/brand";
 import ChangeItem from "../../components/ChangeItem.astro";
 import DiffusionChart from "../../components/DiffusionChart.astro";
 import { firstKey, loadSiteData } from "../../lib/data";
 import type { Capability } from "../../lib/data";
-import { FORM_LABELS, href } from "../../lib/format";
+import { FORM_LABELS, href, renderInlineCode } from "../../lib/format";
 
 export function getStaticPaths() {
   const data = loadSiteData();
@@ -20,6 +21,7 @@ interface Props {
 
 const { cap } = Astro.props;
 const data = loadSiteData();
+const label = cap.name_zh === cap.name ? cap.name : cap.name_zh + " · " + cap.name;
 const groupName = data.groupsById.get(cap.group)?.name ?? cap.group;
 
 const applicableProducts = data.products.filter((p) => cap.forms.includes(p.form));
@@ -48,11 +50,9 @@ const recentChanges = allChanges.slice(0, 40);
 ---
 
 <BaseLayout
-  title={`${cap.name}（${cap.name_zh}）`}
+  title={label}
   description={`${cap.name_zh}：${cap.definition}`}
   activeNav="capabilities"
-  runningLeft={`能力档案 · ${groupName} · ${cap.tier === "core" ? "核心层" : "扩展层"}`}
-  runningRight={`${firstRows.length}/${applicableProducts.length} 个适用产品已有记录 · 累计 ${allChanges.length} 条变化`}
   canonicalPath={`/capabilities/${cap.id}`}
 >
   <aside slot="rail" class="rail" aria-label="能力页目录">
@@ -60,8 +60,8 @@ const recentChanges = allChanges.slice(0, 40);
       <h2>本页</h2>
       <ol>
         <li><a href="#def">判定标准</a></li>
-        <li><a href="#fig1">图 1　扩散时间线</a></li>
-        <li><a href="#firsts">表 1　首次公告明细</a></li>
+        <li><a href="#fig1">首次公告时间线</a></li>
+        <li><a href="#firsts">首次公告明细</a></li>
         <li><a href="#evolution">近期演进（{recentChanges.length}）</a></li>
       </ol>
       <h2>同组能力</h2>
@@ -71,7 +71,7 @@ const recentChanges = allChanges.slice(0, 40);
           .map((c) => (
             <li>
               <a href={href(`/capabilities/${c.id}`)} aria-current={c.id === cap.id ? "page" : undefined}>
-                {c.name}（{c.name_zh}）
+                {c.name_zh}
               </a>
             </li>
           ))}
@@ -80,11 +80,10 @@ const recentChanges = allChanges.slice(0, 40);
   </aside>
 
   <div class="opening" id="def">
-    <h1>
-      {cap.name} · {cap.name_zh}
-    </h1>
+    <nav class="crumb"><a href={href("/capabilities")}>能力对比</a> / {groupName}</nav>
+    <h1>{label}</h1>
     <p class="lede">{cap.definition}</p>
-    <dl class="kv-list">
+    <details class="source-info"><summary>适用范围与判定标准</summary><dl class="kv-list">
       <dt>所属分组</dt>
       <dd>
         {groupName}（{cap.tier === "core" ? "核心层" : "扩展层"}）
@@ -101,14 +100,14 @@ const recentChanges = allChanges.slice(0, 40);
           <dd>{cap.aliases.join("、")}</dd>
         </>
       )}
-    </dl>
+    </dl></details>
   </div>
 
   <section id="fig1">
     <DiffusionChart
       capability={cap}
       rows={firstRows}
-      figureLabel="图 1"
+
       endDate={data.latestReleaseDate}
     />
   </section>
@@ -117,75 +116,28 @@ const recentChanges = allChanges.slice(0, 40);
     <h2 class="sec" id="firsts-h">首次公告与覆盖状态</h2>
     <p class="sec-sub">
       适用产品 {applicableProducts.length} 个，其中 {firstRows.filter((r) => r.record.status === "confirmed").length} 个有确认首次公告日，
-      {firstRows.filter((r) => r.record.status === "pre_coverage").length} 个标记为覆盖前，{missingProducts.length} 个暂未见官方公告。
+      {firstRows.filter((r) => r.record.status === "pre_coverage").length} 个首发未知，{missingProducts.length} 个暂未见官方公告。
     </p>
-    <div class="table-wrap">
-      <table class="three">
-        <thead>
-          <tr>
-            <th>产品</th>
-            <th>形态</th>
-            <th>状态 / 日期</th>
-            <th style="text-align:left">证据与审校依据</th>
-          </tr>
-        </thead>
-        <tbody>
-          {firstRows.map(({ product, record }) => {
-            const ch = record.change_id ? data.changesById.get(record.change_id) : undefined;
-            const rel = ch ? data.releasesById.get(ch.release_id) : undefined;
-            const anchor = ch ? href(`/releases/${ch.release_id}#${ch.id}`) : undefined;
-            return (
-              <tr>
-                <td style="text-align:left;white-space:nowrap">
-                  <b class="prod-bar" style={`background:${product.color}`}></b>
-                  <a href={href(`/products/${product.id}`)} style="color:var(--ink);font-weight:600">
-                    {product.name}
-                  </a>
-                </td>
-                <td style="white-space:nowrap;color:var(--ink-3)">{FORM_LABELS[product.form]}</td>
-                <td style="white-space:nowrap">
-                  {record.status === "confirmed" ? (
-                    <strong>{record.date}</strong>
-                  ) : (
-                    <span class="c-pre">覆盖前（最早见 {record.date}）</span>
-                  )}
-                </td>
-                <td style="text-align:left">
-                  {ch && anchor && (
-                    <div>
-                      <a href={anchor}>{ch.title}</a>
-                      {rel && (
-                        <>
-                          {" "}
-                          <a href={rel.url} target="_blank" rel="noopener noreferrer" style="font-size:12.5px">
-                            [官方原文]
-                          </a>
-                        </>
-                      )}
-                    </div>
-                  )}
-                  {record.note && <div style="font-size:13px;color:var(--ink-3);margin-top:2px">{record.note}</div>}
-                </td>
-              </tr>
-            );
-          })}
-          {missingProducts.map((product) => (
-            <tr>
-              <td style="text-align:left;white-space:nowrap">
-                <b class="prod-bar" style={`background:${product.color}`}></b>
-                <a href={href(`/products/${product.id}`)} style="color:var(--ink-2)">
-                  {product.name}
-                </a>
-              </td>
-              <td style="white-space:nowrap;color:var(--ink-3)">{FORM_LABELS[product.form]}</td>
-              <td class="c-none">—</td>
-              <td style="text-align:left;color:var(--ink-3);font-size:13px">
-                自 {product.coverage.start} 起的归档中暂未见官方公告
-              </td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
+    <div class="evidence">
+      {firstRows.map(({product,record}) => {
+        const ch = record.change_id && data.changesById.get(record.change_id);
+        const rel = ch && data.releasesById.get(ch.release_id);
+        return <article>
+          <header>
+            <a href={href("/products/"+product.id)}>
+              <img src={brandSrc(product.id)} width="21" height="21" alt="" />{product.name}
+            </a>
+            <span>{FORM_LABELS[product.form]}</span>
+            <time>{record.status === "confirmed" ? record.date : "首发未知 · 最早见 " + record.date}</time>
+          </header>
+          {ch && <a class="title" href={href(`/releases/${ch.release_id}#${ch.id}`)} set:html={renderInlineCode(ch.title)} />}
+          {rel && <a class="origin" href={rel.url} target="_blank" rel="noopener noreferrer">官方原文 ↗</a>}
+          {record.note && <p>{record.note}</p>}
+        </article>;
+      })}
+      {missingProducts.length > 0 && <article><h3>暂无公告</h3>
+        {missingProducts.map(p => <a class="missing" href={href("/products/"+p.id)}>{p.name} · 自 {p.coverage.start} 起收录</a>)}
+      </article>}
     </div>
   </section>
 
@@ -195,7 +147,7 @@ const recentChanges = allChanges.slice(0, 40);
       按时间倒序展示最近 {recentChanges.length} 条（归档共 {allChanges.length} 条）
     </p>
     <div>
-      {recentChanges.map((ch, idx) => {
+      {recentChanges.map((ch) => {
         const prod = data.productsById.get(ch.product);
         const rel = data.releasesById.get(ch.release_id);
         return prod && rel ? (
@@ -204,10 +156,31 @@ const recentChanges = allChanges.slice(0, 40);
             product={prod}
             release={rel}
             capabilitiesById={data.capabilitiesById}
-            index={idx + 1}
           />
         ) : null;
       })}
     </div>
   </section>
 </BaseLayout>
+
+<style>
+  .evidence { border:1px solid var(--line); border-radius:15px; margin-top:18px }
+  .evidence article { padding:19px 22px; overflow-wrap:anywhere }
+  .evidence article+article { border-top:1px solid var(--line) }
+  .evidence header, .evidence header a { display:flex; align-items:center; gap:10px; flex-wrap:wrap }
+  .evidence header { font-size:13px; color:var(--muted); margin-bottom:7px }
+  .evidence header a { font-size:15px; font-weight:620; color:var(--ink) }
+  .evidence header a:hover,.title { color:var(--blue) }
+  .evidence time { margin-left:auto }
+  .origin,.evidence p,.missing { font-size:13px; color:var(--muted) }
+  .evidence p { margin-top:6px }
+  .origin { margin-left:10px; white-space:nowrap }
+  .origin:hover,.missing:hover { color:var(--blue) }
+  .missing { margin:8px 22px 0 0; display:inline-block }
+  @media(max-width:600px) {
+    .evidence article { padding:16px }
+    .evidence header { gap:6px }
+    .evidence time { margin:0; width:100% }
+    .title { font-size:14px }
+  }
+</style>

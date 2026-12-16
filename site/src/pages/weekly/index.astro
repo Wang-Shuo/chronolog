@@ -1,47 +1,80 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import { ArrowRight, Rss } from "lucide-astro";
 import { loadSiteData } from "../../lib/data";
-import { formatRange, href } from "../../lib/format";
+import { brandSrc } from "../../lib/brand";
+import { href, formatRange, renderInlineCode } from "../../lib/format";
 
-const data = loadSiteData();
+const [latest,...archive] = loadSiteData().weeklyIssues;
 ---
-
-<BaseLayout
-  title="周报归档"
-  description="ChronoLog 每周一期的 AI 编程工具与助手能力周报归档。"
-  activeNav="weekly"
-  runningLeft="周报归档"
-  runningRight={`共 ${data.weeklyIssues.length} 期`}
-  canonicalPath="/weekly"
-  wide
->
-  <div class="opening full">
-    <h1>周报归档</h1>
-    <p class="lede">
-      每周一出版一期，覆盖上周一至周日全部 22 个追踪产品的官方公告，精选 5–10 条核心变化配原文引注与署名编者按。
-    </p>
-  </div>
-
-  <section aria-label="期次列表">
-    <ul class="release-list">
-      {data.weeklyIssues.map((issue) => (
-        <li>
-          <span class="r-date">{issue.published}</span>
-          <div>
-            <a href={href(`/weekly/${issue.week}`)} style="font-weight:600;color:var(--ink)">
-              第 {issue.issue_number} 期：{issue.headline}
+<BaseLayout title="每周精选" activeNav="weekly" description="从 AI 工具的官方公告中精选每周值得注意的变化，附原文、能力时间线与编者点评。" canonicalPath="/weekly" wide>
+  <div class="weekly">
+    <h1>每周精选</h1>
+    <p class="lede">从一周的官方公告中选出值得细读的变化，附原文与编者点评。</p>
+    {latest && <>
+      <article class="weekly-cover">
+        <img src={href("/observatory.webp")} alt=""/>
+        <div>
+          <p class="issue-num">第 {String(latest.issue_number).padStart(2,"0")} 期 <span>·</span> {formatRange(...latest.range)}</p>
+          <h2><a href={href("/weekly/"+latest.week)}>{latest.headline}</a></h2>
+          <a class="solid-btn" href={href("/weekly/"+latest.week)}>阅读本期 <ArrowRight size={16}/></a>
+        </div>
+      </article>
+      <div class="weekly-content">
+        <section><h2>本期要点</h2>
+          {latest.items.map(({product,change}) =>
+            <a class="bullet" href={href(`/releases/${change.release_id}#${change.id}`)}>
+              <strong><img src={brandSrc(product.id)} width="23" height="23" alt="" />{product.name}</strong>
+              <span set:html={renderInlineCode(change.title)} />
+              <ArrowRight size={15}/>
             </a>
-            <div class="meta" style="margin-top:4px">
-              <span>{issue.week}</span>
-              <span>{formatRange(issue.range[0], issue.range[1])}</span>
-              <span>{issue.items.length} 条要点</span>
-            </div>
-          </div>
-          <span class="r-count">
-            <a href={href(`/weekly/${issue.week}`)}>阅读全文 →</a>
-          </span>
-        </li>
-      ))}
-    </ul>
-  </section>
+          )}
+        </section>
+        <aside>
+          <p>编者按 · {latest.editorial_author}</p>
+          <h3><a href={href("/weekly/"+latest.week+"#editorial")}>{latest.editorial_title}</a></h3>
+          <a href={href("/weekly/"+latest.week+"#editorial")} class="text-link">阅读观点 <ArrowRight size={15}/></a>
+          <hr/>
+          <button class="outline-btn" data-subscribe><Rss size={16}/>通过 RSS 订阅</button>
+        </aside>
+      </div>
+    </>}
+    {archive.length > 0 && <section>
+      <h2 class="sec">往期周报</h2>
+      {archive.map(issue => <a class="bullet" href={href("/weekly/"+issue.week)}>
+        <time>{issue.published}</time><span>{issue.headline}</span><ArrowRight size={16}/>
+      </a>)}
+    </section>}
+    {!latest && <p class="scope">第一期正在准备中。</p>}
+  </div>
 </BaseLayout>
+<style>
+  .weekly-cover { isolation:isolate; position:relative; overflow:hidden; margin:28px 0 35px; padding:38px 42px; border-radius:18px; background:#eaf4ff }
+  .weekly-cover img { height:100%; position:absolute; right:0; top:0; z-index:-2 }
+  .weekly-cover::before { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(90deg,#eaf4ff 35%,#eaf4ffe6 50%,transparent 75%) }
+  .issue-num { display:flex; align-items:center; gap:10px; color:#2855ae; font-size:14px; font-weight:560 }
+  .weekly-cover h2 { max-width:56%; font-size:clamp(23px,2.2vw,30px); line-height:1.55; margin:12px 0 24px }
+  .weekly-content { display:grid; grid-template-columns:1fr 300px; gap:56px; align-items:start }
+  .weekly-content h2 { margin-bottom:8px }
+  .bullet { display:grid; grid-template-columns:156px 1fr 16px; font-size:15px; gap:16px; align-items:center; padding:20px 0; border-bottom:1px solid var(--line) }
+  .bullet strong { display:flex; gap:10px; align-items:center; font-weight:600 }
+  .bullet :global(svg) { color:var(--muted) }
+  aside { border:1px solid var(--line); border-radius:var(--radius); padding:24px }
+  aside p { font-size:13px; color:var(--muted) }
+  aside h3 { margin:14px 0; line-height:1.6; font-size:19px }
+  hr { margin:22px 0; border:0; border-top:1px solid var(--line) }
+  @media(max-width:950px) {
+    .weekly-content { grid-template-columns:1fr; gap:24px }
+    .weekly-cover { padding:24px }
+    .weekly-cover h2 { max-width:65% }
+    .weekly-cover::before { background:linear-gradient(90deg,#eaf4ff 20%,#eaf4ffe6 48%,transparent 84%) }
+  }
+  @media(max-width:670px) {
+    .weekly-cover { padding:20px 20px 110px; margin-bottom:26px }
+    .weekly-cover h2 { font-size:21px; margin:9px 0 18px; max-width:none }
+    .weekly-cover img { top:auto; bottom:0; height:145px }
+    .weekly-cover::before { background:linear-gradient(to top,transparent 78px,#eaf4ff 145px) }
+    .bullet { grid-template-columns:1fr auto; gap:8px; padding:15px 0 }
+    .bullet span { grid-row:2; grid-column:span 2 }
+  }
+</style>

@@ -1,116 +1,354 @@
 ---
+import {
+  Blocks, Brain, Check, ChevronDown, ChevronLeft, ChevronRight, CodeXml, GitPullRequest, Link2, ListChecks,
+  Search, SearchX, ShieldCheck, SlidersHorizontal, Sparkles, UsersRound, Wrench, X,
+} from "lucide-astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import MatrixTable from "../../components/MatrixTable.astro";
-import { loadSiteData } from "../../lib/data";
-import { FORM_LABELS, FORM_ORDER } from "../../lib/format";
+import { brandSrc } from "../../lib/brand";
+import { firstKey, loadSiteData } from "../../lib/data";
+import { FORM_LABELS, FORM_ORDER, href } from "../../lib/format";
 
 const data = loadSiteData();
-
-// Order products by form so columns cluster cleanly by product morphology.
-const formRank = new Map<string, number>(FORM_ORDER.map((f, i) => [f, i]));
-const orderedProducts = [...data.products].sort((a, b) => {
-  const fa = formRank.get(a.form) ?? 99;
-  const fb = formRank.get(b.form) ?? 99;
-  return fa !== fb ? fa - fb : a.name.localeCompare(b.name);
-});
-
-const formCounts = new Map<string, number>();
-for (const p of orderedProducts) {
-  formCounts.set(p.form, (formCounts.get(p.form) ?? 0) + 1);
-}
-
-const confirmedCount = [...data.matrixFirstsByKey.values()].filter((f) => f.status === "confirmed").length;
-const preCount = [...data.matrixFirstsByKey.values()].filter((f) => f.status === "pre_coverage").length;
+const initial = ["claude-code", "codex-cli", "cursor"];
+const groupIcons: Record<string, typeof Blocks> = {
+  planning: ListChecks, delegation: UsersRound, context: Brain, extensibility: Blocks,
+  governance: ShieldCheck, models: Sparkles, tools: Wrench, delivery: GitPullRequest, editor: CodeXml,
+};
+const groups = data.groups.map(group => ({
+  ...group,
+  Icon: groupIcons[group.id] ?? Blocks,
+  items: data.capabilities.filter(cap => cap.group === group.id),
+}));
 ---
 
 <BaseLayout
-  title="能力矩阵"
-  description="60 项 AI 产品能力 × 22 个追踪产品的首次官方公告月份对照矩阵。"
+  title="能力对比"
+  description={`对比 ${data.products.length} 款 AI 产品的 ${data.capabilities.length} 项能力，查看首次公告日期，查阅原始证据。`}
   activeNav="capabilities"
-  runningLeft={`能力 × 产品矩阵　${data.capabilities.length} 项能力 × ${data.products.length} 个产品`}
-  runningRight={`已确认 ${confirmedCount} 格 · 覆盖前 ${preCount} 格`}
   canonicalPath="/capabilities"
   wide
 >
-  <div class="opening full">
-    <h1>能力 × 产品矩阵</h1>
-    <p class="lede">
-      每个格子展示该产品官方公告中首次出现该能力的月份，点击直达对应发布页的逐字原文锚点。核心层 30 项默认展开，扩展层 30 项可在下方展开。
-    </p>
-    <p class="scope">
-      口径说明：日期为官方公告日期，不代表实际上线日期，也不代表产品之间存在因果关系；空白表示该能力不适用于对应产品形态，“—”表示适用但暂未见官方公告，“覆盖前”表示早于该产品的归档起点或首发未收录于追踪来源。
-    </p>
-  </div>
+  <div class="compare" data-defaults={initial.join(",")}>
+    <header class="intro">
+      <h1>能力对比</h1>
+      <div class="actions">
+        <button id="copy-view" class="button" type="button" aria-label="复制对比链接">
+          <Link2 size={16} /><span aria-live="polite">复制链接</span>
+        </button>
+        <button id="choose" class="button primary" type="button" aria-haspopup="dialog">
+          <SlidersHorizontal size={16} />选择产品 <span id="selection-size">{initial.length}</span>
+        </button>
+      </div>
+      <p>从 {data.products.length} 款产品的官方公告中，查找 {data.capabilities.length} 项能力的首次记录。</p>
+    </header>
 
-  <div class="filter-bar" role="group" aria-label="按产品形态筛选列">
-    <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">
-      全部形态（{orderedProducts.length}）
-    </button>
-    {FORM_ORDER.map((form) => (
-      <button type="button" class="filter-btn" data-filter={form} aria-pressed="false">
-        {FORM_LABELS[form]}（{formCounts.get(form) ?? 0}）
-      </button>
-    ))}
-  </div>
-
-  <section id="core" aria-labelledby="core-h" style="margin-top:16px">
-    <h2 class="sec" id="core-h">核心层能力（{data.coreCapabilities.length} 项）</h2>
-    <p class="sec-sub">按 9 个能力分组排列，行内最早公告月份以对应产品线路色标出</p>
-    <MatrixTable
-      capabilities={data.coreCapabilities}
-      products={orderedProducts}
-      firstsByKey={data.matrixFirstsByKey}
-      changesById={data.changesById}
-      groupsById={data.groupsById}
-      groupRows
-      stickyFirstCol
-    />
-    <div class="legend">
-      <span>
-        <span class="c-first" style="background:#2d2d2d;color:#ffffff">2025-09</span>　本行最早公告，填入产品线路色
-      </span>
-      <span><span class="c-pre">覆盖前</span>　早于归档起点或未见首发</span>
-      <span><span class="c-none">—</span>　适用形态，暂未见公告</span>
-      <span>空白　该能力不适用于该产品形态</span>
+    <div class="filters">
+      <label class="field search">
+        <Search size={17} />
+        <input id="find-cap" aria-label="搜索能力或别名" type="search" placeholder="搜索能力或别名，如 MCP" maxlength="100" />
+      </label>
+      <label class="field group-filter">
+        <select id="select-group" aria-label="能力分组">
+          <option value="">全部分组</option>
+          {groups.map(group => <option value={group.id}>{group.name}</option>)}
+        </select>
+        <ChevronDown size={16} />
+      </label>
+      <label class="diff" title="仅显示部分产品有记录、部分暂无公告或不适用的能力">
+        <input type="checkbox" role="switch" id="differences" />
+        <span></span>只看差异
+      </label>
     </div>
-  </section>
-
-  <details class="tier-toggle" id="extended">
-    <summary>
-      扩展层能力（{data.extendedCapabilities.length} 项）
-      <span>点击展开完整对照</span>
-    </summary>
-    <div style="margin-top:14px">
-      <MatrixTable
-        capabilities={data.extendedCapabilities}
-        products={orderedProducts}
-        firstsByKey={data.matrixFirstsByKey}
-        changesById={data.changesById}
-        groupsById={data.groupsById}
-        groupRows
-        stickyFirstCol
-      />
+    <p class="explain" id="diff-explanation" hidden>仅显示部分产品有记录，其他产品暂无公告或不适用的能力。</p>
+    <div class="grid-wrap" tabindex="0" role="region" aria-label="能力对比表，可滚动查看" style={`--columns:${initial.length}`}>
+      <table aria-label="各产品首次公告日期及收录状态">
+        <thead>
+          <tr>
+            <th scope="col" class="row-name">
+              <span class="name-label">能力名称</span>
+              <span id="result-size" aria-live="polite">{data.capabilities.length} 项</span>
+              <div class="scroll-nav" hidden>
+                <button type="button" class="icon-btn" aria-label="查看左侧产品"><ChevronLeft size={17} /></button>
+                <button type="button" class="icon-btn" aria-label="查看右侧产品"><ChevronRight size={17} /></button>
+              </div>
+            </th>
+            {data.products.map(p => (
+              <th scope="col" data-product={p.id} hidden={!initial.includes(p.id)}>
+                <a class="product" href={href(`/products/${p.id}`)}>
+                  <img src={brandSrc(p.id)} width="24" height="24" alt="" />{p.name}
+                </a>
+              </th>
+            ))}
+          </tr>
+        </thead>
+        {groups.map(({ id, name, Icon, items }) => (
+          <tbody data-group={id}>
+            <tr class="group">
+              <th scope="rowgroup" colspan={initial.length + 1}>
+                <span><Icon size={16} />{name}</span>
+              </th>
+            </tr>
+            {items.map(cap => (
+              <tr data-keywords={[cap.name_zh, cap.name, cap.id, ...(cap.aliases ?? [])].join(" ")}>
+                <th scope="row" class="row-name">
+                  <a href={href(`/capabilities/${cap.id}`)} title={cap.definition}>
+                    {cap.name_zh}
+                    {cap.name !== cap.name_zh && <small>{cap.name}</small>}
+                  </a>
+                </th>
+                {data.products.map(p => {
+                  const hidden = !initial.includes(p.id);
+                  if (!cap.forms.includes(p.form)) return <td hidden={hidden} class="na">不适用</td>;
+                  const rec = data.matrixFirstsByKey.get(firstKey(cap.id, p.id));
+                  if (!rec) return <td hidden={hidden} class="missing">暂无公告</td>;
+                  const change = rec.change_id && data.changesById.get(rec.change_id);
+                  const target = change ? href(`/releases/${change.release_id}#${change.id}`) : href(`/capabilities/${cap.id}`);
+                  const dated = rec.status === "confirmed" && rec.date;
+                  return (
+                    <td hidden={hidden} class="record">
+                      <a href={target} title={change ? change.title : rec.note}>
+                        {dated ? <time datetime={dated}>{dated.slice(0, 7)}<span>{dated.slice(7)}</span></time> : <span class="unknown">首发未知</span>}
+                      </a>
+                    </td>
+                  );
+                })}
+              </tr>
+            ))}
+          </tbody>
+        ))}
+      </table>
+      <div id="no-results" hidden>
+        <SearchX size={28} />
+        <strong>没有匹配的能力</strong>
+        <button class="button" type="button" id="reset-filters">清除筛选</button>
+      </div>
     </div>
-  </details>
+    <p class="explain">
+      点击日期或「首发未知」可查阅证据。「首发未知」表示已见相关记录，但未收录首次公告。「暂无公告」不代表产品不支持该能力。
+      日期为公告日，不代表上线时间或因果关系。<a href={href("/about")}>了解收录规则</a>
+    </p>
+
+    <dialog id="product-picker" aria-labelledby="pick-title">
+      <form method="dialog">
+        <div class="dialog-heading">
+          <h2 id="pick-title">选择对比产品</h2>
+          <button type="button" id="use-following" hidden>仅选关注</button>
+          <button type="button" class="close" aria-label="关闭"><X size={20} /></button>
+        </div>
+        <div class="dialog-search">
+          <label class="field search">
+            <Search size={17} />
+            <input id="find-product" type="search" aria-label="搜索产品或厂商" placeholder="搜索产品或厂商" />
+          </label>
+          <button type="button" id="all-products" class="button">全选</button>
+        </div>
+        <div class="choices">
+          {FORM_ORDER.map(form => (
+            <div data-form={form}>
+              <div class="form-label">
+                <strong>{FORM_LABELS[form]}</strong>
+                <button type="button" class="only-group">仅选这组</button>
+              </div>
+              <div class="options">
+                {data.products.filter(p => p.form === form).map(p => (
+                  <label data-match={[p.name, p.vendor, p.id, ...(p.aliases ?? [])].join(" ")}>
+                    <img src={brandSrc(p.id)} width="20" height="20" alt="" />
+                    {p.name}
+                    <input type="checkbox" name="product" value={p.id} checked={initial.includes(p.id)} />
+                    <span><Check size={13} stroke-width={3} /></span>
+                  </label>
+                ))}
+              </div>
+            </div>
+          ))}
+          <p id="no-products" hidden>未找到匹配产品</p>
+        </div>
+        <div class="dialog-actions">
+          <button type="button" class="restore">恢复默认</button>
+          <button type="button" class="button cancel">取消</button>
+          <button type="submit" class="button primary" id="apply-products">对比 {initial.length} 款产品</button>
+        </div>
+      </form>
+    </dialog>
+  </div>
 
   <script>
-    (() => {
-      const buttons = Array.from(document.querySelectorAll<HTMLButtonElement>(".filter-btn"));
-      const applyFilter = (form: string) => {
-        buttons.forEach((btn) => {
-          btn.setAttribute("aria-pressed", btn.dataset.filter === form ? "true" : "false");
-        });
-        document.querySelectorAll<HTMLElement>("table.matrix-full [data-form]").forEach((cell) => {
-          cell.style.display = form === "all" || cell.dataset.form === form ? "" : "none";
-        });
-        document.querySelectorAll<HTMLTableRowElement>("table.matrix-full tbody tr[data-cap-forms]").forEach((row) => {
-          const forms = (row.dataset.capForms || "").split(",");
-          row.style.display = form === "all" || forms.includes(form) ? "" : "none";
-        });
-      };
-      buttons.forEach((btn) => {
-        btn.addEventListener("click", () => applyFilter(btn.dataset.filter || "all"));
-      });
-    })();
+    import "../../scripts/compare";
   </script>
 </BaseLayout>
+
+<style>
+  .compare {
+    --ring: color-mix(in srgb, var(--blue) 12%, transparent);
+    --wash: color-mix(in srgb, var(--blue) 5%, white);
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .compare button:disabled { opacity: .5; cursor: default; }
+  .compare .explain a { color: var(--blue); }
+  .intro { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 8px 16px; }
+  .intro p { grid-column: 1 / -1; margin: 0; color: var(--muted); font-size: 15px; }
+  .actions, .filters, .dialog-actions, .dialog-search, .dialog-heading, .form-label {
+    display: flex; align-items: center; gap: 10px;
+  }
+  .compare .button, .field {
+    display: inline-flex; align-items: center; gap: 8px; height: 40px;
+    color: var(--ink); background-color: white; border: 1px solid var(--line);
+    border-radius: 10px; font-weight: 500; white-space: nowrap;
+  }
+  .compare .button { padding: 0 15px; justify-content: center; transition: background-color .15s; }
+  .compare .button:hover:not(:disabled) { background-color: var(--soft); }
+  .compare .button.primary { color: white; background: var(--blue); border-color: transparent; font-weight: 600; }
+  .compare .button.primary:hover:not(:disabled) { background-color: var(--blue-hover); }
+  #selection-size { font-size: 12px; border-radius: 5px; min-width: 20px; padding: 1px 4px; background-color: #ffffff38; }
+  .filters { margin: 30px 0 16px; }
+  .field { min-width: 0; color: var(--muted); font-weight: 400; }
+  .field:focus-within { border-color: var(--blue); box-shadow: 0 0 0 3px var(--ring); }
+  .field :is(input, select) { min-width: 0; width: 100%; height: 100%; outline: none; border: 0; background: transparent; color: var(--ink); padding: 0; }
+  .field :global(svg) { flex: none; pointer-events: none; }
+  .field input::placeholder { color: var(--muted); }
+  .search { padding: 0 12px; width: 276px; }
+  .group-filter { position: relative; }
+  .group-filter select { appearance: none; padding: 0 36px 0 14px; }
+  .group-filter :global(svg) { position: absolute; right: 12px; }
+  .diff { margin-left: auto; cursor: pointer; display: inline-flex; position: relative; gap: 9px; align-items: center; white-space: nowrap; min-height: 40px; }
+  .diff input { opacity: 0; position: absolute; width: 100%; height: 100%; cursor: pointer; margin: 0; }
+  .diff span { background: #c3cad7; border-radius: 20px; width: 34px; height: 20px; display: grid; align-items: center; transition: background-color .15s; }
+  .diff span::after { content: ""; display: block; width: 16px; height: 16px; border-radius: 50%; margin-left: 2px; background-color: #fff; transition: transform .15s; }
+  .diff input:checked + span { background-color: var(--blue); }
+  .diff input:checked + span::after { transform: translateX(14px); }
+  .diff input:focus-visible + span { outline: 2px solid var(--blue); outline-offset: 3px; }
+  .diff:has(:disabled) { opacity: .5; }
+  .diff input:disabled { cursor: not-allowed; }
+  .explain { margin: 16px 0 0; font-size: 13px; line-height: 1.75; color: var(--muted); }
+  #diff-explanation { margin: -4px 0 14px; }
+  .grid-wrap {
+    --name: clamp(208px, 25vw, 285px);
+    --min-col: 180px;
+    border: 1px solid var(--line); border-radius: 14px;
+    overflow: auto; max-height: 72dvh; min-height: 1px;
+    background-color: white; scroll-padding-top: 80px; scroll-padding-left: var(--name);
+  }
+  table {
+    width: 100%; min-width: calc(var(--name) + var(--min-col) * var(--columns)); table-layout: fixed;
+    border-collapse: separate; border-spacing: 0; text-align: center; font-variant-numeric: tabular-nums;
+  }
+  th, td { padding: 0; font-weight: 500; border-bottom: 1px solid var(--line); }
+  tbody:last-child tr:last-child > * { border-bottom: 0; }
+  .row-name {
+    width: var(--name); position: sticky; left: 0; z-index: 1; text-align: left;
+    border-right: 1px solid var(--line); background: white; overflow-wrap: anywhere;
+  }
+  thead th { position: sticky; z-index: 2; top: 0; background: white; height: 70px; padding: 8px; font-weight: 630; }
+  thead .row-name { z-index: 3; padding-left: 22px; }
+  #result-size { font-size: 13px; font-weight: 400; color: var(--muted); margin-left: 6px; }
+  .scroll-nav { float: right; display: flex; margin: -6px 4px -6px 0; }
+  .scroll-nav button { width: 31px; height: 31px; }
+  .product { font-size: 15px; display: inline-flex; justify-content: center; align-items: center; gap: 10px; line-height: 1.35; vertical-align: middle; }
+  .group th { text-align: left; background: var(--soft); }
+  .group span { position: sticky; left: 0; display: inline-flex; align-items: center; gap: 8px; vertical-align: middle; padding: 10px 22px; color: var(--ink); font-weight: 600; font-size: 13px; }
+  .group :global(svg) { color: var(--blue); }
+  tbody .row-name a { display: block; padding: 12px 22px; font-weight: 550; text-wrap: balance; }
+  tbody .row-name small { display: block; font-size: 12px; color: var(--muted); margin-top: 1px; font-weight: 400; }
+  td { height: 64px; }
+  tr[data-keywords]:is(:hover, :focus-within) > * { background-color: var(--wash); }
+  td.record a { display: inline-flex; align-items: center; width: 126px; gap: 9px; min-height: 40px; padding: 6px; white-space: nowrap; }
+  td.record a::before {
+    content: ""; flex: none; width: 14px; height: 14px; background: var(--blue);
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill-rule='evenodd' d='M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0M3.4 8.2l3 3a.9.9 0 0 0 1.3 0l5-5-1.25-1.25L7 9.3 4.65 6.95Z'/%3E%3C/svg%3E") center / contain no-repeat;
+  }
+  .unknown { color: var(--muted); font-weight: 400; font-size: 13px; }
+  td.record a:hover .unknown { color: var(--blue); }
+  .na, .missing { font-size: 13px; color: var(--muted); font-weight: 400; }
+  .na { background-image: repeating-linear-gradient(-45deg, transparent 0 5px, #61769a0b 5px 6px); }
+  #no-results { position: sticky; left: 0; display: grid; place-items: center; gap: 12px; padding: 54px 0; }
+  #no-results :global(svg) { color: var(--muted); }
+  #no-results strong { font-weight: 550; }
+  #no-results .button { font-size: 13px; color: var(--blue); }
+
+  dialog { width: min(560px, calc(100% - 28px)); max-width: none; margin: auto; color: var(--ink); padding: 0; border: 0; border-radius: 18px; box-shadow: 0 24px 80px #0e1a3e30; }
+  form { display: flex; flex-direction: column; max-height: min(82dvh, 740px); }
+  .dialog-heading, .form-label { justify-content: space-between; }
+  .dialog-heading { padding: 20px 24px 16px; }
+  .dialog-heading h2 { font-size: 20px; margin: 0; }
+  #use-following { margin-left: auto; font-size: 13px; color: var(--blue); padding: 6px 0; }
+  .dialog-heading .close { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 8px; color: var(--muted); }
+  .dialog-heading .close:hover { background: var(--soft); color: var(--ink); }
+  .dialog-search { padding: 0 24px 18px; border-bottom: 1px solid var(--line); }
+  .dialog-search .field { flex: 1; }
+  .choices { overflow: auto; padding: 0 24px 20px; overscroll-behavior: contain; }
+  .form-label { margin: 16px 0 8px; font-size: 13px; color: var(--muted); }
+  .form-label strong { font-weight: 550; }
+  .compare .only-group, .compare .restore { color: var(--blue); padding: 4px 0; }
+  .options { display: grid; grid-template-columns: repeat(2,minmax(0, 1fr)); gap: 8px; }
+  .options label {
+    display: flex; align-items: center; gap: 9px; padding: 11px; font-size: 13px;
+    border: 1px solid var(--line); border-radius: 10px; cursor: pointer; position: relative;
+  }
+  .options label:hover { background: var(--soft); }
+  .options label:has(:checked) { border-color: color-mix(in srgb, var(--blue) 40%, white); background: var(--wash); }
+  .options label:has(:focus-visible) { outline: 2px solid var(--blue); outline-offset: 2px; }
+  .options input { position: absolute; opacity: 0; width: 16px; height: 16px; right: 10px; margin: 0; cursor: pointer; }
+  .options span { margin-left: auto; width: 16px; height: 16px; flex-shrink: 0; display: grid; place-items: center; border-radius: 5px; border: 1px solid #c6cdd9; }
+  .options span :global(svg) { opacity: 0; }
+  .options :checked + span { background: var(--blue); color: white; border-color: transparent; }
+  .options :checked + span :global(svg) { opacity: 1; }
+  #no-products { text-align: center; margin: 48px 0 24px; color: var(--muted); }
+  .dialog-actions { padding: 16px 24px; border-top: 1px solid var(--line); }
+  .restore { margin-right: auto; }
+
+  @media (max-width: 820px) {
+    .grid-wrap { --name: 180px; --min-col: 124px; }
+    .product { flex-direction: column; gap: 4px; font-size: 13px; }
+    .product img { width: 22px; height: 22px; }
+    tr .row-name a, thead .row-name, .group span { padding-left: 14px; padding-right: 12px; }
+    .search { width: auto; flex: 1; }
+    td.record a { width: 108px; font-size: 13px; gap: 6px; }
+    td.record a::before { width: 12px; height: 12px; }
+  }
+  @media (max-width: 640px) {
+    .intro { gap: 10px 4px; }
+    .intro h1 { font-size: 25px; }
+    .intro p { font-size: 13px; }
+    .actions, .filters, .dialog-actions { gap: 8px; }
+    .compare .button { font-size: 13px; padding: 0 10px; height: 37px; gap: 6px; }
+    #copy-view { position: relative; width: 37px; }
+    #copy-view span { position: absolute; width: 1px; height: 1px; overflow: hidden; }
+    #copy-view.copied span { width: auto; height: auto; top: 100%; background: white; border-radius: 6px; color: var(--blue); padding: 3px 6px; }
+    .filters { flex-wrap: wrap; margin: 20px 0 10px; font-size: 13px; }
+    .filters .search { flex-basis: 100%; }
+    .search input { font-size: 16px; }
+    .search input::placeholder { font-size: 14px; }
+    .group-filter { height: 37px; }
+    .grid-wrap { --min-col: 75px; --name: clamp(100px, 28vw, 146px); border-radius: 12px; }
+    .product { font-size: 11px; overflow-wrap: anywhere; }
+    .product img { width: 20px; height: 20px; }
+    thead th { padding: 6px 3px; height: 68px; font-size: 13px; }
+    #result-size { display: block; margin: 1px 0 0; font-size: 12px; }
+    .row-name:has(.scroll-nav:not([hidden])) .name-label { display: none; }
+    .scroll-nav { float: none; margin: 1px 0 -5px -7px; gap: 6px; }
+    .group span { padding: 8px 10px; font-size: 12px; gap: 6px; }
+    tr .row-name a, thead .row-name { padding-left: 10px; padding-right: 6px; }
+    tbody .row-name a { font-size: 13px; }
+    tbody .row-name small { font-size: 10px; }
+    td { height: 56px; }
+    td.record a { width: 71px; font-size: 12px; padding: 4px 0; gap: 4px; }
+    td.record a::before { width: 11px; height: 11px; }
+    time span { display: none; }
+    .unknown, .na, .missing { font-size: 11px; }
+    .explain { font-size: 12px; }
+    .dialog-heading { padding: 14px 16px 12px; }
+    .dialog-search { padding: 0 16px 14px; }
+    .dialog-actions { padding: 12px 16px; font-size: 13px; }
+    .choices { padding: 0 16px 16px; }
+    .options { grid-template-columns: 1fr; }
+    form { max-height: 88dvh; }
+  }
+  @media (max-width: 360px) {
+    .intro h1 { font-size: 22px; }
+    .actions .primary :global(svg) { display: none; }
+  }
+  @media (scripting: none) {
+    .actions, .filters { display: none; }
+  }
+</style>

@@ -1,0 +1,299 @@
+---
+import { ArrowUpRight, Layers, Newspaper, Search, X } from "lucide-astro";
+---
+
+<dialog id="site-search" aria-label="全站搜索">
+  <div class="search-bar">
+    <Search size={21} aria-hidden="true" />
+    <input
+      type="search" role="combobox" autocomplete="off" autocapitalize="off" spellcheck="false"
+      aria-autocomplete="list" aria-expanded="true" aria-controls="search-results"
+      aria-label="搜索产品、能力或更新" placeholder="搜索产品、能力、更新或版本号" maxlength="120"
+      enterkeyhint="search"
+    />
+    <button type="button" aria-label="关闭搜索" data-close><X size={19} aria-hidden="true" /></button>
+  </div>
+  <div class="search-scroll">
+    <div id="search-results" role="listbox" aria-label="搜索结果"></div>
+    <div class="search-message" role="status"></div>
+    <button type="button" class="search-action" data-retry hidden>重新加载</button>
+    <button type="button" class="search-action" data-more hidden>显示更多结果</button>
+  </div>
+  <div class="search-keys" aria-hidden="true">
+    <span><kbd>↑</kbd><kbd>↓</kbd> 选择</span>
+    <span><kbd>↵</kbd> 打开</span>
+    <span><kbd>Esc</kbd> 关闭</span>
+  </div>
+  <template id="search-group">
+    <div role="group"><div class="group-title" aria-hidden="true"></div></div>
+  </template>
+  <template id="search-result">
+    <a role="option" tabindex="-1" aria-selected="false">
+      <span class="search-icon">
+        <img width="23" height="23" alt="" hidden />
+        <span class="cap-icon"><Layers size={19} aria-hidden="true" /></span>
+        <span class="issue-icon"><Newspaper size={19} aria-hidden="true" /></span>
+      </span>
+      <span class="search-copy"><strong></strong><small></small></span>
+      <ArrowUpRight size={16} aria-hidden="true" />
+    </a>
+  </template>
+</dialog>
+
+<script>
+  import { brandSrc } from "../lib/brand";
+  import { href } from "../lib/format";
+  import { archiveResults, catalogResults, indexArchive } from "../lib/search";
+  import type { Group } from "../lib/search";
+  import type { Catalog, SearchRelease } from "../pages/search-[part].json";
+
+  const dialog = document.querySelector<HTMLDialogElement>("#site-search")!;
+  const input = dialog.querySelector("input")!;
+  const list = dialog.querySelector<HTMLElement>("#search-results")!;
+  const scroll = dialog.querySelector<HTMLElement>(".search-scroll")!;
+  const status = dialog.querySelector<HTMLElement>(".search-message")!;
+  const more = dialog.querySelector<HTMLButtonElement>("[data-more]")!;
+  const retry = dialog.querySelector<HTMLButtonElement>("[data-retry]")!;
+  const rowTemplate = dialog.querySelector<HTMLTemplateElement>("#search-result")!;
+  const groupTemplate = dialog.querySelector<HTMLTemplateElement>("#search-group")!;
+
+  let catalog: Catalog | undefined;
+  let archive: ReturnType<typeof indexArchive> | undefined;
+  let loading = false;
+  let failed = false;
+  let extra = 0;
+  let pendingMoves = 0;
+  let pendingEnter = false;
+  let matches: Group[] = [];
+  let options: HTMLAnchorElement[] = [];
+  let current = -1;
+
+  function select(index: number, reveal = false) {
+    options[current]?.setAttribute("aria-selected", "false");
+    current = index;
+    const option = options[current];
+    if (!option) {
+      input.removeAttribute("aria-activedescendant");
+      return;
+    }
+    option.setAttribute("aria-selected", "true");
+    input.setAttribute("aria-activedescendant", option.id);
+    if (reveal) option.scrollIntoView({ block: "nearest" });
+  }
+
+  function render(keepPosition = false) {
+    const previous = keepPosition ? options[current]?.href : undefined;
+    const top = keepPosition ? scroll.scrollTop : 0;
+    const fragment = document.createDocumentFragment();
+    let truncated = false;
+    options = [];
+    for (const { label, items } of matches) {
+      if (!items.length) continue;
+      const group = groupTemplate.content.firstElementChild!.cloneNode(true) as HTMLElement;
+      group.setAttribute("aria-label", label);
+      group.querySelector(".group-title")!.textContent = label;
+      const count = (label === "更新记录" ? 12 : 4) + extra;
+      if (items.length > count) truncated = true;
+      for (const item of items.slice(0, count)) {
+        const row = rowTemplate.content.firstElementChild!.cloneNode(true) as HTMLAnchorElement;
+        const index = options.length;
+        row.id = `search-option-${index}`;
+        row.href = item.url;
+        row.querySelector("strong")!.textContent = item.title;
+        row.querySelector("small")!.textContent = item.meta;
+        if (item.product) {
+          const icon = row.querySelector("img")!;
+          icon.src = brandSrc(item.product);
+          icon.hidden = false;
+        } else {
+          row.classList.add(label === "周报" ? "is-issue" : "is-cap");
+        }
+        row.addEventListener("pointermove", () => select(index));
+        options.push(row);
+        group.append(row);
+      }
+      fragment.append(group);
+    }
+    list.replaceChildren(fragment);
+    select(previous ? Math.max(0, options.findIndex((a) => a.href === previous)) : 0);
+    scroll.scrollTop = top;
+    // A fast typist can navigate while the archive is still in flight.
+    if (options.length && (pendingMoves || pendingEnter)) {
+      const offset = pendingMoves % options.length;
+      select((options.length + offset) % options.length, true);
+      pendingMoves = 0;
+      if (pendingEnter) {
+        pendingEnter = false;
+        options[current].click();
+      }
+    } else if (!loading) {
+      pendingMoves = 0;
+      pendingEnter = false;
+    }
+    retry.hidden = !failed;
+    more.hidden = !truncated;
+    if (failed) status.textContent = catalog ? "更新记录加载失败，仍可搜索产品、能力和周报。" : "搜索暂时不可用，请检查网络后重试。";
+    else if (loading && (!catalog || input.value.trim())) status.textContent = catalog ? "正在搜索历史更新…" : "正在加载…";
+    else if (!options.length) status.textContent = "没有找到相关记录，试试产品名、能力名或版本号。";
+    else status.textContent = "";
+  }
+
+  async function loadPart<T>(part: string | number): Promise<T> {
+    const response = await fetch(href(`/search-${part}.json`));
+    if (!response.ok) throw new Error(`Search index: ${response.status}`);
+    return response.json();
+  }
+
+  // Opening the dialog only loads the small catalog. Fetch the archive once,
+  // after the first query, and always render the latest input when it arrives.
+  async function refresh(keepPosition = false) {
+    if (!dialog.open) return;
+    const query = input.value.trim();
+    matches = catalog ? catalogResults(catalog, query) : [];
+    if (archive && query) matches.push(...archiveResults(archive, query));
+    const needsLoad = !catalog || (query && !archive);
+    if (loading || failed || !needsLoad) {
+      render(keepPosition);
+      return;
+    }
+    loading = true;
+    render(keepPosition);
+    try {
+      if (!catalog) {
+        catalog = await loadPart<Catalog>("catalog");
+      } else {
+        const parts = await Promise.all(
+          Array.from({ length: catalog.parts }, (_, i) => loadPart<SearchRelease[]>(i)),
+        );
+        archive = indexArchive(catalog, parts.flat());
+      }
+    } catch {
+      failed = true;
+    } finally {
+      loading = false;
+      refresh(true);
+    }
+  }
+
+  function open() {
+    if (dialog.open || document.querySelector("dialog[open]")) return;
+    dialog.showModal();
+    input.value = "";
+    input.focus({ preventScroll: true });
+    extra = 0;
+    failed = false;
+    refresh();
+  }
+
+  input.addEventListener("input", () => {
+    pendingMoves = 0;
+    pendingEnter = false;
+    extra = 0;
+    // Remove stale options before the next keystroke or pointer event.
+    refresh();
+  });
+  input.addEventListener("keydown", (e) => {
+    if (!e.isComposing && e.key === "Escape") {
+      // The browser's native search input consumes the first Escape to clear the value.
+      e.preventDefault();
+      dialog.close();
+      return;
+    }
+    if (e.isComposing || !["ArrowDown", "ArrowUp", "Enter"].includes(e.key)) return;
+    e.preventDefault();
+    if (!options.length) {
+      if (loading) {
+        if (e.key === "Enter") pendingEnter = true;
+        else pendingMoves += e.key === "ArrowDown" ? 1 : -1;
+      }
+      return;
+    }
+    if (e.key === "Enter") options[current]?.click();
+    else select((current + (e.key === "ArrowDown" ? 1 : -1) + options.length) % options.length, true);
+  });
+  more.addEventListener("click", () => {
+    extra += 20;
+    input.focus({ preventScroll: true });
+    render(true);
+  });
+  retry.addEventListener("click", () => {
+    failed = false;
+    input.focus({ preventScroll: true });
+    refresh(true);
+  });
+
+  document.addEventListener("click", (e) => {
+    if (e.target instanceof Element && e.target.closest("[data-open-search]")) open();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.defaultPrevented || e.isComposing || e.altKey) return;
+    const editing = e.target instanceof HTMLElement && (e.target.isContentEditable || e.target.matches("input, textarea, select"));
+    if (((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") ||
+        (e.key === "/" && !editing && !e.metaKey && !e.ctrlKey)) {
+      e.preventDefault();
+      open();
+    }
+  });
+  dialog.addEventListener("click", (e) => {
+    if (e.target instanceof Element && e.target.closest("[data-close], a")) dialog.close();
+    if (e.target !== dialog) return;
+    const bounds = dialog.getBoundingClientRect();
+    if (e.clientX < bounds.left || e.clientX > bounds.right || e.clientY < bounds.top || e.clientY > bounds.bottom) dialog.close();
+  });
+  dialog.addEventListener("close", () => {
+    pendingMoves = 0;
+    pendingEnter = false;
+  });
+</script>
+
+<style>
+  :global(html:has(#site-search[open])) { overflow: hidden; }
+  #site-search {
+    --search-active: color-mix(in srgb, var(--blue) 7%, white);
+    width: min(640px, 94vw);
+    max-width: none;
+    max-height: min(680px, 79dvh);
+    margin: min(12dvh, 120px) auto 0;
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: 17px;
+    box-shadow: 0 18px 80px rgb(13 27 58 / 18%), 0 4px 20px rgb(13 27 58 / 6%);
+    color: var(--ink);
+    background: white;
+    overflow: hidden;
+  }
+  #site-search[open] { display: flex; flex-direction: column; }
+  #site-search::backdrop { background: rgb(19 32 57 / 24%); backdrop-filter: blur(3px); }
+  .search-bar { display: flex; align-items: center; flex: none; gap: 12px; padding: 14px 16px 14px 22px; border-bottom: 1px solid var(--line); color: var(--muted); }
+  .search-bar input { flex: 1; min-width: 0; padding: 4px 0; border: 0; background: transparent; font: inherit; color: var(--ink); font-size: 16px; outline: 0; }
+  .search-bar input::placeholder { color: var(--muted); }
+  .search-bar input::-webkit-search-cancel-button { display: none; }
+  .search-bar button { display: grid; place-items: center; width: 34px; height: 34px; color: var(--muted); padding: 0; background: var(--soft); border: 0; border-radius: 9px; cursor: pointer; }
+  .search-bar button:hover { color: var(--ink); }
+  .search-scroll { min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 4px 10px 12px; }
+  .group-title { padding: 13px 12px 6px; font-size: 12px; font-weight: 550; color: var(--muted); }
+  [role="option"] { display: flex; align-items: center; gap: 13px; padding: 9px 12px; min-height: 52px; border-radius: 10px; color: var(--ink); }
+  [role="option"][aria-selected="true"] { color: var(--blue); background: var(--search-active); }
+  [role="option"] > :last-child { opacity: 0; flex: none; }
+  [role="option"][aria-selected="true"] > :last-child { opacity: 1; }
+  .search-icon { width: 30px; height: 30px; flex: none; display: grid; place-items: center; }
+  .search-icon img { object-fit: contain; }
+  .search-icon img[hidden] { display: none; }
+  .search-icon span { display: none; color: var(--blue); }
+  .is-cap .cap-icon, .is-issue .issue-icon { display: grid; }
+  .search-copy { flex: 1; min-width: 0; }
+  .search-copy strong, .search-copy small { display: block; overflow-wrap: anywhere; }
+  .search-copy strong { font-size: 14px; font-weight: 550; line-height: 1.5; }
+  .search-copy small { color: var(--muted); font-size: 12px; line-height: 1.45; margin-top: 2px; }
+  .search-message:not(:empty) { padding: 28px 16px 18px; text-align: center; color: var(--muted); font-size: 14px; }
+  .search-action:not([hidden]) { display: block; margin: 6px auto; border: 0; padding: 8px 15px; border-radius: 8px; color: var(--blue); background: var(--search-active); font-size: 13px; cursor: pointer; }
+  .search-keys { display: flex; align-items: center; gap: 18px; flex: none; border-top: 1px solid var(--line); padding: 12px 22px; color: var(--muted); font-size: 12px; }
+  .search-keys kbd { display: inline-block; padding: 1px 4px; margin-right: 3px; min-width: 19px; text-align: center; font: inherit; line-height: 16px; background: var(--soft); border: 1px solid var(--line); border-radius: 4px; }
+  @media (max-width: 600px), (max-height: 560px) {
+    #site-search { margin-top: 3dvh; max-height: 92dvh; border-radius: 13px; }
+    .search-bar { padding: 11px 12px 11px 15px; gap: 9px; }
+    .search-keys { display: none; }
+    .search-scroll { padding-inline: 5px; }
+    [role="option"] { gap: 9px; padding-inline: 8px; }
+  }
+</style>

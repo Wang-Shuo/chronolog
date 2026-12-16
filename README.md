@@ -1,29 +1,44 @@
-# ChronoLog (v2)
+# ChronoLog · AI 产品更新雷达
 
-ChronoLog 追踪 AI 编程工具、Agent 编排层与通用 AI 助手的官方更新日志，沉淀为每周一期的中文周报与“能力 × 产品”矩阵。
+ChronoLog 集中追踪 22 款 AI 工具的官方公告。按产品、日期和变化类型筛选更新，关注常用产品，收藏版本，搜索历史引文，或用 60 项能力对比不同工具。每周精选保留独立的编辑视角和 RSS 订阅。
 
-- 产品定位与原则：[PRODUCT.md](PRODUCT.md)
+- [产品定位与收录规则](PRODUCT.md)
+- [界面设计与交互约定](DESIGN.md)
+- [产品与来源目录](data/products.yaml)
+- [能力定义](data/capabilities.yaml)
+
+## 本地体验
+
+使用 Node.js 22 维护版。进入默认开发地址 `http://localhost:4321/chronolog/`，也可以通过环境变量 `CHRONOLOG_BASE_PATH` 配置部署子路径。
+
+```bash
+npm --prefix site ci
+npm --prefix site run dev
+```
+
+`⌘ K`、`Ctrl K` 或 `/` 打开搜索。动态页支持 `?product=codex-cli&kind=expansion`，能力页支持 `/capabilities?products=claude-code,cursor&diff=1`。关注和收藏仅保存在当前浏览器。
+
+## 数据管道与原版建设记录
+
 - 重构决策日志：[docs/redesign-2026-12/decisions.md](docs/redesign-2026-12/decisions.md)
 - v2.0 实施计划：[docs/redesign-2026-12/implementation-plan.md](docs/redesign-2026-12/implementation-plan.md)
 - 优化版种子能力清单：[docs/redesign-2026-12/capabilities.md](docs/redesign-2026-12/capabilities.md)（注册表：[data/capabilities.yaml](data/capabilities.yaml)）
 - M2 模型评测与成本报告：[docs/redesign-2026-12/m2-eval-report.md](docs/redesign-2026-12/m2-eval-report.md)
 - M3 全量回填与冷启动审校报告：[docs/redesign-2026-12/m3-backfill-report.md](docs/redesign-2026-12/m3-backfill-report.md)（全量台账：[firsts-audit.md](docs/redesign-2026-12/firsts-audit.md)）
-- 视觉样张：[docs/redesign-2026-12/samples/a2-journal-lines.html](docs/redesign-2026-12/samples/a2-journal-lines.html)
-- 视觉设计系统规范：[DESIGN.md](DESIGN.md)（机器可读扩展：[`.impeccable/design.json`](.impeccable/design.json)）
 
 > v1（Quartz / Obsidian、45 个产品、按主题组织）完整冻结在 git tag `v1-quartz-final`。
 
-## 当前进度
+## v2 初次构建记录
 
 - **M0 清理与骨架**：完成。v1 产物与旧管道已移除，采集器迁至 `pipeline/collect/`，测试与 CI 已切换至 v2。
 - **M1 数据层**：完成。22 个产品的目录与覆盖说明见 [data/products.yaml](data/products.yaml)，原始发布记录存于 `data/releases/*.jsonl`（3,919 条），60 条能力全部审定为 `active`。
 - **M2 处理层与评测**：完成。实现 OpenAI 封装、磁盘缓存、Stage 1 抽取与硬约束守卫，在 50 条分层金标准上评测 5 组模型配置并定型为 `gpt-6-luna@medium`（能力精确率 98.9%、召回率 97.7%、语义陷阱 16/16、硬约束 100%）。详见 [m2-eval-report.md](docs/redesign-2026-12/m2-eval-report.md)。
 - **M3 全量回填与首次出现审核**：完成。3,919 条发布全量回填产出 **24,500 条变化**（`data/changes/*.jsonl`，0 报错，实测花费 $3.91），Stage 2（`gpt-6.2-sol@low`，实测 $3.05）结合冷启动审校定稿 **759 格** 首次出现矩阵（`data/firsts.yaml`：443 `confirmed` + 316 `pre_coverage`，0 未审候选）。详见 [m3-backfill-report.md](docs/redesign-2026-12/m3-backfill-report.md)。
-- **M4 Astro 站点与 A2 视觉系统**：完成。在 `site/` 构建零客户端 JS 为主的静态站（4,087 页，含 `/` 周报优先首页、`/weekly`、`/capabilities` 60×22 能力矩阵与形态筛选、60 个能力详情页、22 个产品页、3,919 个发布页 `#<change_id>` 锚点、`/about`、`/rss.xml`、`404.html` 及 v1 旧链接重定向）；产出设计系统规范 [DESIGN.md](DESIGN.md) 与 [.impeccable/design.json](.impeccable/design.json)；双视口（390px / 1440px）0 横向溢出，首页 2,686px（2.98 屏 ≤ 3 屏），全站 22 产品徽章及正文通过 WCAG AA（≥ 4.5:1），最大单文件 277.5 KB（< 1 MB）。
+- **M4 站点** 已完成，原周报优先首页与 A2 样式已由上方的动态流设计取代。原始[期刊样张](docs/redesign-2026-12/samples/a2-journal-lines.html)供历史参考。
 - **M5 周报流水线与内测就绪**：工程设施已完成（`pipeline/weekly/` Stage ③ 新能力提议、Stage ④ 周报草稿与单产品限额硬约束、Buttondown 安全门控邮件渲染与发送器、`daily.yml` / `weekly.yml` / `deploy.yml` 工作流、`content/weekly/*.md` 校验）；接下来进入**连续 3 期仅发给自己的周报内测**（记录每期人工用时 ≤ 60 分钟）。
 - **M6 公开**：待 3 期内测达标后推进（GitHub Pages 切换、放开公开邮件发送、对外发布）。
 
-## 本地开发
+## 数据校验、构建与预览
 
 需要 Python 3.11+（数据管道）与 Node.js 22+（静态站点）。安装依赖并运行测试、数据校验与站点构建：
 
@@ -34,9 +49,9 @@ python -m pytest -q
 python -m pipeline.validate
 
 # Astro 静态站点开发、构建与本地预览
-npm --prefix site ci
-npm --prefix site run dev
+npm --prefix site run check
 npm --prefix site run build
+npm --prefix site run test:dist
 npm --prefix site run preview
 ```
 
@@ -102,11 +117,13 @@ content/
   capabilities/         可选的能力综述
   products/             可选的产品简介
 site/
-  src/pages/            Astro 静态路由（首页、周报、能力矩阵与详情、产品、发布锚点、方法论、RSS、v1 重定向、404）
-  src/components/       A2 视觉组件（DiffusionChart、MatrixTable、ChangeItem、RedirectPage）
-  src/lib/              构建期数据加载、WCAG 对比度计算与 v1 重定向映射
-  src/styles/a2.css     A2 期刊排印 + 产品线路色样式表
-DESIGN.md               ChronoLog v2 视觉设计系统规范（配 .impeccable/design.json）
+  src/pages/            Astro 页面、动态与搜索索引、RSS、v1 重定向
+  src/components/       动态流、关注与收藏、日历、搜索、能力时间线
+  src/lib/              构建期数据加载、归档整理、检索、浏览器本地偏好
+  src/styles/           全局样式与首页响应式布局
+  public/               站点标识、封面与本地产品图标
+  tests/                构建产物、更新分片与原文锚点校验
+DESIGN.md               布局、交互与资源说明
 pipeline/
   collect/              官方来源采集器、目录校验、JSONL 存储与 CLI
   llm/                  OpenAI Provider、结构化输出、磁盘缓存与价格估算

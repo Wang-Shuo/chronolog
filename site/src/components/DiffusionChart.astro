@@ -1,179 +1,87 @@
 ---
 import type { Capability, FirstRecord, Product } from "../lib/data";
+import { loadSiteData } from "../lib/data";
+import { brandSrc } from "../lib/brand";
 import { dateFraction, href } from "../lib/format";
-
-interface Row {
-  product: Product;
-  record: FirstRecord;
-}
-
 interface Props {
   capability: Capability;
-  rows: Row[];
-  figureLabel?: string;
+  rows: { product: Product; record: FirstRecord }[];
   endDate: string;
-  maxRows?: number;
   moreHref?: string;
 }
-
-const { capability, rows, figureLabel = "图 1", endDate, maxRows, moreHref } = Astro.props;
-
-// Sort confirmed chronologically first, then pre_coverage alphabetically by product.
-const sorted = [...rows].sort((a, b) => {
-  const aPre = a.record.status === "pre_coverage";
-  const bPre = b.record.status === "pre_coverage";
-  if (aPre !== bPre) return aPre ? 1 : -1;
-  if (!aPre && a.record.date && b.record.date && a.record.date !== b.record.date) {
-    return a.record.date.localeCompare(b.record.date);
-  }
-  return a.product.name.localeCompare(b.product.name);
-});
-
-const visible = maxRows ? sorted.slice(0, maxRows) : sorted;
-
-const confirmedDates = visible
-  .filter((r) => r.record.status === "confirmed" && r.record.date)
-  .map((r) => r.record.date as string);
-
-const minDateRaw = confirmedDates.length > 0 ? confirmedDates[0] : "2025-06-01";
-// Pad left by >= 75 days (or 18% of span) so the earliest dot's date label sits cleanly to its left.
-const rawSpanMs = Math.max(180 * 86400_000, Date.parse(endDate) - Date.parse(minDateRaw));
-const leftPadMs = Math.max(75 * 86400_000, Math.round(rawSpanMs * 0.18));
-const startDt = new Date(Date.parse(minDateRaw) - leftPadMs);
-const startIso = `${startDt.getUTCFullYear()}-${String(startDt.getUTCMonth() + 1).padStart(2, "0")}-01`;
-const endDt = new Date(Date.parse(endDate) + 20 * 86400_000);
-const endIso = `${endDt.getUTCFullYear()}-${String(endDt.getUTCMonth() + 1).padStart(2, "0")}-28`;
-
-// Generate 5–6 clean evenly spaced date ticks.
-const spanMs = Math.max(1, Date.parse(endIso) - Date.parse(startIso));
-const tickCount = 6;
-const ticks: Array<{ iso: string; label: string; x: number }> = [];
-const W = 934;
-const left = 152;
-const right = 24;
-const top = 12;
-const rowH = 27;
-const plotW = W - left - right;
-const H = top + Math.max(1, visible.length) * rowH + 30;
-
-const xOf = (iso: string) => left + dateFraction(iso, startIso, endIso) * plotW;
-
-for (let i = 0; i < tickCount; i++) {
-  const t = new Date(Date.parse(startIso) + (spanMs * i) / (tickCount - 1));
-  const iso = t.toISOString().slice(0, 10);
-  const label = iso.slice(0, 7);
-  if (!ticks.some((tk) => tk.label === label)) {
-    ticks.push({ iso, label, x: xOf(iso) });
-  }
+const { capability, rows, endDate, moreHref } = Astro.props;
+const data = loadSiteData();
+const dated = rows.filter(row => row.record.status === "confirmed" && row.record.date)
+  .sort((a,b) => a.record.date!.localeCompare(b.record.date!));
+const unknown = rows.filter(row => row.record.status === "pre_coverage");
+const start = dated[0]?.record.date ?? endDate;
+const elapsed = Date.parse(endDate) - Date.parse(start);
+const ticks = Array.from({length:5},(_,i) => new Date(Date.parse(start) + elapsed*i/4).toISOString().slice(0,7));
+function evidence(product:Product, record:FirstRecord) {
+  const ch = record.change_id && data.changesById.get(record.change_id);
+  return ch ? href(`/releases/${ch.release_id}#${ch.id}`) : href("/products/" + product.id);
 }
-
-const endX = xOf(endDate);
 ---
-
 <figure>
-  <figcaption class="cap">
-    <span>
-      <b>{figureLabel}</b>
-      {capability.name}（{capability.name_zh}）在追踪产品中的首次公告时间
-    </span>
-    {moreHref && (
-      <a class="cap-more" href={moreHref}>
-        查看全部 {rows.length} 个产品 →
-      </a>
-    )}
+  <figcaption>
+    <h2>{moreHref && capability.name_zh + " · "}首次公告时间线</h2>
+    {moreHref && <a class="text-link" href={moreHref}>查看能力档案 →</a>}
   </figcaption>
-  {visible.length === 0 ? (
-    <p class="source-line">当前归档中暂无该能力的首次公告记录。</p>
-  ) : (
-    <div class="chart-wrap">
-      <svg
-        class="chart"
-        viewBox={`0 0 ${W} ${H}`}
-        role="img"
-        aria-label={`${capability.name} 在追踪产品中的首次公告时间分布`}
-      >
-        {ticks.map((tk) => (
-          <g>
-            <line x1={tk.x} x2={tk.x} y1={top} y2={top + visible.length * rowH} stroke="#e6e5df" />
-            <text
-              x={tk.x}
-              y={top + visible.length * rowH + 22}
-              font-size="12"
-              fill="#62626a"
-              text-anchor="middle"
-            >
-              {tk.label}
-            </text>
-          </g>
-        ))}
-
-        {visible.map((row, idx) => {
-          const y = top + idx * rowH + rowH / 2;
-          const isPre = row.record.status === "pre_coverage";
-          const color = row.product.color;
-          const cx = !isPre && row.record.date ? xOf(row.record.date) : left;
-          const labelOnRight = cx - left < 92;
-          return (
-            <g>
-              <a href={href(`/products/${row.product.id}`)}>
-                <text
-                  x="0"
-                  y={y + 4.5}
-                  font-size="13"
-                  fill="#17171b"
-                  font-weight={isPre ? "400" : "500"}
-                >
-                  {row.product.name}
-                </text>
-              </a>
-              <line x1={left} x2={W - right} y1={y} y2={y} stroke="#ebeae4" stroke-width="1" />
-              {isPre ? (
-                <>
-                  <line
-                    x1={left}
-                    x2={endX}
-                    y1={y}
-                    y2={y}
-                    stroke={color}
-                    stroke-width="3.5"
-                    stroke-linecap="round"
-                    stroke-dasharray="1.5 7"
-                  />
-                  <text x={left + 4} y={y - 7} font-size="11.5" fill="#62626a">
-                    归档覆盖前或未见首发
-                  </text>
-                </>
-              ) : (
-                <>
-                  <line
-                    x1={cx}
-                    x2={endX}
-                    y1={y}
-                    y2={y}
-                    stroke={color}
-                    stroke-width="3.5"
-                    stroke-linecap="round"
-                  />
-                  <circle cx={cx} cy={y} r="4.5" fill="#fafaf7" stroke={color} stroke-width="2.2" />
-                  <text
-                    x={labelOnRight ? cx + 8 : cx - 10}
-                    y={labelOnRight ? y - 7 : y + 4}
-                    font-size="11.5"
-                    fill="#4f4f57"
-                    text-anchor={labelOnRight ? "start" : "end"}
-                    style="font-variant-numeric: tabular-nums"
-                  >
-                    {row.record.date}
-                  </text>
-                </>
-              )}
-            </g>
-          );
-        })}
-      </svg>
-    </div>
-  )}
-  <p class="source-line">
-    资料来源：各产品官方 changelog，ChronoLog 整理。日期为官方公告日期，不代表实际上线日期，也不表示产品之间存在因果关系。虚线表示该能力早于归档覆盖起点或首发未收录于追踪来源。
-  </p>
+  <div class="plot">
+    {dated.length > 0 ? <>
+      {elapsed > 180 * 86_400_000 && <div class="scale" aria-hidden="true">
+        {ticks.map(tick => <span>{tick}</span>)}
+      </div>}
+      {dated.map(({product,record}) => (
+        <a class="track" href={evidence(product,record)} title={`查看 ${product.name} 的首次公告证据`}>
+          <span><img src={brandSrc(product.id)} width="21" height="21" alt=""/>{product.name}</span>
+          <div class="bar" aria-hidden="true">
+            <i style={`left:${dateFraction(record.date!,start,endDate)*100}%;background:${product.color}`}></i>
+          </div>
+          <time datetime={record.date}>{record.date}</time>
+        </a>
+      ))}
+    </> : <p class="subtle">尚无已确认的首次公告日期。</p>}
+    {unknown.length > 0 && <section>
+      <h3>首发未知 · {unknown.length}</h3>
+      <div class="unknown">
+        {unknown.map(({product,record}) => <a href={evidence(product,record)} title="查看最早收录的证据">
+          <img src={brandSrc(product.id)} width="17" height="17" alt="" />{product.name}
+        </a>)}
+      </div>
+    </section>}
+  </div>
+  <p class="source-line">日期为官方首次公告日，不代表实际上线时间或产品间的因果关系。点击产品可核对归档证据。</p>
 </figure>
+<style>
+  figcaption,.track,.track span,.scale,.unknown,.unknown a { display:flex; align-items:center }
+  figcaption { justify-content:space-between; flex-wrap:wrap; gap:12px; margin-bottom:16px }
+  .plot { --name:195px; --date:100px; --space:20px; border:1px solid var(--line); border-radius:16px; padding:20px 24px }
+  .scale { justify-content:space-between; margin:0 calc(var(--date) + var(--space)) 12px calc(var(--name) + var(--space)); font-size:11px; color:var(--muted) }
+  .track { gap:var(--space); padding-block:9px; font-size:14px; font-weight:550 }
+  .track span { width:var(--name); gap:10px; overflow-wrap:anywhere; line-height:1.5 }
+  time { width:var(--date); text-align:right; font-variant-numeric:tabular-nums; color:var(--ink-2); font-size:13px }
+  .track:hover time { color:var(--blue) }
+  .bar { flex:1; position:relative; height:5px; background:#f0f3f8; border-radius:3px }
+  .bar i { position:absolute; inset:0 0 0 auto; border-radius:6px; color:inherit }
+  .bar i::before { content:""; position:absolute; left:-5px; top:-3px; width:11px; height:11px; border-radius:50%; background:inherit; box-shadow:0 0 0 2px white }
+  section { border-top:1px solid var(--line); margin-top:16px; padding-top:18px }
+  h3 { font-size:13px; color:var(--muted); font-weight:530; margin-bottom:10px }
+  .unknown { flex-wrap:wrap; gap:9px }
+  .unknown a { font-size:13px; gap:7px; background:var(--soft); padding:6px 10px; border-radius:8px; font-weight:500 }
+  .unknown a:hover { background:var(--tint) }
+  @media(max-width:1060px) {
+    .scale span:nth-child(even) { display:none }
+    .plot { --name:165px; --space:13px }
+  }
+  @media(max-width:640px) {
+    .scale { display:none }
+    .plot { --name:40%; --space:12px; --date:79px; padding:12px }
+    .track,.unknown a { font-size:12px }
+    .track span { gap:6px }
+    .track img { width:17px; height:17px }
+    time { font-size:12px }
+    .unknown { gap:6px }
+    .unknown a { padding:5px 7px }
+  }
+</style>
