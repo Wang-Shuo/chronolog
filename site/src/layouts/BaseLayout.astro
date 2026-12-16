@@ -1,31 +1,32 @@
 ---
-import "../styles/a2.css";
+import "@fontsource-variable/inter";
+import "../styles/global.css";
+import { Search, Rss, X, Copy, ArrowUpRight, Menu } from "lucide-astro";
+import SearchDialog from "../components/SearchDialog.astro";
 import { absUrl, href } from "../lib/format";
 
 interface Props {
   title: string;
   description?: string;
-  activeNav?: "weekly" | "capabilities" | "products" | "about";
-  runningLeft: string;
-  runningRight: string;
+  activeNav?: "feed" | "weekly" | "capabilities" | "products" | "about";
   canonicalPath?: string;
   wide?: boolean;
 }
-
 const {
   title,
-  description = "ChronoLog 追踪 AI 编程工具、Agent 编排层与通用助手的官方更新日志，沉淀为中文周报与能力演进矩阵。",
-  activeNav,
-  runningLeft,
-  runningRight,
-  canonicalPath,
-  wide = false,
+  description = "关注你使用的 AI 产品，按日期浏览官方更新、对比产品能力，回到公告核对每个变化。",
+  activeNav, canonicalPath, wide = false,
 } = Astro.props;
-
-const fullTitle = title === "ChronoLog" ? "ChronoLog — AI 编程工具与助手的能力变化" : `${title} — ChronoLog`;
+const nav = [
+  ["feed", "/", "更新动态"],
+  ["products", "/products", "产品库"],
+  ["capabilities", "/capabilities", "能力对比"],
+  ["weekly", "/weekly", "每周精选"],
+];
+const fullTitle = title === "ChronoLog" ? "ChronoLog · AI 产品更新雷达" : `${title} · ChronoLog`;
 const canonical = canonicalPath ? absUrl(canonicalPath) : undefined;
+const hasRail = Astro.slots.has("rail");
 ---
-
 <!doctype html>
 <html lang="zh-CN">
   <head>
@@ -34,43 +35,90 @@ const canonical = canonicalPath ? absUrl(canonicalPath) : undefined;
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     {canonical && <link rel="canonical" href={canonical} />}
+    <link rel="icon" href={href("/chronolog.svg")} type="image/svg+xml" />
     <link rel="alternate" type="application/rss+xml" title="ChronoLog 周报 RSS" href={href("/rss.xml")} />
   </head>
   <body>
-    <header class="masthead">
-      <div class="mast-row">
-        <a class="wordmark" href={href("/")}>
-          ChronoLog<span>AI 编程工具与助手的能力变化</span>
-        </a>
-        <nav class="primary" aria-label="主导航">
-          <a href={href("/")} aria-current={activeNav === "weekly" ? "page" : undefined}>周报</a>
-          <a href={href("/capabilities")} aria-current={activeNav === "capabilities" ? "page" : undefined}>能力</a>
-          <a href={href("/products")} aria-current={activeNav === "products" ? "page" : undefined}>产品</a>
-          <a href={href("/about")} aria-current={activeNav === "about" ? "page" : undefined}>方法论</a>
+    <a class="skip" href="#main">跳到正文</a>
+    <header class="topbar">
+      <div class="shell topbar-inner">
+        <a class="wordmark" href={href("/")}><img width="35" height="35" src={href("/chronolog.svg")} alt="" />ChronoLog</a>
+        <nav class="main-nav" aria-label="主导航" id="navigation">
+          {nav.map(([id,path,label]) => <a href={href(path)} aria-current={activeNav === id ? "page" : undefined}>{label}</a>)}
         </nav>
-      </div>
-      <div class="running-head">
-        <span>{runningLeft}</span>
-        <span>{runningRight}</span>
+        <div class="utilities">
+          <button class="quick-search" data-open-search aria-label="搜索产品、能力和更新" aria-haspopup="dialog">
+            <Search size={17}/><span>搜索产品、能力、更新</span><kbd>⌘ K</kbd>
+          </button>
+          <button class="subscribe-btn" data-subscribe aria-label="订阅周报" aria-haspopup="dialog"><Rss size={16} stroke-width={2.2}/>订阅周报</button>
+          <button class="icon-btn menu-trigger" aria-label="导航菜单" aria-controls="navigation" aria-expanded="false"><Menu size={23}/></button>
+        </div>
       </div>
     </header>
-
-    <div class={wide ? "page wide" : "page"}>
+    <div class:list={["shell", "page", { wide, "has-rail": hasRail, "home-page": activeNav === "feed" }]}>
       <slot name="rail" />
-      <main class="main">
-        <slot />
-      </main>
+      <main class="main" id="main"><slot /></main>
     </div>
-
-    <footer class="colophon">
-      <span>ChronoLog · 事实层仅陈述官方公告与逐字引文；观点仅出现在署名编者按中。</span>
-      <span>
-        <a href={href("/about")}>方法论与覆盖边界</a>
-        {" · "}
-        <a href={href("/weekly")}>往期周报</a>
-        {" · "}
-        <a href={href("/rss.xml")}>RSS</a>
-      </span>
+    <footer class="shell colophon">
+      <span><img src={href("/chronolog.svg")} width="22" height="22" alt="" />ChronoLog</span>
+      <nav aria-label="页脚">
+        <a href={href("/about")}>数据与方法</a>
+        <a href={href("/weekly")}>每周精选</a>
+        <a href={href("/rss.xml")}><Rss size={14} /> RSS</a>
+      </nav>
     </footer>
+    <SearchDialog />
+    <dialog class="subscription modal" aria-labelledby="subscribe-heading">
+      <button aria-label="关闭订阅窗口" class="icon-btn close-modal"><X size={20}/></button>
+      <div class="rss-logo"><Rss size={24} /></div>
+      <h2 id="subscribe-heading">订阅每周精选</h2>
+      <p>在 RSS 阅读器中添加下方地址，新一期发布后就能读到本周要点、原文和编者点评。</p>
+      <div class="rss-copy">
+        <input aria-label="RSS 订阅地址" readonly value={absUrl("/rss.xml")} />
+        <button class="solid-btn"><Copy size={15} /><span>复制</span></button>
+      </div>
+      <p class="copy-state" role="status"></p>
+      <a class="text-link" href={href("/weekly")}>浏览已发布的周报 <ArrowUpRight size={16} /></a>
+    </dialog>
+    <script>
+      const menu = document.querySelector<HTMLButtonElement>(".menu-trigger")!;
+      function setMenu(open: boolean) {
+        menu.setAttribute("aria-expanded", String(open));
+        document.getElementById("navigation")!.classList.toggle("open", open);
+      }
+      menu.addEventListener("click", () => setMenu(menu.getAttribute("aria-expanded") !== "true"));
+      document.addEventListener("click", (e) => {
+        if (!menu.contains(e.target as Node)) setMenu(false);
+      });
+      document.addEventListener("keydown", e => {
+        if (e.key === "Escape" && menu.getAttribute("aria-expanded") === "true") {
+          setMenu(false);
+          menu.focus();
+        }
+      });
+      const dialog = document.querySelector<HTMLDialogElement>(".subscription")!;
+      const state = dialog.querySelector(".copy-state")!;
+      const input = dialog.querySelector("input")!;
+      document.querySelectorAll("[data-subscribe]").forEach(b => b.addEventListener("click", () => {
+        state.textContent = "";
+        dialog.showModal();
+      }));
+      dialog.querySelector(".close-modal")!.addEventListener("click", () => dialog.close());
+      dialog.addEventListener("click", e => {
+        if (e.target !== dialog) return;
+        const rect = dialog.getBoundingClientRect();
+        if (e.clientX < rect.left || e.clientX > rect.right || e.clientY < rect.top || e.clientY > rect.bottom) dialog.close();
+      });
+      input.addEventListener("click", () => input.select());
+      dialog.querySelector(".rss-copy button")!.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(input.value);
+          state.textContent = "已复制订阅地址";
+        } catch {
+          input.select();
+          state.textContent = "已选中地址，请手动复制";
+        }
+      });
+    </script>
   </body>
 </html>

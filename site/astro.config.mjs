@@ -1,3 +1,4 @@
+import preact from "@astrojs/preact";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -115,5 +116,6 @@ export default defineConfig({
   build: {
     format: "directory",
   },
-  integrations: [v1CaseSensitiveRedirects()],
+  devToolbar: { enabled: false },
+  integrations: [preact(), v1CaseSensitiveRedirects()],
 });

@@ -8,10 +8,11 @@ from __future__ import annotations
 
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
+import json
 import re
 from urllib.parse import urljoin, urlsplit
 
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, Tag
 
 from pipeline.collect.product_feeds import (
     body_from_blocks, clean_markdown, dated, get_text, html_blocks, ordered, plain, release,
@@ -45,9 +46,44 @@ def official_url(base: str, href: str) -> str:
     return url
 
 
+def _antigravity_details(base: str, surface: str) -> dict:
+    """The official changelog loads a single details index per product surface."""
+    url = official_url(base, f"/api/changelog-details/{surface}.json")
+    payload = json.loads(get_text(url))
+    if (not isinstance(payload, dict) or payload.get("schemaVersion") != 1
+            or payload.get("product") != surface or not isinstance(payload.get("releases"), dict)):
+        raise ValueError(f"Invalid Antigravity details index for {surface}")
+    return payload["releases"]
+
+
+def _fill_antigravity_section(soup: BeautifulSoup, section: Tag, surface: str,
+                              version: str, releases: dict) -> None:
+    title = section.get("data-item-title")
+    count = section.select_one("summary .rn-count")
+    expected = re.fullmatch(r"\((\d+)\)", plain(count)) if count else None
+    entry = releases.get(version)
+    items = entry.get(title) if isinstance(entry, dict) else None
+    if (section.get("data-product") != surface or section.get("data-version") != version
+            or not title or not expected or not isinstance(items, list)
+            or not items or len(items) != int(expected[1])):
+        raise ValueError(f"Incomplete Antigravity details for {surface} {version} {title}")
+    notes = soup.new_tag("ul")
+    for item in items:
+        text = plain(BeautifulSoup(item, "html.parser")) if isinstance(item, str) else ""
+        if not text:
+            raise ValueError(f"Empty Antigravity detail for {surface} {version} {title}")
+        note = soup.new_tag("li")
+        note.string = text
+        notes.append(note)
+    for previous in section.select("ul"):
+        previous.decompose()
+    section.append(notes)
+
+
 def parse_antigravity(product: dict, html: str) -> list[dict]:
     soup = BeautifulSoup(html, "html.parser")
     releases = []
+    details = {}
     surfaces = product["surfaces"]
     for article in soup.select("article.release-entry"):
         identity = article.get("id", "")
@@ -63,6 +99,11 @@ def parse_antigravity(product: dict, html: str) -> list[dict]:
         title = f"{surface.upper()} {plain(version)}"
         if headline:
             title += " — " + plain(headline)
+        for section in card.select('details[data-details-lazy="true"]'):
+            if surface not in details:
+                details[surface] = _antigravity_details(product["url"], surface)
+            _fill_antigravity_section(soup, section, surface, plain(version).removeprefix("v"),
+                                      details[surface])
         for summary in card.select("details > summary"):
             heading = soup.new_tag("h3")
             heading.string = summary.parent.get("data-item-title") or plain(summary)

@@ -39,8 +39,6 @@ const diffusionRows = featuredCap
   title={`第 ${issue.issue_number} 期 · ${issue.headline}`}
   description={issue.lede}
   activeNav="weekly"
-  runningLeft={`第 ${issue.issue_number} 期　${formatRange(issue.range[0], issue.range[1])}`}
-  runningRight={`${issue.published} 出版`}
   canonicalPath={`/weekly/${issue.week}`}
 >
   <aside slot="rail" class="rail" aria-label="本期目录">
@@ -49,7 +47,7 @@ const diffusionRows = featuredCap
       <ol>
         <li><a href="#items">本周要点</a></li>
         <li><a href="#editorial">编者按</a></li>
-        {featuredCap && <li><a href="#fig1">图 1　{featuredCap.name} 扩散</a></li>}
+        {featuredCap && <li><a href="#fig1">能力时间线</a></li>}
       </ol>
       <h2>往期</h2>
       <ol class="back">
@@ -65,24 +63,23 @@ const diffusionRows = featuredCap
   </aside>
 
   <div class="opening">
+    <nav class="crumb"><a href={href("/weekly")}>每周精选</a> / 第 {issue.issue_number} 期 · {issue.published} 发布</nav>
     <h1>{issue.headline}</h1>
     <p class="lede">{issue.lede}</p>
     <p class="scope">
-      事实部分仅陈述官方公告，日期均为公告日期。每条要点的原文见右侧引注。
+      收录 {formatRange(...issue.range)} 的官方公告。点击每条变化下方的链接可核对原文。
     </p>
   </div>
 
   <section id="items" aria-labelledby="items-h">
-    <h2 class="sec" id="items-h">本周要点</h2>
-    <p class="sec-sub">共 {issue.items.length} 条</p>
+    <h2 class="sec" id="items-h">本周要点 · {issue.items.length}</h2>
     <div>
-      {issue.items.map((item, i) => (
+      {issue.items.map((item) => (
         <ChangeItem
           change={item.change}
           product={item.product}
           release={item.release}
           capabilitiesById={data.capabilitiesById}
-          index={i + 1}
           note={item.note}
         />
       ))}
@@ -108,7 +105,7 @@ const diffusionRows = featuredCap
       <DiffusionChart
         capability={featuredCap}
         rows={diffusionRows}
-        figureLabel="图 1"
+
         endDate={data.latestReleaseDate}
         moreHref={href(`/capabilities/${featuredCap.id}`)}
       />

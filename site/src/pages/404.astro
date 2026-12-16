@@ -18,52 +18,16 @@ for (const [slug, target] of Object.entries(V1_THEME_MAP)) {
 }
 ---
 
-<BaseLayout
-  title="页面未找到 · ChronoLog"
-  description="未找到请求的路径；如果是 ChronoLog v1 旧链接，将尝试自动跳转到对应的新页面。"
->
-  <article class="article">
-    <div class="col-main">
-      <div class="issue-label">HTTP 404 · CHRONOLOG</div>
-      <h1 class="issue-title">未找到该页面</h1>
-      <p class="issue-deck" id="fallback-note">
-        请求的路径不存在，或来自 ChronoLog v1 归档结构。你可以从下方进入 v2 站点的主要栏目。
-      </p>
-
-      <div class="sec-hd">
-        <span class="sec-num">01</span>
-        <span class="sec-name">前往 v2 主要栏目</span>
-      </div>
-
-      <ul class="archive-list">
-        <li>
-          <span class="mono">01</span>
-          <a href={href("/")}>首页 / 最新一期周报</a>
-          <span class="note">每周精选、扩散图与核心矩阵预览</span>
-        </li>
-        <li>
-          <span class="mono">02</span>
-          <a href={href("/capabilities")}>能力矩阵</a>
-          <span class="note">60 项能力 × 22 款产品 × 759 条经审阅记录</span>
-        </li>
-        <li>
-          <span class="mono">03</span>
-          <a href={href("/products")}>产品目录</a>
-          <span class="note">22 款核心产品的完整版本时间线</span>
-        </li>
-        <li>
-          <span class="mono">04</span>
-          <a href={href("/weekly")}>周报归档</a>
-          <span class="note">按自然周查看所有已发布期次</span>
-        </li>
-        <li>
-          <span class="mono">05</span>
-          <a href={href("/about")}>方法与说明</a>
-          <span class="note">覆盖边界、口径与 v1 归档说明</span>
-        </li>
-      </ul>
+<BaseLayout title="页面未找到" wide>
+  <section style="text-align:center;padding:72px 0">
+    <img src={href("/chronolog.svg")} width="46" height="46" alt=""/>
+    <h1 style="margin:22px 0 12px">没有找到这个页面</h1>
+    <p class="subtle" id="fallback-note">链接可能已经失效。试试搜索产品名或版本号。</p>
+    <div style="display:flex;justify-content:center;gap:14px;margin-top:26px">
+      <a href={href("/")} class="solid-btn">返回更新动态</a>
+      <button class="outline-btn" data-open-search>搜索全站</button>
     </div>
-  </article>
+  </section>
 
   <script is:inline define:vars={{ base, productLookup, themeLookup }}>
     (function () {
