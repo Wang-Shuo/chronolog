@@ -120,12 +120,10 @@ firsts:
   evidence_count: 12
 - capability: auto-model
   product: claude
-  status: candidate
+  status: confirmed
   change_id: claude-2026-12-14-565e6a06
   date: '2026-12-14'
-  note: 官方首次宣布符合条件的企业管理员可启用 Auto 测试版，为每个新对话自动选择模型和推理强度。
-  proposed_status: confirmed
-  confidence: high
+  note: 符合条件的 Claude Enterprise 组织可在统一版中启用 Auto 测试版，根据每段新对话的首条消息选择模型和推理强度。
   evidence_count: 1
 - capability: auto-model
   product: claude-code
@@ -2642,12 +2640,10 @@ firsts:
   evidence_count: 4
 - capability: memory
   product: t3-code
-  status: candidate
+  status: pre_coverage
   change_id: t3-code-2026-12-12-b72e9411
   date: '2026-12-12'
-  note: 唯一记录仅修复 Claude 会话回滚时未清除已移除轮次的自动记忆笔记，未记录首次推出。
-  proposed_status: pre_coverage
-  confidence: medium
+  note: Claude 线程会在后续会话中使用自动记忆。此版修复回滚后仍保留已撤销内容的问题，首次支持时间不详。
   evidence_count: 1
 - capability: memory
   product: windsurf
@@ -5227,13 +5223,11 @@ firsts:
   evidence_count: 7
 - capability: web-search
   product: gemini-cli
-  status: candidate
-  change_id: gemini-cli-2026-12-15-19804dff
-  date: '2026-12-15'
-  note: 前两条仅涉及引用显示，首条明确提及网页搜索的记录是增加时限并在中止时停止重试的修复，归档未见首次推出记录。
-  proposed_status: pre_coverage
-  confidence: medium
-  evidence_count: 3
+  status: pre_coverage
+  change_id: gemini-cli-2025-09-04-70d8b223
+  date: '2025-09-04'
+  note: Google 在稳定版归档开始前已介绍内置搜索。v0.3.0 修复网页搜索结果的引用标记错位，未说明功能何时首次推出。
+  evidence_count: 2
 - capability: web-search
   product: github-copilot-cli
   status: pre_coverage
