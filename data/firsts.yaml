@@ -119,6 +119,15 @@ firsts:
   note: GPT-5 上线时即为登录用户启用「auto-switching system」，早于 Auto 模式选项的推出。
   evidence_count: 12
 - capability: auto-model
+  product: claude
+  status: candidate
+  change_id: claude-2026-12-14-565e6a06
+  date: '2026-12-14'
+  note: 官方首次宣布符合条件的企业管理员可启用 Auto 测试版，为每个新对话自动选择模型和推理强度。
+  proposed_status: confirmed
+  confidence: high
+  evidence_count: 1
+- capability: auto-model
   product: claude-code
   status: confirmed
   change_id: claude-code-2026-05-27-c41a20f9
@@ -2631,6 +2640,15 @@ firsts:
   date: '2025-04-30'
   note: 2.5.0 首次宣布“支持基于大模型的自主记忆能力”，可在对话中逐步形成个人与工程记忆。
   evidence_count: 4
+- capability: memory
+  product: t3-code
+  status: candidate
+  change_id: t3-code-2026-12-12-b72e9411
+  date: '2026-12-12'
+  note: 唯一记录仅修复 Claude 会话回滚时未清除已移除轮次的自动记忆笔记，未记录首次推出。
+  proposed_status: pre_coverage
+  confidence: medium
+  evidence_count: 1
 - capability: memory
   product: windsurf
   status: pre_coverage
@@ -5207,6 +5225,15 @@ firsts:
   date: '2023-05-23'
   note: 官方首次宣布 Bard 可在回复中直接检索 Google 搜索图片并标注来源，此前的搜索建议和来源跳转未证明内置检索。
   evidence_count: 7
+- capability: web-search
+  product: gemini-cli
+  status: candidate
+  change_id: gemini-cli-2026-12-15-19804dff
+  date: '2026-12-15'
+  note: 前两条仅涉及引用显示，首条明确提及网页搜索的记录是增加时限并在中止时停止重试的修复，归档未见首次推出记录。
+  proposed_status: pre_coverage
+  confidence: medium
+  evidence_count: 3
 - capability: web-search
   product: github-copilot-cli
   status: pre_coverage
