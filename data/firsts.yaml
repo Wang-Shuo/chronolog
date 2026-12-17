@@ -4451,6 +4451,15 @@ firsts:
   date: '2026-09-18'
   note: 最早记录已在修复 Side Chat 首条回复未继承来源会话上下文的问题，后续仅见修复和扩展，未见首发。
   evidence_count: 4
+- capability: side-questions
+  product: qoder-cn
+  status: candidate
+  change_id: qoder-cn-2026-12-03-fdd353bb
+  date: '2026-12-03'
+  note: 官方首次宣布「新增侧边任务」，输入 `/side` 即可在独立标签页中沿用当前对话上下文。
+  proposed_status: confirmed
+  confidence: high
+  evidence_count: 2
 - capability: skills
   product: chatgpt
   status: confirmed
