@@ -1554,6 +1554,15 @@ firsts:
   note: 最早记录仅修复预览中已选元素的高亮与引文框定位，后续也只是扩展既有能力，归档未记录首次推出。
   evidence_count: 3
 - capability: design-mode
+  product: google-antigravity
+  status: candidate
+  change_id: google-antigravity-2026-12-17-35af86bd
+  date: '2026-12-17'
+  note: 该版首次记录点选页面元素后可用「Add to Chat」将其上下文直接送入聊天，符合点选元素发给 Agent 的定义。
+  proposed_status: confirmed
+  confidence: medium
+  evidence_count: 1
+- capability: design-mode
   product: orca
   status: pre_coverage
   change_id: orca-2026-07-09-468f5a0a
@@ -3787,6 +3796,15 @@ firsts:
   note: 最早记录仅为已有移动推送补充问题、回答、错误和权限详情，归档未见首次推出记录。
   evidence_count: 1
 - capability: remote-control
+  product: openhands
+  status: candidate
+  change_id: openhands-2026-12-18-289779ac
+  date: '2026-12-18'
+  note: 官方首次在归档中宣布 Canvas 支持通过一次性链接或二维码配对另一台设备。
+  proposed_status: confirmed
+  confidence: high
+  evidence_count: 1
+- capability: remote-control
   product: orca
   status: confirmed
   change_id: orca-2026-05-06-e3e52d7a
@@ -4451,6 +4469,15 @@ firsts:
   date: '2026-09-18'
   note: 最早记录已在修复 Side Chat 首条回复未继承来源会话上下文的问题，后续仅见修复和扩展，未见首发。
   evidence_count: 4
+- capability: side-questions
+  product: qoder-cn
+  status: candidate
+  change_id: qoder-cn-2026-12-03-fdd353bb
+  date: '2026-12-03'
+  note: 官方首次宣布「新增侧边任务」，可用 `/side` 在独立标签页沿用当前对话上下文。
+  proposed_status: confirmed
+  confidence: high
+  evidence_count: 2
 - capability: skills
   product: chatgpt
   status: confirmed
@@ -5179,6 +5206,15 @@ firsts:
   date: '2023-03-23'
   note: 官方随插件推出实验性 Browsing 模型，可自主判断何时及如何联网浏览，早于五月的 Beta 推广。
   evidence_count: 32
+- capability: web-search
+  product: claude
+  status: candidate
+  change_id: claude-2026-12-16-cdc3ea92
+  date: '2026-12-16'
+  note: 唯一记录仅将网页搜索对新建企业组织默认开启，说明功能早已存在，但未记载首次推出。
+  proposed_status: pre_coverage
+  confidence: medium
+  evidence_count: 1
 - capability: web-search
   product: claude-code
   status: pre_coverage
