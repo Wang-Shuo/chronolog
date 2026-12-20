@@ -69,6 +69,15 @@ firsts:
   date: '2026-09-23'
   note: 首条记录面向企业与团队版推出 Agent Teams，支持由团队负责人分派任务并协调成员。
   evidence_count: 7
+- capability: agent-teams
+  product: t3-code
+  status: candidate
+  change_id: t3-code-2026-10-15-ad31aa2c
+  date: '2026-10-15'
+  note: 最早记录仅为 Lineage 增加工作流阶段与成员的展示，后续均为修复，未见团队协作本身的上线记录。
+  proposed_status: pre_coverage
+  confidence: medium
+  evidence_count: 5
 - capability: apps-connectors
   product: chatgpt
   status: confirmed
@@ -1554,6 +1563,15 @@ firsts:
   note: 最早记录仅修复预览中已选元素的高亮与引文框定位，后续也只是扩展既有能力，归档未记录首次推出。
   evidence_count: 3
 - capability: design-mode
+  product: google-antigravity
+  status: candidate
+  change_id: google-antigravity-2026-12-17-35af86bd
+  date: '2026-12-17'
+  note: 归档首次明确记录内置选择器点选页面元素后，可用 Add to Chat 将元素上下文直接加入聊天。
+  proposed_status: confirmed
+  confidence: medium
+  evidence_count: 1
+- capability: design-mode
   product: orca
   status: pre_coverage
   change_id: orca-2026-07-09-468f5a0a
@@ -2015,6 +2033,15 @@ firsts:
   date: '2023-10-16'
   note: 归档中最早的记录宣布以 Beta 形式推出 DALL·E 3 集成，使 ChatGPT 能直接按用户请求生成图像。
   evidence_count: 23
+- capability: image-generation
+  product: claude
+  status: candidate
+  change_id: claude-2026-12-17-de8b6724
+  date: '2026-12-17'
+  note: 官方宣布 Claude Motion 正式开放，可将图像制成可编辑动画，是归档中最早的可用记录。
+  proposed_status: confirmed
+  confidence: medium
+  evidence_count: 1
 - capability: image-generation
   product: codebuddy-code
   status: confirmed
@@ -3787,6 +3814,15 @@ firsts:
   note: 最早记录仅为已有移动推送补充问题、回答、错误和权限详情，归档未见首次推出记录。
   evidence_count: 1
 - capability: remote-control
+  product: openhands
+  status: candidate
+  change_id: openhands-2026-12-18-289779ac
+  date: '2026-12-18'
+  note: 归档首次发布 Canvas 通过一次性链接或二维码配对另一台设备的功能，符合设备配对的计入标准。
+  proposed_status: confirmed
+  confidence: high
+  evidence_count: 1
+- capability: remote-control
   product: orca
   status: confirmed
   change_id: orca-2026-05-06-e3e52d7a
@@ -4451,6 +4487,15 @@ firsts:
   date: '2026-09-18'
   note: 最早记录已在修复 Side Chat 首条回复未继承来源会话上下文的问题，后续仅见修复和扩展，未见首发。
   evidence_count: 4
+- capability: side-questions
+  product: qoder-cn
+  status: candidate
+  change_id: qoder-cn-2026-12-03-fdd353bb
+  date: '2026-12-03'
+  note: 官方首次宣布「新增侧边任务」，输入 `/side` 即可在独立标签页中沿用当前对话上下文。
+  proposed_status: confirmed
+  confidence: high
+  evidence_count: 2
 - capability: skills
   product: chatgpt
   status: confirmed
@@ -5179,6 +5224,15 @@ firsts:
   date: '2023-03-23'
   note: 官方随插件推出实验性 Browsing 模型，可自主判断何时及如何联网浏览，早于五月的 Beta 推广。
   evidence_count: 32
+- capability: web-search
+  product: claude
+  status: candidate
+  change_id: claude-2026-12-16-cdc3ea92
+  date: '2026-12-16'
+  note: 唯一记录仅称新企业组织默认开启网页搜索，并扩展至自定义角色，未宣布首次推出。
+  proposed_status: pre_coverage
+  confidence: medium
+  evidence_count: 1
 - capability: web-search
   product: claude-code
   status: pre_coverage
