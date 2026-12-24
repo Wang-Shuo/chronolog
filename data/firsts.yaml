@@ -69,6 +69,15 @@ firsts:
   date: '2026-09-23'
   note: 首条记录面向企业与团队版推出 Agent Teams，支持由团队负责人分派任务并协调成员。
   evidence_count: 7
+- capability: agent-teams
+  product: t3-code
+  status: candidate
+  change_id: t3-code-2026-10-15-ad31aa2c
+  date: '2026-10-15'
+  note: 最早记录仅新增 Lineage 对既有工作流阶段与成员的展示，后续也只有成员和 Swarm 状态修复，未见团队能力首发。
+  proposed_status: pre_coverage
+  confidence: medium
+  evidence_count: 5
 - capability: apps-connectors
   product: chatgpt
   status: confirmed
@@ -3787,6 +3796,15 @@ firsts:
   note: 最早记录仅为已有移动推送补充问题、回答、错误和权限详情，归档未见首次推出记录。
   evidence_count: 1
 - capability: remote-control
+  product: openhands
+  status: candidate
+  change_id: openhands-2026-12-18-289779ac
+  date: '2026-12-18'
+  note: v1.55.0 新增通过一次性链接或二维码配对其他设备的功能，符合远控能力的计入标准。
+  proposed_status: confirmed
+  confidence: high
+  evidence_count: 1
+- capability: remote-control
   product: orca
   status: confirmed
   change_id: orca-2026-05-06-e3e52d7a
@@ -4451,6 +4469,15 @@ firsts:
   date: '2026-09-18'
   note: 最早记录已在修复 Side Chat 首条回复未继承来源会话上下文的问题，后续仅见修复和扩展，未见首发。
   evidence_count: 4
+- capability: side-questions
+  product: qoder-cn
+  status: candidate
+  change_id: qoder-cn-2026-12-03-23c14b91
+  date: '2026-12-03'
+  note: 官方首次宣布「新增侧边任务」，可用 `/side` 在独立编辑器标签页沿用当前对话上下文。
+  proposed_status: confirmed
+  confidence: high
+  evidence_count: 2
 - capability: skills
   product: chatgpt
   status: confirmed
@@ -5179,6 +5206,15 @@ firsts:
   date: '2023-03-23'
   note: 官方随插件推出实验性 Browsing 模型，可自主判断何时及如何联网浏览，早于五月的 Beta 推广。
   evidence_count: 32
+- capability: web-search
+  product: claude
+  status: candidate
+  change_id: claude-2026-12-16-cdc3ea92
+  date: '2026-12-16'
+  note: 唯一记录将网页搜索改为默认开启并扩展至自定义角色，并非首次推出。
+  proposed_status: pre_coverage
+  confidence: medium
+  evidence_count: 1
 - capability: web-search
   product: claude-code
   status: pre_coverage
